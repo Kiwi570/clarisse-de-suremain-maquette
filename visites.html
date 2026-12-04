@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1">
+<html lang="en" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,14 +38,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#16110E">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -115,7 +115,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="surtitre" data-anime="gsap" data-tete>Visits &amp; contact</p>
     <h1 class="vi-titre" data-anime="gsap" data-tete>By appointment only</h1>
     <p class="vi-intro masque-ecran-bas" data-anime="gsap" data-tete>Visits, tastings and collaboration talks are planned in advance. Write to the domaine to arrange a time.</p>
-    <p class="vi-actions" data-anime="gsap" data-tete><a class="bouton" href="#formulaire" data-action-principale>Write to the domaine</a></p>
+    <p class="vi-actions" data-anime="gsap" data-tete><a class="bouton" href="#formulaire" data-action-principale data-survol="magnetique">Write to the domaine</a></p>
     <p class="vi-infos" data-anime="gsap" data-tete data-info-cle><a class="vi-mail" href="mailto:domaine@clarissedesuremain.fr">domaine@clarissedesuremain.fr</a><span>No walk-in visits</span></p>
   </div>
   <div class="vi-visuel" data-iris-centre>
@@ -130,21 +130,33 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur contact-grille">
     <div class="formulaire-cadre" data-anime>
       <h2>Your request</h2>
-      <form data-formulaire class="formulaire" action="#" method="post">
-        <div class="champ champ--large"><label for="f-sujet">Subject</label>
-          <select id="f-sujet" name="sujet" required>
-            <option value="visite">A visit and tasting</option><option value="dispo">Availability of a wine</option><option value="distribution">Distribution or import</option><option value="autre">Something else</option>
-          </select></div>
-        <div class="champ champ--large"><label for="f-vin">Wine (optional)</label>
-          <select id="f-vin" name="vin"><option value="">No particular wine</option><option value="pernand-vergelesses-2024">Pernand-Vergelesses 2024</option><option value="maranges-blanc-2023">Maranges blanc 2023</option><option value="arpete-2025">Arpète 2025</option><option value="monthelie-1er-cru-les-clous-2024">Monthelie 1er Cru « Les Clous » 2024</option><option value="monthelie-les-sous-cours-2024">Monthelie « Les Sous Cours » 2024</option><option value="les-noces-2023">Les Noces 2023</option></select></div>
-        <div class="champ"><label for="f-nom">Your name</label><input id="f-nom" name="nom" autocomplete="name" required></div>
-        <div class="champ"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        <div class="champ"><label for="f-pays">Country</label><input id="f-pays" name="pays" autocomplete="country-name"></div>
-        <div class="champ"><label for="f-societe">Company (optional)</label><input id="f-societe" name="societe" autocomplete="organization"></div>
-        <div class="champ champ--large"><label for="f-dates">Preferred dates (optional)</label><input id="f-dates" name="dates"></div>
-        <div class="champ champ--large"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
-        <p class="champ--large formulaire-rgpd">Your details are used only to answer this request. <span class="formulaire-confidentialite">Privacy policy: to be completed</span></p>
-        <p class="champ--large formulaire-envoi"><button type="submit" class="bouton" data-effet="sceau">Send the request</button></p>
+      <div class="etapes-tete" aria-hidden="true"><p class="etapes-compte"><span data-etape-numero>1</span> / 3 · <span data-etape-nom>Your request</span></p><div class="etapes-barre"><span></span></div></div>
+      <form data-formulaire class="formulaire" action="#" method="post" data-etapes data-modele="Step {n} of 3">
+        <fieldset class="etape" data-etape="1" data-nom="Your request">
+          <legend class="etape-legende">Your request</legend>
+          <div class="champ champ--large"><label for="f-sujet">Subject</label>
+            <select id="f-sujet" name="sujet" required>
+              <option value="visite">A visit and tasting</option><option value="dispo">Availability of a wine</option><option value="distribution">Distribution or import</option><option value="autre">Something else</option>
+            </select></div>
+          <div class="champ champ--large"><label for="f-vin">Wine (optional)</label>
+            <select id="f-vin" name="vin"><option value="">No particular wine</option><option value="pernand-vergelesses-2024">Pernand-Vergelesses 2024</option><option value="maranges-blanc-2023">Maranges blanc 2023</option><option value="arpete-2025">Arpète 2025</option><option value="monthelie-1er-cru-les-clous-2024">Monthelie 1er Cru « Les Clous » 2024</option><option value="monthelie-les-sous-cours-2024">Monthelie « Les Sous Cours » 2024</option><option value="les-noces-2023">Les Noces 2023</option></select></div>
+          <div class="champ champ--large"><label for="f-dates">Preferred dates (optional)</label><input id="f-dates" name="dates"></div>
+        </fieldset>
+        <fieldset class="etape" data-etape="2" data-nom="About you">
+          <legend class="etape-legende">About you</legend>
+          <div class="champ"><label for="f-nom">Your name</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+          <div class="champ"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="champ"><label for="f-pays">Country</label><input id="f-pays" name="pays" autocomplete="country-name"></div>
+          <div class="champ"><label for="f-societe">Company (optional)</label><input id="f-societe" name="societe" autocomplete="organization"></div>
+        </fieldset>
+        <fieldset class="etape" data-etape="3" data-nom="Your message">
+          <legend class="etape-legende">Your message</legend>
+          <div class="champ champ--large"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
+          <div class="recap champ--large" data-recap hidden><p class="recap-titre">Summary</p><p data-recap-texte></p></div>
+          <p class="champ--large formulaire-rgpd">Your details are used only to answer this request. <span class="formulaire-confidentialite">Privacy policy: to be completed</span></p>
+          <p class="champ--large formulaire-envoi"><button type="submit" class="bouton" data-effet="sceau">Send the request</button></p>
+        </fieldset>
+        <p class="champ--large etapes-nav"><button type="button" class="bouton bouton--contour etapes-prec" data-prec hidden>Back</button><button type="button" class="bouton etapes-suiv" data-suiv>Next</button></p>
         <p class="champ--large formulaire-message" data-message-envoi hidden tabindex="-1" data-texte="Simulated form: nothing is sent. On the final site, the request will go to the domaine."></p>
         <p class="champ--large formulaire-simule">Simulated form: nothing is sent. On the final site, the request will go to the domaine.</p>
       </form>

@@ -34,9 +34,10 @@ export default (c) => {
     <div class="pipette-tete">
       <p class="surtitre">${T('surtitre')}</p>
       <h2 id="pipette-titre" class="pipette-titre">${T('titre')}</h2>
-      <ol class="pipette-index">${vins.map((v, i) => html`<li style="--teinte:${v.teinte}" data-i="${i}" class="${i === 0 ? 'est-courant' : ''}"><span class="pi-num">${deux(i + 1)}</span><span class="pi-nom">${v.nom}</span><span class="pi-an">${v.millesime}</span></li>`)}</ol>
+      <ol class="pipette-index">${vins.map((v, i) => html`<li style="--teinte:${v.teinte}" data-i="${i}" class="${i === 0 ? 'est-courant' : ''}"><button type="button" class="pi-bouton" data-aller="${i}" aria-label="${c.s('accueil.pipette.allerA', { vin: v.nom + ' ' + v.millesime })}"><span class="pi-num">${deux(i + 1)}</span><span class="pi-nom">${v.nom}</span><span class="pi-an">${v.millesime}</span></button></li>`)}</ol>
     </div>
     <div class="pipette-scene" data-effet="pipette">
+      ${c.media({ nom: 'grok/cave-fond', alt: '', cadrage: '50% 55%', classe: 'pipette-fond', sizes: '(max-width: 760px) 100vw, 45vw' })}
       ${scenePipette(vins)}
       <p class="visuellement-cache">${T('decor')}</p>
     </div>

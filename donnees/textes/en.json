@@ -97,7 +97,8 @@
    "demander": "Ask for this wine",
    "tous": "See the six wines",
    "note": "The range changes with each vintage, and quantities vary. Prices on request.",
-   "decor": "Drawing of a cellar: a glass pipette draws each wine from a barrel and pours it into a tasting glass."
+   "decor": "Drawing of a cellar: a glass pipette draws each wine from a barrel and pours it into a tasting glass.",
+   "allerA": "Go to {vin}"
   },
   "clarisse": {
    "surtitre": "Clarisse",
@@ -159,7 +160,8 @@
    "action": "Ask for availability",
    "info": "Prices on request",
    "info2": "Vintages 2023 to 2025",
-   "etagere": "Six bottle outlines standing on a shelf"
+   "etagere": "Six bottle outlines standing on a shelf",
+   "voir": "See the {vin} card"
   },
   "filtres": {
    "legende": "Show",
@@ -287,7 +289,16 @@
    "envoyer": "Send the request",
    "rgpd": "Your details are used only to answer this request.",
    "confidentialite": "Privacy policy: to be completed",
-   "simule": "Simulated form: nothing is sent. On the final site, the request will go to the domaine."
+   "simule": "Simulated form: nothing is sent. On the final site, the request will go to the domaine.",
+   "etape1": "Your request",
+   "etape2": "About you",
+   "etape3": "Your message",
+   "suivant": "Next",
+   "precedent": "Back",
+   "compte": "Step {n} of 3",
+   "recap": "Summary",
+   "requis": "Please fill in this field.",
+   "emailFaux": "Please check this e-mail address."
   },
   "adresse": {
    "titre": "The domaine",
@@ -300,6 +311,8 @@
   "titre": "This page stayed in the cellar",
   "texte": "The address may have changed. The wines, the domaine and the stockists are still here.",
   "retour": "Back to the home page",
-  "alt": "An empty place in a row of barrels"
+  "alt": "An empty place in a row of barrels",
+  "autre": "Cette page est restée en cave : l’adresse a peut-être changé.",
+  "autreRetour": "Retour à l’accueil en français"
  }
 }

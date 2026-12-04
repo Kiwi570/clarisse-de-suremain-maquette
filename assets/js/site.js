@@ -1,7 +1,7 @@
 /* Effets propres au Domaine Clarisse de Suremain. Le socle gère l'ouverture, les transitions, l'en-tête, le menu,
    les boucles, les mesures et la bibliothèque d'effets (posés par attributs dans les pages).
    Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet, quand, aller } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -52,6 +52,7 @@ function scenePipette() {
   const index = $$('.pipette-index li', section);
   const fiches = $$('.pf', section);
   const pip = $('.ps-pipette', svg), vin = $('.ps-vin', svg), verreVin = $('.ps-verre-vin', svg), filet = $('.ps-filet', svg), rangee = $('.ps-rangee', svg);
+  const goutte = $('.ps-goutte', svg), surface = $('.ps-surface', svg);
   const REPOS = { x: 300, y: 400 }, BAS = { x: 300, y: 478 }, VERRE = { x: 505, y: 498 };
   const L = 300, NIVEAU = 46;
   const tl = gsap.timeline({ defaults: { ease: 'power2.inOut' }, paused: true });
@@ -60,7 +61,8 @@ function scenePipette() {
   vins.forEach((teinte, i) => {
     const b = i + 0.04;
     if (i > 0) {
-      tl.to(verreVin, { attr: { y: 64, height: 0 }, duration: 0.1, ease: 'power1.in' }, b)
+      tl.to(surface, { opacity: 0, duration: 0.04 }, b)
+        .to(verreVin, { attr: { y: 64, height: 0 }, duration: 0.1, ease: 'power1.in' }, b)
         .to(rangee, { x: -270 * i, duration: 0.16 }, b)
         .to(pip, { ...place(REPOS), duration: 0.16 }, b);
     }
@@ -72,8 +74,13 @@ function scenePipette() {
       .to(vin, { attr: { y: 0, height: 0 }, duration: 0.12, ease: 'none' }, b + 0.55)
       .fromTo(verreVin, { attr: { y: 64, height: 0 } }, { attr: { y: 64 - NIVEAU, height: NIVEAU }, duration: 0.12, ease: 'power1.out', immediateRender: false }, b + 0.56)
       .to(filet, { attr: { y1: 520 + 1.25 * (64 - NIVEAU), y2: 520 + 1.25 * (64 - NIVEAU) }, duration: 0.03, ease: 'none' }, b + 0.66)
-      .set(filet, { attr: { y1: 502, y2: 502 } }, b + 0.7);
+      .set(filet, { attr: { y1: 502, y2: 502 } }, b + 0.7)
+      .fromTo(surface, { opacity: 0, scaleX: 0.6 }, { opacity: 1, scaleX: 1, duration: 0.05, immediateRender: false, transformOrigin: '50% 50%' }, b + 0.66)
+      .fromTo(goutte, { attr: { cy: 500 }, opacity: 1 }, { attr: { cy: 520 + 1.25 * (64 - NIVEAU) }, opacity: 0, duration: 0.06, ease: 'power2.in', immediateRender: false }, b + 0.71)
+      .to(surface, { scaleX: 0.9, duration: 0.025, repeat: 3, yoyo: true, ease: 'sine.inOut' }, b + 0.76);
   });
+  gsap.set(goutte, { opacity: 0 });
+  gsap.set(surface, { opacity: 0 });
   tl.to({}, { duration: 0.3 }, vins.length);
   let courant = 0;
   const montrer = (i) => {
@@ -86,7 +93,7 @@ function scenePipette() {
   let futCourant = -1;
   const futVise = (u) => { const k = Math.max(0, Math.min(vins.length - 1, Math.round(u - 0.1))); if (k !== futCourant) { futCourant = k; futs.forEach((f, j) => f.classList.toggle('est-courant', j === k)); } };
   futVise(0);
-  ST().create({
+  const st = ST().create({
     trigger: section, start: 'top top', end: 'bottom bottom', scrub: 0.5, invalidateOnRefresh: true,
     onUpdate(self) {
       const u = self.progress * tl.duration();
@@ -96,6 +103,12 @@ function scenePipette() {
     },
     onRefresh(self) { tl.progress(self.progress); },
   });
+  /* L'index se touche : la scène file jusqu'au vin choisi, versé dans le verre. */
+  $$('.pi-bouton', section).forEach((b) => b.addEventListener('click', () => {
+    const i = +b.dataset.aller;
+    const p = Math.min(1, (i + 0.86) / tl.duration());
+    aller(st.start + p * (st.end - st.start));
+  }));
 }
 
 /* Clarisse : les touches du clavier s'affinent en rangs, les feuilles poussent. */
@@ -130,9 +143,9 @@ function ratureFinale() { $$('.rature-trait path').forEach((p) => { p.style.stro
 
 /* Huit pays : les épingles se posent l'une après l'autre, puis les noms. */
 function epingles() {
-  $$('[data-effet="epingles"], [data-effet="arcs"]').forEach((fig) => {
+  $$('[data-effet="epingles"], [data-effet="arcs"], [data-effet="carte-choix"]').forEach((fig) => {
     if (!gsap || !ST()) return;
-    const pins = $$('.carte-epingle', fig), noms = $$('.carte-nom', fig), arcs = $$('.carte-arc', fig);
+    const pins = $$('.carte-epingle', fig), noms = fig.dataset.effet === 'carte-choix' ? [] : $$('.carte-nom', fig), arcs = $$('.carte-arc', fig);
     arcs.forEach((p) => { const l = p.getTotalLength(); p.style.setProperty('--l', l); });
     const tl = gsap.timeline({ paused: true });
     if (arcs.length) tl.fromTo(arcs, { strokeDasharray: (i, p) => `0 ${p.getTotalLength()}` }, { strokeDasharray: (i, p) => `${p.getTotalLength()} 0`, duration: 0.9, stagger: 0.08, ease: 'power2.out', onComplete: () => arcs.forEach((p) => { p.style.strokeDasharray = '3 5'; }) }, 0);
@@ -161,6 +174,11 @@ function filtres(boutonSel, carteSel, cleUrl, attr, attrCarte = attr) {
       if (ok) { n++; if (anime) { c.classList.remove('fiche--entre'); void c.offsetWidth; c.classList.add('fiche--entre'); } }
     });
     if (compte) compte.textContent = compte.dataset.modele.replace('{n}', n);
+    /* La petite carte de la liste suit le pays choisi. */
+    $$('.liste-carte [data-pays]').forEach((el) => {
+      el.classList.toggle('actif', el.dataset.pays === v);
+      el.classList.toggle('eteint', v !== 'tous' && el.dataset.pays !== v && el.classList.contains('carte-epingle'));
+    });
   };
   const depart = new URLSearchParams(location.search).get(cleUrl);
   if (depart && boutons.some((b) => b.dataset[attr] === depart)) appliquer(depart, false);
@@ -170,6 +188,18 @@ function filtres(boutonSel, carteSel, cleUrl, attr, attrCarte = attr) {
     const u = new URL(location.href);
     if (v === 'tous') u.searchParams.delete(cleUrl); else u.searchParams.set(cleUrl, v);
     history.replaceState(history.state, '', u);
+  }));
+}
+
+/* Les vins : toucher une bouteille de l'étagère mène à sa fiche, qui s'éclaire. */
+function etagereVersFiche() {
+  $$('.etagere-place').forEach((b) => b.addEventListener('click', () => {
+    const tous = $('.catalogue .filtre[data-filtre="tous"]');
+    if (tous && tous.getAttribute('aria-pressed') !== 'true') tous.click();
+    const fiche = $(`.fiche[data-vin="${b.dataset.vin}"]`);
+    if (!fiche) return;
+    aller(fiche);
+    fiche.classList.remove('fiche--vue'); void fiche.offsetWidth; fiche.classList.add('fiche--vue');
   }));
 }
 
@@ -188,8 +218,7 @@ function rangs(depuis = 0) {
   const o = { v: 0 };
   gsap.to(o, { v: fin, duration: 1.4, delay: depuis, ease: 'power2.out', onUpdate: () => { const t = o.v.toFixed(1); n.textContent = virgule ? t.replace('.', ',') : t; } });
   const traits = $$('.dt-rangs path');
-  traits.forEach((p) => { const l = p.getTotalLength(); p.style.strokeDasharray = l; p.style.strokeDashoffset = l; });
-  gsap.to(traits, { strokeDashoffset: 0, duration: 1.1, stagger: 0.07, delay: depuis + 0.2, ease: 'power2.out' });
+  gsap.fromTo(traits, { scaleX: 0, transformOrigin: '0% 50%' }, { scaleX: 1, duration: 1.1, stagger: 0.07, delay: depuis + 0.2, ease: 'power2.out' });
 }
 
 /* Ceux qui ont transmis : la corde se déroule d'un nom à l'autre, les nœuds se posent. */
@@ -219,6 +248,56 @@ function tampon() {
   gsap.fromTo(t, { scale: 1.6, rotate: -22, opacity: 0 }, { scale: 1, rotate: -8, opacity: 1, duration: 0.45, ease: 'power4.in', scrollTrigger: { trigger: t, start: 'top 80%' } });
 }
 
+/* Formulaire en trois étapes : une étape à la fois, vérifiée avant la suivante, récapitulatif à la dernière.
+   Sans JavaScript, les trois blocs restent à la suite (le socle simule l'envoi dans les deux cas). */
+function formulaireEtapes() {
+  const f = $('form[data-etapes]');
+  if (!f) return;
+  const etapes = $$('.etape', f), prec = $('[data-prec]', f), suiv = $('[data-suiv]', f);
+  const numero = $('[data-etape-numero]'), nom = $('[data-etape-nom]'), barre = $('.etapes-barre');
+  const recap = $('[data-recap]', f), recapTexte = $('[data-recap-texte]', f);
+  const fr = document.documentElement.lang === 'fr';
+  const msgRequis = fr ? 'Ce champ est à remplir.' : 'Please fill in this field.';
+  const msgEmail = fr ? 'Adresse e-mail à vérifier.' : 'Please check this e-mail address.';
+  let k = 0;
+  const erreur = (c, m) => {
+    const id = 'erreur-' + c.id;
+    let p = document.getElementById(id);
+    if (!m) { if (p) p.textContent = ''; c.removeAttribute('aria-invalid'); return; }
+    if (!p) { p = document.createElement('p'); p.id = id; p.className = 'champ-erreur'; p.setAttribute('aria-live', 'polite'); c.closest('.champ').appendChild(p); c.setAttribute('aria-describedby', id); }
+    p.textContent = m; c.setAttribute('aria-invalid', 'true');
+  };
+  const valide = (i) => {
+    let premier = null;
+    $$('input, select, textarea', etapes[i]).forEach((c) => {
+      const v = (c.value || '').trim();
+      const m = c.required && !v ? msgRequis : (v && c.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? msgEmail : '');
+      erreur(c, m); if (m && !premier) premier = c;
+    });
+    if (premier) premier.focus();
+    return !premier;
+  };
+  const texteChoix = (s) => s && s.value ? s.options[s.selectedIndex].text : '';
+  const montrer = (i, focus) => {
+    k = i;
+    etapes.forEach((e, j) => { e.classList.toggle('etape-cachee', j !== i); e.classList.toggle('etape-entre', j === i); });
+    prec.hidden = i === 0; suiv.hidden = i === etapes.length - 1;
+    if (numero) numero.textContent = String(i + 1);
+    if (nom) nom.textContent = etapes[i].dataset.nom;
+    if (barre) barre.style.setProperty('--avance', ((i + 1) / etapes.length).toFixed(3));
+    if (i === etapes.length - 1 && recap) {
+      const parts = [texteChoix(f.sujet), texteChoix(f.vin), f.dates.value, [f.nom.value, f.email.value].filter(Boolean).join(', '), f.pays.value, f.societe.value].filter((x) => x && x.trim());
+      recapTexte.textContent = parts.join(' · '); recap.hidden = !parts.length;
+    }
+    if (focus) { const c = $('input, select, textarea', etapes[i]); if (c) c.focus({ preventScroll: true }); }
+  };
+  suiv.addEventListener('click', () => { if (valide(k)) montrer(Math.min(etapes.length - 1, k + 1), true); });
+  prec.addEventListener('click', () => montrer(Math.max(0, k - 1), true));
+  /* Envoi depuis une étape cachée (touche Entrée) : revenir à la première étape incomplète. */
+  f.addEventListener('submit', (e) => { for (let i = 0; i < etapes.length; i++) if (!valide(i)) { e.preventDefault(); e.stopImmediatePropagation(); montrer(i, false); valide(i); return; } }, true);
+  montrer(0, false);
+}
+
 /* Formulaire : le bouton se scelle à l'envoi (le socle simule l'envoi). */
 function sceau() {
   const b = $('[data-effet="sceau"]');
@@ -231,8 +310,10 @@ demarrer({
     filtres('.catalogue .filtre', '.fiche', 'couleur', 'filtre', 'couleur');
     filtres('.filtres--pays .filtre', '.adresse', 'pays', 'pays');
     filPasseurs();
+    etagereVersFiche();
     robe();
     tampon();
+    formulaireEtapes();
     sceau();
     poussiere();
     scenePipette();
@@ -265,8 +346,8 @@ demarrer({
     gsap.set('.hero-ligne', { yPercent: 0, y: 0 });
     ratureFinale();
     $$('.etagere-place').forEach((p) => gsap.set(p, { y: 0, opacity: 1 }));
-    $$('.dt-rangs path').forEach((p) => { p.style.strokeDashoffset = '0'; });
-    $$('[data-effet="epingles"], [data-effet="arcs"]').forEach((f) => f._fin && f._fin());
+    gsap.set('.dt-rangs path', { scaleX: 1 });
+    $$('[data-effet="epingles"], [data-effet="arcs"], [data-effet="carte-choix"]').forEach((f) => f._fin && f._fin());
   },
   arrivee() {
     if (!gsap) return;

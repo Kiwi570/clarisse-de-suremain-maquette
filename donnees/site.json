@@ -2,7 +2,7 @@
   "nom": "Clarisse de Suremain",
   "adresse": "https://clarisse-de-suremain-maquette.vercel.app",
   "siteActuel": "www.clarissedesuremain.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["en", "fr"],
   "navigation": ["accueil", "vins", "domaine", "ou-trouver", "visites"],
   "actionEntete": { "page": "visites", "ancre": "formulaire" },

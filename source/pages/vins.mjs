@@ -17,7 +17,7 @@ export default (c) => {
     <ul class="vt-infos" data-anime="gsap" data-tete data-info-cle><li>${c.t('vins.tete.info')}</li><li>${c.t('vins.tete.info2')}</li></ul>
   </div>
   <figure class="etagere" data-iris-centre data-effet="etagere" data-visuel>
-    <div class="etagere-rang">${vins.map((v, i) => html`<div class="etagere-place" style="--i:${i}">${bouteille(v.teinte, i)}<span class="etagere-an">${v.millesime}</span></div>`)}</div>
+    <div class="etagere-rang">${vins.map((v, i) => html`<button type="button" class="etagere-place" style="--i:${i}" data-vin="${v.id}" aria-label="${c.s('vins.tete.voir', { vin: v.nom + ' ' + v.millesime })}">${bouteille(v.teinte, i)}<span class="etagere-an">${v.millesime}</span><span class="etagere-nom" aria-hidden="true">${v.nom}</span></button>`)}</div>
     <div class="etagere-planche" aria-hidden="true"></div>
     <figcaption class="visuellement-cache">${c.t('vins.tete.etagere')}</figcaption>
   </figure>
@@ -34,7 +34,7 @@ export default (c) => {
       <p class="catalogue-compte" aria-live="polite" data-modele="${c.s('vins.filtres.compte')}">${c.s('vins.filtres.compte', { n: vins.length })}</p>
     </div>
     <ul class="fiches" data-anime="cascade">
-      ${vins.map((v, i) => html`<li class="fiche fiche--${v.couleur}" data-couleur="${v.couleur}" style="--teinte:${v.teinte}">
+      ${vins.map((v, i) => html`<li class="fiche fiche--${v.couleur}" data-couleur="${v.couleur}" data-vin="${v.id}" style="--teinte:${v.teinte}">
         <div class="fiche-visuel${v.photo ? '' : ' fiche-visuel--dessin'}">
           ${v.photo ? c.media({ nom: v.photo, alt: v.nom + ' ' + v.millesime, cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 30vw', classe: 'fiche-media' }) : html`${bouteille(v.teinte, i)}<span class="fiche-sans-photo">${F('photo')}</span>`}
         </div>
@@ -43,7 +43,6 @@ export default (c) => {
           <h2 class="fiche-nom">${v.nom}</h2>
           <dl class="fiche-infos">
             <div><dt>${F('cepage')}</dt><dd>${v.cepage}</dd></div>
-            <div><dt>${F('millesime')}</dt><dd>${v.millesime}</dd></div>
             <div><dt>${F('origine')}</dt><dd>${v.lieu}</dd></div>
           </dl>
           <p class="fiche-mot">${v.mot}</p>

@@ -3,7 +3,7 @@ import { html, brut } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'domaine', fichier: 'domaine', imagePartage: 'grok/rangs-automne-1280.webp' };
 
-const RANGS = Array.from({ length: 9 }, (_, i) => `<path data-fx-trait d="M${20 + i * 40} 120 L${180 + (i - 4) * 9} 8"/>`).join('');
+const RANGS = Array.from({ length: 7 }, (_, i) => { const y = 34 + i * 13, a = 10 + i * 2; return `<path data-fx-trait d="M0 ${y + a} C90 ${y - a} 220 ${y - a * 0.6} 360 ${y + a * 0.4}"/>`; }).join('');
 
 export default (c) => html`
 <section class="dt ecran" id="debut">
@@ -15,7 +15,7 @@ export default (c) => html`
         <svg class="dt-rangs" viewBox="0 0 360 124" aria-hidden="true" focusable="false">${brut(RANGS)}</svg></p>
       <h1 class="dt-titre" data-anime="gsap" data-tete>${c.t('domaine.tete.titre')}</h1>
       <p class="dt-intro masque-ecran-bas" data-anime="gsap" data-tete>${c.t('domaine.tete.texte')}</p>
-      <p class="dt-actions" data-anime="gsap" data-tete>${c.lien('visites', { ancre: 'formulaire', params: 'sujet=visite', classe: 'bouton', texte: c.t('domaine.tete.action'), attrs: 'data-action-principale' })}<span class="dt-info" data-info-cle>${c.t('domaine.tete.info')}</span></p>
+      <p class="dt-actions" data-anime="gsap" data-tete>${c.lien('visites', { ancre: 'formulaire', params: 'sujet=visite', classe: 'bouton', texte: c.t('domaine.tete.action'), attrs: 'data-action-principale data-survol="magnetique"' })}<span class="dt-info" data-info-cle>${c.t('domaine.tete.info')}</span></p>
     </div>
   </div>
 </section>

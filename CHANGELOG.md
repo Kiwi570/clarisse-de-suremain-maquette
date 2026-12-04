@@ -1,5 +1,17 @@
 # Journal des versions · Domaine Clarisse de Suremain
 
+## v2 · 4 décembre 2026
+
+Après une revue complète de l'expérience (beauté, fluidité, côté ludique, organisation) et l'audit complet automatique.
+
+- **Accueil, la pipette** : une cave voûtée en fond, en fondu derrière les fûts (image Grok déjà livrée, inutilisée en v1) ; colonne de la scène plus large ; une goutte tombe dans le verre et la surface du vin ondule ; la liste des six vins se touche et la scène file jusqu'au vin choisi.
+- **Accueil, téléphone** : la photo des coteaux des Maranges est visible en haut de la section (elle était presque masquée par le dégradé).
+- **Les vins** : les bouteilles de l'étagère se soulèvent au survol avec leur nom, et mènent à leur fiche, qui s'éclaire ; les fiches sans photo montrent la bouteille au trait doré sur fond de cave et s'inclinent au survol ; la ligne « Millésime » en double est retirée des fiches.
+- **Le domaine** : des rangs de vigne en pointillés se dessinent sous le grand 2,5 ha (au lieu des rayons) ; la photo des rangs d'automne est visible sur téléphone.
+- **Où trouver** : une petite carte à côté de la liste suit le pays choisi (épingle rouge, nom affiché, autres pays estompés).
+- **Visites et contact** : formulaire en trois étapes (votre demande, vous, votre message) avec barre de progression, vérification à chaque étape et récapitulatif avant l'envoi ; préremplissage depuis les autres pages conservé ; sans JavaScript, les trois blocs restent à la suite.
+- **Partout** : boutons principaux magnétiques à la souris, mention « Illustration générée » à 13 px, ligne en français sur la 404, numéro de version des fichiers passé à 2.
+
 ## v1 · 3 décembre 2026
 
 La base de la maquette, en anglais (par défaut) et en français.

@@ -1,0 +1,16 @@
+{
+ "id": "20261204-124106-complet-cible-partiel",
+ "date": "2026-12-04T12:47:04.982Z",
+ "niveau": "complet",
+ "pages": "/,/fr,/fr/vins,/vins,/fr/ou-trouver,/ou-trouver",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
+ "echecs": 2,
+ "aRegarder": 6,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

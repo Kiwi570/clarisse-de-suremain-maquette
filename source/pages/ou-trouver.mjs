@@ -15,7 +15,7 @@ export default (c) => {
       <p class="surtitre" data-anime="gsap" data-tete>${c.t('ou.tete.surtitre')}</p>
       <h1 class="ot-titre" data-anime="gsap" data-tete>${c.t('ou.tete.titre')}</h1>
       <p class="ot-intro masque-ecran-bas" data-anime="gsap" data-tete>${c.t('ou.tete.texte')}</p>
-      <p class="ot-actions" data-anime="gsap" data-tete><a class="bouton" href="#liste" data-action-principale>${c.t('ou.tete.action')}</a><span class="ot-info" data-info-cle>${c.t('ou.tete.info')}</span></p>
+      <p class="ot-actions" data-anime="gsap" data-tete><a class="bouton" href="#liste" data-action-principale data-survol="magnetique">${c.t('ou.tete.action')}</a><span class="ot-info" data-info-cle>${c.t('ou.tete.info')}</span></p>
     </div>
     <figure class="ot-carte" data-iris-centre data-effet="arcs" data-visuel>
       ${carte(P, P.domaine, { theme: 'sombre', arcs: true })}
@@ -26,7 +26,10 @@ export default (c) => {
 
 <section class="liste clair" id="liste">
   <div class="conteneur">
-    <h2 data-anime="lignes">${L('titre')}</h2>
+    <div class="liste-tete">
+      <h2 data-anime="lignes">${L('titre')}</h2>
+      <figure class="liste-carte" data-visuel data-effet="carte-choix" aria-hidden="true">${carte(P, P.domaine, { theme: 'clair' })}</figure>
+    </div>
     <div class="filtres filtres--pays" role="group" aria-label="${c.s('ou.tete.action')}">
       <button type="button" class="filtre" data-pays="tous" aria-pressed="true">${L('tous')}</button>
       ${pays.map((p) => html`<button type="button" class="filtre" data-pays="${p.id}" aria-pressed="false">${p.nom} <span class="filtre-n">${p.adresses.length}</span></button>`)}

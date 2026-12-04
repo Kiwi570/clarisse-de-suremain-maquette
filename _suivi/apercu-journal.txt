@@ -1,13 +1,13 @@
 Aperçu de / · dossier /home/claude/clarisse-de-suremain-maquette/_audit/apercu
-  ordinateur : intro 2.6 s, défilement 17.6 s, voile vers /vins · accueil-ordinateur.mp4 (1769 Ko)
-  telephone : intro 2.6 s, défilement 20 s, voile vers /fr · accueil-telephone.mp4 (861 Ko)
+  ordinateur : intro 2.7 s, défilement 17.6 s, aucun passage de page (pas de lien de menu visible) · accueil-ordinateur.mp4 (2082 Ko)
+  telephone : intro 2.7 s, défilement 20 s, voile vers /fr · accueil-telephone.mp4 (895 Ko)
   planche.jpg (avec la vitrine en tête)
-  ordinateur : premier écran, 6 % bouge seul en 2 s, 2 % réagit à la souris : A REGARDER, rien ne bouge seul après l’intro (une petite boucle discrète tirée du métier est attendue)
-  telephone : premier écran, 1 % bouge seul en 2 s : A REGARDER, rien ne bouge seul après l’intro (une petite boucle discrète tirée du métier est attendue)
-  ordinateur : le moment occupe 99 % de l’écran, scène de 5,5 écran(s), en place pendant le défilement, 13 % de l’écran change du début à la fin
+  ordinateur : premier écran, 22 % bouge seul en 2 s, 5 % réagit à la souris
+  telephone : premier écran, 14 % bouge seul en 2 s
+  ordinateur : le moment occupe 99 % de l’écran, scène de 5,5 écran(s), en place pendant le défilement, 18 % de l’écran change du début à la fin
   téléphone : le moment occupe 100 % de l’écran, scène de 5,5 écran(s), en place pendant le défilement, 13 % de l’écran change du début à la fin
   ordinateur : accueil de 11.9 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 22
-  telephone : accueil de 13.9 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 24
+  telephone : accueil de 14.2 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 24
   images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
   Les trois questions du moment, à vérifier sur le film du TÉLÉPHONE : occupe-t-il l’écran ? est-ce le visiteur qui le fait avancer ? la phrase « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… » est-elle vraie ?
   À regarder soi-même avant de l’envoyer, à côté de la planche des favorites (_suivi/favoris.jpg) : l’accueil est-il à leur niveau, sans leur ressembler ?

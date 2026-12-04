@@ -97,7 +97,8 @@
    "demander": "Demander ce vin",
    "tous": "Voir les six vins",
    "note": "La gamme change à chaque millésime et les quantités varient. Prix sur demande.",
-   "decor": "Dessin d'une cave : une pipette en verre tire chaque vin d'un fût et le verse dans un verre de dégustation."
+   "decor": "Dessin d'une cave : une pipette en verre tire chaque vin d'un fût et le verse dans un verre de dégustation.",
+   "allerA": "Aller à {vin}"
   },
   "clarisse": {
    "surtitre": "Clarisse",
@@ -159,7 +160,8 @@
    "action": "Demander les disponibilités",
    "info": "Prix sur demande",
    "info2": "Millésimes 2023 à 2025",
-   "etagere": "Six silhouettes de bouteilles posées sur une étagère"
+   "etagere": "Six silhouettes de bouteilles posées sur une étagère",
+   "voir": "Voir la fiche {vin}"
   },
   "filtres": {
    "legende": "Afficher",
@@ -287,7 +289,16 @@
    "envoyer": "Envoyer la demande",
    "rgpd": "Vos coordonnées servent uniquement à répondre à cette demande.",
    "confidentialite": "Politique de confidentialité : à compléter",
-   "simule": "Formulaire simulé : rien n'est envoyé. Sur le site final, la demande partira vers le domaine."
+   "simule": "Formulaire simulé : rien n'est envoyé. Sur le site final, la demande partira vers le domaine.",
+   "etape1": "Votre demande",
+   "etape2": "Vous",
+   "etape3": "Votre message",
+   "suivant": "Suivant",
+   "precedent": "Retour",
+   "compte": "Étape {n} sur 3",
+   "recap": "Récapitulatif",
+   "requis": "Ce champ est à remplir.",
+   "emailFaux": "Adresse e-mail à vérifier."
   },
   "adresse": {
    "titre": "Le domaine",
@@ -300,6 +311,8 @@
   "titre": "Cette page est restée en cave",
   "texte": "L'adresse a peut-être changé. Les vins, le domaine et les cavistes sont toujours là.",
   "retour": "Retour à l'accueil",
-  "alt": "Une place vide dans une rangée de fûts"
+  "alt": "Une place vide dans une rangée de fûts",
+  "autre": "This page stayed in the cellar: the address may have changed.",
+  "autreRetour": "Back to the home page in English"
  }
 }

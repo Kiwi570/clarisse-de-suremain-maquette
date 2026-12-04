@@ -30,8 +30,10 @@ export function scenePipette(vins) {
     <path class="ps-reflet" d="M-13 -175 L-13 -282"/>
   </g>
   <line class="ps-filet" x1="505" y1="502" x2="505" y2="502"/>
+  <circle class="ps-goutte" cx="505" cy="500" r="3.2"/>
   <g class="ps-verre" transform="translate(505 520) scale(1.25)">
-    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="64" width="80" height="0"/></g>
+    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="64" width="80" height="0"/><ellipse class="ps-surface" cx="0" cy="18" rx="30" ry="3.2"/></g>
+    <path class="ps-eclat" d="M-24 8 C-26 22 -23 36 -14 46"/>
     <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
   </g>`)}</svg>`;
 }
@@ -79,8 +81,8 @@ export function carte(pays, domaine, { theme = 'sombre', arcs = false } = {}) {
   <img class="carte-fond" src="/assets/images/monde-${theme}.svg" alt="" width="1000" height="520" loading="lazy">
   <svg class="carte-dessus" viewBox="0 0 1000 520" aria-hidden="true" focusable="false">${brut(
     (arcs ? liste.map(arc).join('') : '')
-    + liste.map((p, i) => `<g class="carte-epingle" style="--i:${i}" transform="translate(${p.x} ${p.y})"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g>`).join('')
+    + liste.map((p, i) => `<g class="carte-epingle" data-pays="${p.id}" style="--i:${i}" transform="translate(${p.x} ${p.y})"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g>`).join('')
     + `<g class="carte-domaine" transform="translate(${domaine.x} ${domaine.y})"><circle class="carte-onde" r="10"/><circle r="4" class="carte-centre"/></g>`)}</svg>
-  <ul class="carte-noms">${liste.map((p, i) => html`<li style="left:${(p.x / 10).toFixed(2)}%;top:${(p.y / 5.2).toFixed(2)}%;--i:${i}" class="carte-nom carte-nom--${p.id}">${p.nom}</li>`)}</ul>
+  <ul class="carte-noms">${liste.map((p, i) => html`<li style="left:${(p.x / 10).toFixed(2)}%;top:${(p.y / 5.2).toFixed(2)}%;--i:${i}" class="carte-nom carte-nom--${p.id}" data-pays="${p.id}">${p.nom}</li>`)}</ul>
 </div>`;
 }

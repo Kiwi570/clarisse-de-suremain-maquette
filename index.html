@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1">
+<html lang="en" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,14 +38,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#16110E">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -135,9 +135,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="pipette-tete">
       <p class="surtitre">The range · vintages 2023 to 2025</p>
       <h2 id="pipette-titre" class="pipette-titre">Six wines, drawn one by one</h2>
-      <ol class="pipette-index"><li style="--teinte:#E4C566" data-i="0" class="est-courant"><span class="pi-num">01</span><span class="pi-nom">Pernand-Vergelesses</span><span class="pi-an">2024</span></li><li style="--teinte:#DDB653" data-i="1" class=""><span class="pi-num">02</span><span class="pi-nom">Maranges blanc</span><span class="pi-an">2023</span></li><li style="--teinte:#EADB98" data-i="2" class=""><span class="pi-num">03</span><span class="pi-nom">Arpète</span><span class="pi-an">2025</span></li><li style="--teinte:#7E1A2A" data-i="3" class=""><span class="pi-num">04</span><span class="pi-nom">Monthelie 1er Cru « Les Clous »</span><span class="pi-an">2024</span></li><li style="--teinte:#962438" data-i="4" class=""><span class="pi-num">05</span><span class="pi-nom">Monthelie « Les Sous Cours »</span><span class="pi-an">2024</span></li><li style="--teinte:#A8344A" data-i="5" class=""><span class="pi-num">06</span><span class="pi-nom">Les Noces</span><span class="pi-an">2023</span></li></ol>
+      <ol class="pipette-index"><li style="--teinte:#E4C566" data-i="0" class="est-courant"><button type="button" class="pi-bouton" data-aller="0" aria-label="Go to Pernand-Vergelesses 2024"><span class="pi-num">01</span><span class="pi-nom">Pernand-Vergelesses</span><span class="pi-an">2024</span></button></li><li style="--teinte:#DDB653" data-i="1" class=""><button type="button" class="pi-bouton" data-aller="1" aria-label="Go to Maranges blanc 2023"><span class="pi-num">02</span><span class="pi-nom">Maranges blanc</span><span class="pi-an">2023</span></button></li><li style="--teinte:#EADB98" data-i="2" class=""><button type="button" class="pi-bouton" data-aller="2" aria-label="Go to Arpète 2025"><span class="pi-num">03</span><span class="pi-nom">Arpète</span><span class="pi-an">2025</span></button></li><li style="--teinte:#7E1A2A" data-i="3" class=""><button type="button" class="pi-bouton" data-aller="3" aria-label="Go to Monthelie 1er Cru « Les Clous » 2024"><span class="pi-num">04</span><span class="pi-nom">Monthelie 1er Cru « Les Clous »</span><span class="pi-an">2024</span></button></li><li style="--teinte:#962438" data-i="4" class=""><button type="button" class="pi-bouton" data-aller="4" aria-label="Go to Monthelie « Les Sous Cours » 2024"><span class="pi-num">05</span><span class="pi-nom">Monthelie « Les Sous Cours »</span><span class="pi-an">2024</span></button></li><li style="--teinte:#A8344A" data-i="5" class=""><button type="button" class="pi-bouton" data-aller="5" aria-label="Go to Les Noces 2023"><span class="pi-num">06</span><span class="pi-nom">Les Noces</span><span class="pi-an">2023</span></button></li></ol>
     </div>
     <div class="pipette-scene" data-effet="pipette">
+      <figure class="media pipette-fond" data-grok style="--cadrage:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cave-fond-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 45vw">
+    <img src="/assets/images/grok/cave-fond-1280.webp" srcset="/assets/images/grok/cave-fond-1280.webp 1280w, /assets/images/grok/cave-fond-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 45vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
       <svg class="ps" viewBox="40 20 560 700" preserveAspectRatio="xMidYMid meet" focusable="false">
   <defs>
     <clipPath id="ps-interieur"><path d="M-3.5 -4 L-3.5 -118 C-3.5 -126 -19 -138 -19 -170 L-19 -290 C-19 -316 -6 -326 -5 -336 L-5 -424 L5 -424 L5 -336 C6 -326 19 -316 19 -290 L19 -170 C19 -138 3.5 -126 3.5 -118 L3.5 -4 Z"/></clipPath>
@@ -185,8 +190,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <path class="ps-reflet" d="M-13 -175 L-13 -282"/>
   </g>
   <line class="ps-filet" x1="505" y1="502" x2="505" y2="502"/>
+  <circle class="ps-goutte" cx="505" cy="500" r="3.2"/>
   <g class="ps-verre" transform="translate(505 520) scale(1.25)">
-    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="64" width="80" height="0"/></g>
+    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="64" width="80" height="0"/><ellipse class="ps-surface" cx="0" cy="18" rx="30" ry="3.2"/></g>
+    <path class="ps-eclat" d="M-24 8 C-26 22 -23 36 -14 46"/>
     <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
   </g></svg>
       <p class="visuellement-cache">Drawing of a cellar: a glass pipette draws each wine from a barrel and pours it into a tasting glass.</p>
@@ -322,8 +329,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <figure class="pays-carte" data-effet="epingles" data-visuel>
       <div class="carte carte--sombre">
   <img class="carte-fond" src="/assets/images/monde-sombre.svg" alt="" width="1000" height="520" loading="lazy">
-  <svg class="carte-dessus" viewBox="0 0 1000 520" aria-hidden="true" focusable="false"><g class="carte-epingle" style="--i:0" transform="translate(522.5 87.8)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:1" transform="translate(503.9 108)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:2" transform="translate(846.9 339)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:3" transform="translate(258 137.5)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:4" transform="translate(364.5 292.5)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:5" transform="translate(761.5 151.4)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:6" transform="translate(846.2 146.8)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:7" transform="translate(814.7 186.6)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-domaine" transform="translate(511.1 114.8)"><circle class="carte-onde" r="10"/><circle r="4" class="carte-centre"/></g></svg>
-  <ul class="carte-noms"><li style="left:52.25%;top:16.88%;--i:0" class="carte-nom carte-nom--danemark">Denmark</li><li style="left:50.39%;top:20.77%;--i:1" class="carte-nom carte-nom--france">France</li><li style="left:84.69%;top:65.19%;--i:2" class="carte-nom carte-nom--australie">Australia</li><li style="left:25.80%;top:26.44%;--i:3" class="carte-nom carte-nom--etats-unis">United States</li><li style="left:36.45%;top:56.25%;--i:4" class="carte-nom carte-nom--bresil">Brazil</li><li style="left:76.15%;top:29.12%;--i:5" class="carte-nom carte-nom--chine">China</li><li style="left:84.62%;top:28.23%;--i:6" class="carte-nom carte-nom--japon">Japan</li><li style="left:81.47%;top:35.88%;--i:7" class="carte-nom carte-nom--taiwan">Taiwan</li></ul>
+  <svg class="carte-dessus" viewBox="0 0 1000 520" aria-hidden="true" focusable="false"><g class="carte-epingle" data-pays="danemark" style="--i:0" transform="translate(522.5 87.8)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" data-pays="france" style="--i:1" transform="translate(503.9 108)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" data-pays="australie" style="--i:2" transform="translate(846.9 339)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" data-pays="etats-unis" style="--i:3" transform="translate(258 137.5)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" data-pays="bresil" style="--i:4" transform="translate(364.5 292.5)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" data-pays="chine" style="--i:5" transform="translate(761.5 151.4)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" data-pays="japon" style="--i:6" transform="translate(846.2 146.8)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" data-pays="taiwan" style="--i:7" transform="translate(814.7 186.6)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-domaine" transform="translate(511.1 114.8)"><circle class="carte-onde" r="10"/><circle r="4" class="carte-centre"/></g></svg>
+  <ul class="carte-noms"><li style="left:52.25%;top:16.88%;--i:0" class="carte-nom carte-nom--danemark" data-pays="danemark">Denmark</li><li style="left:50.39%;top:20.77%;--i:1" class="carte-nom carte-nom--france" data-pays="france">France</li><li style="left:84.69%;top:65.19%;--i:2" class="carte-nom carte-nom--australie" data-pays="australie">Australia</li><li style="left:25.80%;top:26.44%;--i:3" class="carte-nom carte-nom--etats-unis" data-pays="etats-unis">United States</li><li style="left:36.45%;top:56.25%;--i:4" class="carte-nom carte-nom--bresil" data-pays="bresil">Brazil</li><li style="left:76.15%;top:29.12%;--i:5" class="carte-nom carte-nom--chine" data-pays="chine">China</li><li style="left:84.62%;top:28.23%;--i:6" class="carte-nom carte-nom--japon" data-pays="japon">Japan</li><li style="left:81.47%;top:35.88%;--i:7" class="carte-nom carte-nom--taiwan" data-pays="taiwan">Taiwan</li></ul>
 </div>
       <figcaption class="visuellement-cache">World map with the eight countries where the wines are sold</figcaption>
     </figure>

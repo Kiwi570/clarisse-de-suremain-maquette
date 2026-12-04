@@ -1,13 +1,16 @@
 {
- "id": "20261203-200018-rapide-cible",
- "date": "2026-12-03T20:08:38.673Z",
- "niveau": "rapide",
- "pages": "/,/fr",
- "etapes": "toutes",
- "version": "1",
+ "id": "20261204-124720-complet-cible-partiel",
+ "date": "2026-12-04T12:50:22.266Z",
+ "niveau": "complet",
+ "pages": "/,/fr/vins,/vins",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
  "echecs": 0,
- "aRegarder": 4,
- "nonLances": 1,
+ "aRegarder": 5,
+ "nonLances": 0,
  "manquants": 0,
  "statut": "complet"
 }

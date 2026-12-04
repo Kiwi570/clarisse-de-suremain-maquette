@@ -1,37 +1,14 @@
 … fichiers
   fait en 0 s
-… ouverture
-  fait en 13 s
 … mesures
-  fait en 21 s
+  17/117
+  42/117
+  63/117
+  88/117
+  117/117
+  fait en 154 s
 … mesures:balayage
-  fait en 0 s
-… films
-  fait en 62 s
-… bords
-  fait en 21 s
-… parcours:intro
   fait en 28 s
-… parcours:menu
-  fait en 4 s
-… parcours:liens
-  fait en 105 s
-… parcours:hauteur
-  fait en 16 s
-… parcours:projet
-  fait en 0 s
-… ecran
-  fait en 5 s
-… fluidite
-  fait en 89 s
-… mouvement
-  fait en 61 s
-… vitesse
-  fait en 7 s
-… captures
-  fait en 66 s
-… safari
-  fait en 0 s
 
-Échecs : 0 · À regarder : 4 · Non lancé : 1
-Rapport : /home/claude/clarisse-de-suremain-maquette/_audit/rapport/rapport.md (passe 20261203-200018-rapide-cible)
+Échecs : 0 · À regarder : 5 · Non lancé : 0
+Rapport : /home/claude/clarisse-de-suremain-maquette/_audit/rapport/rapport.md (passe 20261204-124720-complet-cible-partiel)
