@@ -98,7 +98,11 @@
    "tous": "See the six wines",
    "note": "The range changes with each vintage, and quantities vary. Prices on request.",
    "decor": "Drawing of a cellar: a glass pipette draws each wine from a barrel and pours it into a tasting glass.",
-   "allerA": "Go to {vin}"
+   "allerA": "Go to {vin}",
+   "finalSur": "The range",
+   "finalTitre": "Six glasses, side by side",
+   "finalTexte": "Three whites and three reds, four grapes, vintages 2023 to 2025: the whole range on one tasting board.",
+   "finalAction": "Ask for availability"
   },
   "clarisse": {
    "surtitre": "Clarisse",

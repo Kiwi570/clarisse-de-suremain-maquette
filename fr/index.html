@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,14 +38,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#16110E">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -148,54 +148,79 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <clipPath id="ps-interieur"><path d="M-3.5 -4 L-3.5 -118 C-3.5 -126 -19 -138 -19 -170 L-19 -290 C-19 -316 -6 -326 -5 -336 L-5 -424 L5 -424 L5 -336 C6 -326 19 -316 19 -290 L19 -170 C19 -138 3.5 -126 3.5 -118 L3.5 -4 Z"/></clipPath>
     <clipPath id="ps-coupe"><path d="M-33 0 C-35 22 -30 52 -6 64 L6 64 C30 52 35 22 33 0 Z"/></clipPath>
     <linearGradient id="ps-fondu" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <mask id="ps-masque" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="720"><rect x="0" y="0" width="600" height="720" fill="url(#ps-fondu)"/></mask>
-    <radialGradient id="ps-lueur" cx="50%" cy="55%" r="50%"><stop offset="0" stop-color="#C9A55C" stop-opacity=".16"/><stop offset="1" stop-color="#C9A55C" stop-opacity="0"/></radialGradient>
+    <mask id="ps-masque" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="720"><rect x="40" y="0" width="560" height="720" fill="url(#ps-fondu)"/></mask>
   </defs>
-  <ellipse cx="300" cy="470" rx="300" ry="250" fill="url(#ps-lueur)"/>
-  <g mask="url(#ps-masque)"><g class="ps-rangee"><g class="ps-fut" transform="translate(300 0)" data-i="0">
+  <g class="ps-cave" mask="url(#ps-masque)"><g transform="translate(0 -60)"><g class="ps-rangee"><g class="ps-fut" transform="translate(320 0)" data-i="0">
   <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
   <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
   <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
   <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
-</g><g class="ps-fut" transform="translate(570 0)" data-i="1">
+</g><g class="ps-fut" transform="translate(590 0)" data-i="1">
   <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
   <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
   <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
   <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
-</g><g class="ps-fut" transform="translate(840 0)" data-i="2">
+</g><g class="ps-fut" transform="translate(860 0)" data-i="2">
   <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
   <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
   <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
   <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
-</g><g class="ps-fut" transform="translate(1110 0)" data-i="3">
+</g><g class="ps-fut" transform="translate(1130 0)" data-i="3">
   <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
   <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
   <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
   <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
-</g><g class="ps-fut" transform="translate(1380 0)" data-i="4">
+</g><g class="ps-fut" transform="translate(1400 0)" data-i="4">
   <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
   <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
   <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
   <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
-</g><g class="ps-fut" transform="translate(1650 0)" data-i="5">
+</g><g class="ps-fut" transform="translate(1670 0)" data-i="5">
   <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
   <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
   <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
   <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
 </g></g>
-  <path class="ps-chantier" d="M0 641 H600 M0 656 H600"/></g>
-  <g class="ps-pipette" transform="translate(300 400) scale(.86)">
+  <path class="ps-chantier" d="M0 641 H640 M0 656 H640"/></g></g>
+  <g class="ps-planche-g"><rect class="ps-planche" x="72" y="688" width="496" height="11" rx="3"/><path class="ps-planche-fil" d="M78 688 H562"/></g>
+  <g class="ps-verres"><g class="ps-verre" data-i="0" style="--teinte:#E4C566" transform="translate(125 576) scale(.78)"><g class="ps-verre-in">
+    <ellipse class="ps-ombre" cx="0" cy="145" rx="30" ry="4"/>
+    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="18" width="80" height="46"/><ellipse class="ps-surface" cx="0" cy="18" rx="30" ry="3.2"/></g>
+    <path class="ps-eclat" d="M-24 8 C-26 22 -23 36 -14 46"/>
+    <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
+  </g></g><g class="ps-verre" data-i="1" style="--teinte:#DDB653" transform="translate(203 576) scale(.78)"><g class="ps-verre-in">
+    <ellipse class="ps-ombre" cx="0" cy="145" rx="30" ry="4"/>
+    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="18" width="80" height="46"/><ellipse class="ps-surface" cx="0" cy="18" rx="30" ry="3.2"/></g>
+    <path class="ps-eclat" d="M-24 8 C-26 22 -23 36 -14 46"/>
+    <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
+  </g></g><g class="ps-verre" data-i="2" style="--teinte:#EADB98" transform="translate(281 576) scale(.78)"><g class="ps-verre-in">
+    <ellipse class="ps-ombre" cx="0" cy="145" rx="30" ry="4"/>
+    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="18" width="80" height="46"/><ellipse class="ps-surface" cx="0" cy="18" rx="30" ry="3.2"/></g>
+    <path class="ps-eclat" d="M-24 8 C-26 22 -23 36 -14 46"/>
+    <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
+  </g></g><g class="ps-verre" data-i="3" style="--teinte:#7E1A2A" transform="translate(359 576) scale(.78)"><g class="ps-verre-in">
+    <ellipse class="ps-ombre" cx="0" cy="145" rx="30" ry="4"/>
+    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="18" width="80" height="46"/><ellipse class="ps-surface" cx="0" cy="18" rx="30" ry="3.2"/></g>
+    <path class="ps-eclat" d="M-24 8 C-26 22 -23 36 -14 46"/>
+    <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
+  </g></g><g class="ps-verre" data-i="4" style="--teinte:#962438" transform="translate(437 576) scale(.78)"><g class="ps-verre-in">
+    <ellipse class="ps-ombre" cx="0" cy="145" rx="30" ry="4"/>
+    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="18" width="80" height="46"/><ellipse class="ps-surface" cx="0" cy="18" rx="30" ry="3.2"/></g>
+    <path class="ps-eclat" d="M-24 8 C-26 22 -23 36 -14 46"/>
+    <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
+  </g></g><g class="ps-verre" data-i="5" style="--teinte:#A8344A" transform="translate(515 576) scale(.78)"><g class="ps-verre-in">
+    <ellipse class="ps-ombre" cx="0" cy="145" rx="30" ry="4"/>
+    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="18" width="80" height="46"/><ellipse class="ps-surface" cx="0" cy="18" rx="30" ry="3.2"/></g>
+    <path class="ps-eclat" d="M-24 8 C-26 22 -23 36 -14 46"/>
+    <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
+  </g></g></g>
+  <g class="ps-pipette" transform="translate(300 340) scale(.72)">
     <g clip-path="url(#ps-interieur)"><rect class="ps-vin" x="-30" y="0" width="60" height="0"/></g>
     <path class="ps-verre-tube" d="M-5 -2 L-5 -118 C-5 -127 -21 -138 -21 -170 L-21 -290 C-21 -318 -8 -328 -7 -337 L-7 -426 C-7 -431 -11 -432 -11 -436 L11 -436 C11 -432 7 -431 7 -426 L7 -337 C8 -328 21 -318 21 -290 L21 -170 C21 -138 5 -127 5 -118 L5 -2 C5 1 -5 1 -5 -2 Z"/>
     <path class="ps-reflet" d="M-13 -175 L-13 -282"/>
   </g>
-  <line class="ps-filet" x1="505" y1="502" x2="505" y2="502"/>
-  <circle class="ps-goutte" cx="505" cy="500" r="3.2"/>
-  <g class="ps-verre" transform="translate(505 520) scale(1.25)">
-    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="64" width="80" height="0"/><ellipse class="ps-surface" cx="0" cy="18" rx="30" ry="3.2"/></g>
-    <path class="ps-eclat" d="M-24 8 C-26 22 -23 36 -14 46"/>
-    <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
-  </g></svg>
+  <line class="ps-filet" x1="320" y1="562" x2="320" y2="562"/>
+  <circle class="ps-goutte" cx="320" cy="562" r="3"/></svg>
       <p class="visuellement-cache">Dessin d&#39;une cave : une pipette en verre tire chaque vin d&#39;un fût et le verse dans un verre de dégustation.</p>
     </div>
     <div class="pipette-fiches">
@@ -254,7 +279,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <p class="pf-mot">Deux cépages dans une même cuvée.</p>
         <p class="pf-actions"><a href="/fr/visites?sujet=dispo&amp;vin=les-noces-2023#formulaire" class="bouton bouton--petit" data-libelle="Visites et contact">Demander ce vin</a></p>
       </article>
-      <p class="pipette-note">La gamme change à chaque millésime et les quantités varient. Prix sur demande. <a href="/fr/vins" class="lien-fleche" data-libelle="Les vins">Voir les six vins</a></p>
+      <article class="pf pf-final" data-i="6" style="--teinte:#C9A55C">
+        <p class="pf-haut"><span class="pf-num">La gamme</span><span class="pf-couleur"><span class="pastille pastille--duo"></span>Blancs · Rouges</span></p>
+        <h3 class="pf-nom">Six verres, côte à côte</h3>
+        <p class="pf-mot pf-mot--final">Trois blancs et trois rouges, quatre cépages, millésimes 2023 à 2025 : toute la gamme sur une planche de dégustation.</p>
+        <p class="pf-actions"><a href="/fr/visites?sujet=dispo#formulaire" class="bouton bouton--petit" data-libelle="Visites et contact">Demander les disponibilités</a> <a href="/fr/vins" class="lien-fleche" data-libelle="Les vins">Voir les six vins</a></p>
+      </article>
+      <p class="pipette-note">La gamme change à chaque millésime et les quantités varient. Prix sur demande.</p>
     </div>
   </div>
 </section>

@@ -98,7 +98,11 @@
    "tous": "Voir les six vins",
    "note": "La gamme change à chaque millésime et les quantités varient. Prix sur demande.",
    "decor": "Dessin d'une cave : une pipette en verre tire chaque vin d'un fût et le verse dans un verre de dégustation.",
-   "allerA": "Aller à {vin}"
+   "allerA": "Aller à {vin}",
+   "finalSur": "La gamme",
+   "finalTitre": "Six verres, côte à côte",
+   "finalTexte": "Trois blancs et trois rouges, quatre cépages, millésimes 2023 à 2025 : toute la gamme sur une planche de dégustation.",
+   "finalAction": "Demander les disponibilités"
   },
   "clarisse": {
    "surtitre": "Clarisse",

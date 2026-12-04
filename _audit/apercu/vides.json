@@ -1,14 +1,14 @@
 [
  {
   "nom": "ordinateur",
-  "ecrans": 11.9,
-  "echantillons": 22,
+  "ecrans": 11.3,
+  "echantillons": 21,
   "vides": []
  },
  {
   "nom": "telephone",
-  "ecrans": 14.2,
-  "echantillons": 24,
+  "ecrans": 13.5,
+  "echantillons": 23,
   "vides": []
  }
 ]

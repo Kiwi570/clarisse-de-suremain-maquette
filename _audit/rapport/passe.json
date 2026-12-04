@@ -1,16 +1,13 @@
 {
- "id": "20261204-124720-complet-cible-partiel",
- "date": "2026-12-04T12:50:22.266Z",
- "niveau": "complet",
- "pages": "/,/fr/vins,/vins",
- "etapes": [
-  "fichiers",
-  "mesures"
- ],
- "version": "2",
+ "id": "20261204-141601-standard",
+ "date": "2026-12-04T14:35:19.970Z",
+ "niveau": "standard",
+ "pages": "toutes",
+ "etapes": "toutes",
+ "version": "3",
  "echecs": 0,
- "aRegarder": 5,
- "nonLances": 0,
+ "aRegarder": 11,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }

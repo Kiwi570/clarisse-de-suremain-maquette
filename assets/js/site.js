@@ -1,7 +1,7 @@
 /* Effets propres au Domaine Clarisse de Suremain. Le socle gère l'ouverture, les transitions, l'en-tête, le menu,
    les boucles, les mesures et la bibliothèque d'effets (posés par attributs dans les pages).
    Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, versObjet, quand, aller } from './socle/index.js?v=2';
+import { demarrer, boucle, versObjet, quand, aller } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -42,73 +42,110 @@ function poussiere() {
   });
 }
 
-/* Le moment : la pipette tire les six cuvées une à une, au défilement. Une étape = une unité de la timeline :
-   la rangée glisse jusqu'au fût suivant, la pipette plonge, se remplit, passe au-dessus du verre, verse ; puis un arrêt. */
+/* Le moment : la planche de dégustation. Au défilement, la pipette tire chaque cuvée de son fût et la verse dans un
+   nouveau verre de la planche ; les verres restent pleins, la lueur de la cave passe de l'or des blancs au rubis des
+   rouges, et le rythme accélère (cérémonie complète pour le premier vin, puis un geste). À la fin, la pipette s'efface :
+   les six verres côte à côte montrent la gamme. Les fûts, les verres et la liste se touchent pour aller à un vin. */
 function scenePipette() {
   const section = $('.pipette');
   if (!section || !gsap || !ST() || document.documentElement.classList.contains('secours')) return;
-  const svg = $('.ps', section);
-  const vins = $$('.pf', section).map((f) => f.style.getPropertyValue('--teinte').trim());
-  const index = $$('.pipette-index li', section);
+  const svg = $('.ps', section), scene = $('.pipette-scene', section);
+  /* Sur téléphone, le dessin prend toute la largeur : on coupe le haut de la cave plutôt que de rapetisser la planche. */
+  const cadrer = () => {
+    const r = scene.getBoundingClientRect();
+    const large = innerWidth <= 760 && r.width / Math.max(1, r.height) > 0.8;
+    svg.setAttribute('preserveAspectRatio', large ? 'xMidYMax slice' : 'xMidYMid meet');
+  };
+  cadrer();
+  if ('ResizeObserver' in window) new ResizeObserver(cadrer).observe(scene);
+  const vins = $$('.pf:not(.pf-final)', section).map((f) => f.style.getPropertyValue('--teinte').trim());
+  const n = vins.length;
+  const index = $$('.pipette-index li', section), liste = $('.pipette-index', section);
   const fiches = $$('.pf', section);
-  const pip = $('.ps-pipette', svg), vin = $('.ps-vin', svg), verreVin = $('.ps-verre-vin', svg), filet = $('.ps-filet', svg), rangee = $('.ps-rangee', svg);
-  const goutte = $('.ps-goutte', svg), surface = $('.ps-surface', svg);
-  const REPOS = { x: 300, y: 400 }, BAS = { x: 300, y: 478 }, VERRE = { x: 505, y: 498 };
-  const L = 300, NIVEAU = 46;
+  const pip = $('.ps-pipette', svg), vin = $('.ps-vin', svg), filet = $('.ps-filet', svg), rangee = $('.ps-rangee', svg), goutte = $('.ps-goutte', svg);
+  const verres = $$('.ps-verre', svg), vinsV = verres.map((g) => $('.ps-verre-vin', g)), surfaces = verres.map((g) => $('.ps-surface', g));
+  const xs = verres.map((g) => parseFloat(g.getAttribute('transform').match(/translate\(([\d.]+)/)[1]));
+  const ECH = 0.72, L = 300, NIV = 46, BORD = 576, FOND = 576 + 0.78 * 64, SURF = 576 + 0.78 * (64 - NIV);
+  const place = (x, y) => ({ attr: { transform: `translate(${x} ${y}) scale(${ECH})` } });
+  const lueur = (t, a) => { const h = t.replace('#', ''); return `rgba(${parseInt(h.slice(0, 2), 16)}, ${parseInt(h.slice(2, 4), 16)}, ${parseInt(h.slice(4, 6), 16)}, ${a})`; };
+  /* Départ : verres vides, pipette au-dessus du premier fût. */
+  vinsV.forEach((r) => gsap.set(r, { attr: { y: 64, height: 0 } }));
+  gsap.set(surfaces, { opacity: 0 });
+  gsap.set([goutte, filet], { opacity: 0 });
+  gsap.set(pip, place(320, 340));
+  gsap.set(scene, { '--lueur': lueur(vins[0], 0.26) });
   const tl = gsap.timeline({ defaults: { ease: 'power2.inOut' }, paused: true });
-  const place = (p) => ({ attr: { transform: `translate(${p.x} ${p.y}) scale(.86)` } });
-  gsap.set(pip, place(REPOS));
+  const debuts = [], durees = [];
+  let t = 0.03;
   vins.forEach((teinte, i) => {
-    const b = i + 0.04;
-    if (i > 0) {
-      tl.to(surface, { opacity: 0, duration: 0.04 }, b)
-        .to(verreVin, { attr: { y: 64, height: 0 }, duration: 0.1, ease: 'power1.in' }, b)
-        .to(rangee, { x: -270 * i, duration: 0.16 }, b)
-        .to(pip, { ...place(REPOS), duration: 0.16 }, b);
-    }
-    tl.set(svg, { '--vin-teinte': teinte }, b + 0.12)
-      .to(pip, { ...place(BAS), duration: 0.12, ease: 'power2.in' }, b + 0.16)
-      .fromTo(vin, { attr: { y: 0, height: 0 } }, { attr: { y: -L, height: L }, duration: 0.12, ease: 'none', immediateRender: false }, b + 0.28)
-      .to(pip, { ...place(VERRE), duration: 0.14 }, b + 0.4)
-      .fromTo(filet, { attr: { y2: 502 } }, { attr: { y2: 520 + 1.25 * (64 - NIVEAU / 2) }, duration: 0.03, ease: 'none', immediateRender: false }, b + 0.54)
-      .to(vin, { attr: { y: 0, height: 0 }, duration: 0.12, ease: 'none' }, b + 0.55)
-      .fromTo(verreVin, { attr: { y: 64, height: 0 } }, { attr: { y: 64 - NIVEAU, height: NIVEAU }, duration: 0.12, ease: 'power1.out', immediateRender: false }, b + 0.56)
-      .to(filet, { attr: { y1: 520 + 1.25 * (64 - NIVEAU), y2: 520 + 1.25 * (64 - NIVEAU) }, duration: 0.03, ease: 'none' }, b + 0.66)
-      .set(filet, { attr: { y1: 502, y2: 502 } }, b + 0.7)
-      .fromTo(surface, { opacity: 0, scaleX: 0.6 }, { opacity: 1, scaleX: 1, duration: 0.05, immediateRender: false, transformOrigin: '50% 50%' }, b + 0.66)
-      .fromTo(goutte, { attr: { cy: 500 }, opacity: 1 }, { attr: { cy: 520 + 1.25 * (64 - NIVEAU) }, opacity: 0, duration: 0.06, ease: 'power2.in', immediateRender: false }, b + 0.71)
-      .to(surface, { scaleX: 0.9, duration: 0.025, repeat: 3, yoyo: true, ease: 'sine.inOut' }, b + 0.76);
+    const d = i === 0 ? 1 : 0.62, b = t;
+    debuts.push(b); durees.push(d);
+    if (i > 0) tl.to(rangee, { x: -270 * i, duration: 0.2 * d }, b).to(pip, { ...place(320, 340), duration: 0.2 * d }, b);
+    tl.to(scene, { '--lueur': lueur(teinte, i < 3 ? 0.26 : 0.34), duration: 0.3 * d, ease: 'none' }, b)
+      .set(svg, { '--vin-teinte': teinte }, b + 0.15 * d)
+      .to(pip, { ...place(320, 418), duration: 0.12 * d, ease: 'power2.in' }, b + 0.2 * d)
+      .fromTo(vin, { attr: { y: 0, height: 0 } }, { attr: { y: -L, height: L }, duration: 0.12 * d, ease: 'none', immediateRender: false }, b + 0.32 * d)
+      .to(pip, { ...place(xs[i], 560), duration: 0.16 * d }, b + 0.44 * d)
+      .set(filet, { attr: { x1: xs[i], x2: xs[i], y1: 562, y2: 562 }, opacity: 1 }, b + 0.6 * d)
+      .to(filet, { attr: { y2: FOND - 4 }, duration: 0.03 * d, ease: 'none' }, b + 0.61 * d)
+      .to(vin, { attr: { y: 0, height: 0 }, duration: 0.13 * d, ease: 'none' }, b + 0.62 * d)
+      .fromTo(vinsV[i], { attr: { y: 64, height: 0 } }, { attr: { y: 64 - NIV, height: NIV }, duration: 0.13 * d, ease: 'power1.out', immediateRender: false }, b + 0.63 * d)
+      .to(filet, { attr: { y1: SURF, y2: SURF }, duration: 0.03 * d, ease: 'none' }, b + 0.74 * d)
+      .set(filet, { attr: { y1: 562, y2: 562 }, opacity: 0 }, b + 0.78 * d)
+      .fromTo(surfaces[i], { opacity: 0, scaleX: 0.6 }, { opacity: 1, scaleX: 1, duration: 0.05 * d, immediateRender: false, transformOrigin: '50% 50%' }, b + 0.76 * d)
+      .set(goutte, { attr: { cx: xs[i] } }, b + 0.76 * d)
+      .fromTo(goutte, { attr: { cy: 562 }, opacity: 1 }, { attr: { cy: SURF }, opacity: 0, duration: 0.06 * d, ease: 'power2.in', immediateRender: false }, b + 0.78 * d)
+      .to(surfaces[i], { scaleX: 0.9, duration: 0.025 * d, repeat: 3, yoyo: true, ease: 'sine.inOut' }, b + 0.82 * d);
+    t += d;
   });
-  gsap.set(goutte, { opacity: 0 });
-  gsap.set(surface, { opacity: 0 });
-  tl.to({}, { duration: 0.3 }, vins.length);
+  /* Finale : la pipette remonte et s'efface, la cave s'assombrit, la planche s'éclaire en or. */
+  const F = t;
+  tl.to(pip, { ...place(320, 200), duration: 0.25 }, F)
+    .to(pip, { opacity: 0, duration: 0.12, ease: 'none' }, F + 0.12)
+    .to($('.ps-cave', svg), { opacity: 0.35, duration: 0.25, ease: 'none' }, F)
+    .to(scene, { '--lueur': 'rgba(201, 165, 92, 0.3)', duration: 0.25, ease: 'none' }, F)
+    .to(verres.map((g) => $('.ps-verre-in', g)), { y: -8, duration: 0.12, stagger: 0.03, yoyo: true, repeat: 1, ease: 'sine.inOut' }, F + 0.2)
+    .to({}, { duration: 0.35 }, F + 0.3);
+  const total = tl.duration();
   let courant = 0;
+  const etapeDe = (u) => {
+    if (u >= F + 0.15) return n;
+    let k = 0;
+    for (let i = 0; i < n; i++) if (u >= debuts[i] + 0.5 * durees[i]) k = i;
+    return k;
+  };
   const montrer = (i) => {
     if (i === courant) return;
     courant = i;
-    index.forEach((li, k) => li.classList.toggle('est-courant', k === i));
-    fiches.forEach((f, k) => f.classList.toggle('est-courant', k === i));
+    index.forEach((li, k) => li.classList.toggle('est-courant', k === i || (i === n && true)));
+    liste.classList.toggle('fini', i === n);
+    fiches.forEach((f) => f.classList.toggle('est-courant', +f.dataset.i === i));
   };
   const futs = $$('.ps-fut', svg);
   let futCourant = -1;
-  const futVise = (u) => { const k = Math.max(0, Math.min(vins.length - 1, Math.round(u - 0.1))); if (k !== futCourant) { futCourant = k; futs.forEach((f, j) => f.classList.toggle('est-courant', j === k)); } };
+  const futVise = (u) => {
+    let k = 0;
+    for (let i = 0; i < n; i++) if (u >= debuts[i] + 0.1 * durees[i]) k = i;
+    if (k !== futCourant) { futCourant = k; futs.forEach((f, j) => f.classList.toggle('est-courant', j === k)); }
+  };
   futVise(0);
   const st = ST().create({
     trigger: section, start: 'top top', end: 'bottom bottom', scrub: 0.5, invalidateOnRefresh: true,
     onUpdate(self) {
-      const u = self.progress * tl.duration();
+      const u = self.progress * total;
       tl.progress(self.progress);
       futVise(u);
-      montrer(Math.max(0, Math.min(vins.length - 1, Math.floor(u - 0.45))));
+      montrer(etapeDe(u));
     },
     onRefresh(self) { tl.progress(self.progress); },
   });
-  /* L'index se touche : la scène file jusqu'au vin choisi, versé dans le verre. */
-  $$('.pi-bouton', section).forEach((b) => b.addEventListener('click', () => {
-    const i = +b.dataset.aller;
-    const p = Math.min(1, (i + 0.86) / tl.duration());
-    aller(st.start + p * (st.end - st.start));
-  }));
+  /* Aller à un vin : liste, fût ou verre. La scène file jusqu'au verre rempli. */
+  const allerA = (i) => aller(st.start + Math.min(1, (debuts[i] + 0.92 * durees[i]) / total) * (st.end - st.start));
+  $$('.pi-bouton', section).forEach((b) => b.addEventListener('click', () => allerA(+b.dataset.aller)));
+  svg.addEventListener('click', (e) => {
+    const v = e.target.closest('.ps-verre, .ps-fut');
+    if (v) allerA(+v.dataset.i);
+  });
 }
 
 /* Clarisse : les touches du clavier s'affinent en rangs, les feuilles poussent. */

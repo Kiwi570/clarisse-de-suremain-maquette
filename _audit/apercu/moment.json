@@ -3,16 +3,16 @@
   "nom": "ordinateur",
   "nombre": 1,
   "part": 99,
-  "longueur": 5.5,
+  "longueur": 4.9,
   "epingle": true,
-  "change": 18
+  "change": 17
  },
  {
   "nom": "telephone",
   "nombre": 1,
   "part": 100,
-  "longueur": 5.5,
+  "longueur": 4.9,
   "epingle": true,
-  "change": 13
+  "change": 27
  }
 ]

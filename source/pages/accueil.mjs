@@ -52,7 +52,13 @@ export default (c) => {
         <p class="pf-mot">${v.mot}</p>
         <p class="pf-actions">${c.lien('visites', { ancre: 'formulaire', params: `sujet=dispo&vin=${v.id}`, classe: 'bouton bouton--petit', texte: T('demander') })}</p>
       </article>`)}
-      <p class="pipette-note">${T('note')} ${c.lien('vins', { classe: 'lien-fleche', texte: T('tous') })}</p>
+      <article class="pf pf-final" data-i="${vins.length}" style="--teinte:#C9A55C">
+        <p class="pf-haut"><span class="pf-num">${T('finalSur')}</span><span class="pf-couleur"><span class="pastille pastille--duo"></span>${T('blancs')} · ${T('rouges')}</span></p>
+        <h3 class="pf-nom">${T('finalTitre')}</h3>
+        <p class="pf-mot pf-mot--final">${T('finalTexte')}</p>
+        <p class="pf-actions">${c.lien('visites', { ancre: 'formulaire', params: 'sujet=dispo', classe: 'bouton bouton--petit', texte: T('finalAction') })} ${c.lien('vins', { classe: 'lien-fleche', texte: T('tous') })}</p>
+      </article>
+      <p class="pipette-note">${T('note')}</p>
     </div>
   </div>
 </section>

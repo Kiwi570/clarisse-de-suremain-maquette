@@ -122,7 +122,8 @@ html.js:not(.secours) .ps-fut:not(.est-courant) { opacity: .38; }
 .ps-chantier { stroke: var(--or); stroke-opacity: .5; stroke-width: 2; fill: none; }
 .ps-verre-tube { fill: rgba(243, 237, 228, .06); stroke: var(--creme); stroke-opacity: .85; stroke-width: 1.6; }
 .ps-reflet { stroke: #fff; stroke-opacity: .35; stroke-width: 2.4; stroke-linecap: round; fill: none; }
-.ps-vin, .ps-verre-vin { fill: var(--vin-teinte, #8E1B2C); }
+.ps-vin { fill: var(--vin-teinte, #8E1B2C); }
+.ps-verre-vin { fill: var(--teinte, #8E1B2C); }
 .ps-filet { stroke: var(--vin-teinte, #8E1B2C); stroke-width: 4; stroke-linecap: round; }
 .ps-verre-trait { fill: rgba(243, 237, 228, .05); stroke: var(--creme); stroke-opacity: .85; stroke-width: 1.6; }
 .pipette-fiches { display: grid; align-content: center; }
@@ -145,7 +146,7 @@ html.js:not(.secours) .ps-fut:not(.est-courant) { opacity: .38; }
 :is(html:not(.js), html.secours) .pipette-fiches { grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 32px; }
 :is(html:not(.js), html.secours) .pipette-scene { height: 60svh; }
 /* Scène active : section haute, cadre collé en haut, fiches empilées dans une même cellule. */
-html.js:not(.secours) .pipette { height: calc(100svh + var(--etapes) * 72svh + 20svh); }
+html.js:not(.secours) .pipette { height: calc(100svh + 390svh); }
 html.js:not(.secours) .pipette-collant { position: sticky; top: 0; height: 100svh; overflow: clip; }
 html.js:not(.secours) .pipette-fiches { grid-template-areas: 'fiche' 'note'; }
 html.js:not(.secours) .pf { grid-area: fiche; visibility: hidden; background: var(--cave); }
@@ -546,7 +547,7 @@ html.js:not(.secours):not([data-arrivee="retour"]) .etagere-place { opacity: 0; 
 @media (max-height: 700px) and (min-width: 761px) { .pipette-note { display: none; } }
 @media (max-height: 640px) and (min-width: 761px) { .hero-intro { display: none; } .hero-actions { margin: 1em 0 .8em; } }
 .mention-ia { font-size: 13px; }
-.pipette-fond .mention-ia { right: auto; left: 8px; }
+.pipette-fond .mention-ia { right: auto; left: 8px; bottom: auto; top: 8px; }
 
 /* v2 · Les vins : bouteilles de l'étagère à toucher, fiches dessinées dans l'esprit de la cave. */
 .etagere-place { position: relative; background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; min-height: 44px; }
@@ -618,3 +619,31 @@ html.js:not(.secours) .etape.etape-entre { animation: etape-entre .45s var(--cou
 .etagere-place:nth-child(-n+2):is(:hover, :focus-visible) .etagere-nom { transform: none; }
 .etagere-place:nth-child(n+5) .etagere-nom { left: auto; right: 0; transform: translate(0, 6px); }
 .etagere-place:nth-child(n+5):is(:hover, :focus-visible) .etagere-nom { transform: none; }
+
+/* v3 · La planche de dégustation. */
+.pipette-scene::after { content: ''; position: absolute; inset: -8% -12%; z-index: -1; pointer-events: none; background: radial-gradient(ellipse 52% 48% at 50% 64%, var(--lueur, rgba(201, 165, 92, .24)), transparent 72%); }
+.ps-planche { fill: #4A3524; stroke: var(--or); stroke-opacity: .7; stroke-width: 1.2; }
+.ps-planche-fil { stroke: var(--or); stroke-width: 1.4; fill: none; }
+.ps-ombre { fill: #000; fill-opacity: .4; }
+.ps-verre, .ps-fut { cursor: pointer; }
+.ps-verre:hover .ps-verre-trait { stroke: var(--or); stroke-opacity: 1; }
+.pastille--duo { background: linear-gradient(90deg, #E4C566 50%, #962438 50%); }
+.pf { position: relative; }
+html.js:not(.secours) .pf.est-courant::before { content: ''; position: absolute; left: 0; right: 0; top: -1px; height: 2px; background: var(--teinte); transform-origin: 0 50%; animation: fiche-trait .7s var(--courbe) both; }
+@keyframes fiche-trait { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.pf-final .pf-nom { font-size: clamp(1.9rem, min(3vw, 5.6vh), 2.9rem); }
+.pf-mot--final { color: var(--creme); }
+.pf-final .pf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+@media (max-width: 760px) { html.js:not(.secours) .pf-final .pf-mot { display: block; font-size: .95rem; margin-bottom: .6em; } }
+
+/* v3 : la lumière de la scène reste dans la section ; sur les petits téléphones, la planche garde sa place. */
+.pipette { overflow-x: clip; }
+@media (max-width: 760px) and (max-height: 700px) {
+  html.js:not(.secours) .pipette-tete .surtitre, html.js:not(.secours) .pf-final .pf-mot { display: none; }
+  html.js:not(.secours) .pipette-titre { font-size: clamp(1.5rem, 7vw, 1.9rem); }
+  html.js:not(.secours) .pf-nom { font-size: clamp(1.3rem, 6.2vw, 1.7rem); }
+}
+/* La mention « Illustration générée » passe au-dessus du dessin (la pipette la cachait sur téléphone). */
+.pipette-fond { z-index: auto; }
+.pipette-fond picture { position: relative; z-index: -1; }
+.pipette-fond .mention-ia { z-index: 3; }

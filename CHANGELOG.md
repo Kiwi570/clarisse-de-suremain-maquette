@@ -1,5 +1,16 @@
 # Journal des versions · Domaine Clarisse de Suremain
 
+## v3 · 4 décembre 2026
+
+L'accueil, section des six vins : la scène était jugée répétitive (le même geste six fois). Elle devient « la planche de dégustation ».
+
+- **Six verres sur une planche** : la pipette remplit un verre de plus à chaque vin ; les verres restent, la gamme se construit sous les yeux, du blanc doré au rubis.
+- **Rythme** : le premier vin prend son temps, les suivants s'enchaînent plus vite ; la lumière de la cave passe de l'or au rouge avec les vins rouges.
+- **Final** : la pipette s'efface, la cave s'assombrit, les six verres se soulèvent doucement ; une dernière fiche « Six verres, côte à côte » propose de demander les disponibilités ou de voir les six vins.
+- **Ludique** : chaque verre et chaque fût se touche et ramène au vin correspondant ; la fiche du vin en cours a un trait de sa couleur qui se dessine.
+- **Téléphone** : le dessin prend toute la largeur (le haut de la cave est coupé plutôt que la planche rapetissée) ; sur les petits écrans (320×568, 375×667), la scène garde sa place.
+- **Corrections** : la mention « Illustration générée » passe au-dessus du dessin ; la lumière de la scène n'élargit plus la page sans JavaScript ; numéro de version des fichiers passé à 3.
+
 ## v2 · 4 décembre 2026
 
 Après une revue complète de l'expérience (beauté, fluidité, côté ludique, organisation) et l'audit complet automatique.
