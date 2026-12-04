@@ -1,0 +1,305 @@
+{
+ "commun": {
+  "navigation": "Main navigation",
+  "menu": "Menu",
+  "fermer": "Close",
+  "langueAutre": "Version française",
+  "actionEntete": "Book a visit",
+  "appeler": "Call",
+  "ecrire": "Write to the domaine",
+  "ecrireCourt": "Write",
+  "sommaire": "Site map",
+  "confort": "Elsewhere",
+  "retourHaut": "Back to top",
+  "maquette": "Mock-up: the legal notice and privacy policy will be supplied by the domaine.",
+  "evitement": "Skip to content",
+  "mentionIa": "AI-generated illustration",
+  "pause": "Pause",
+  "lecture": "Play",
+  "introLigne": "Domaine in Burgundy",
+  "legal": "Legal notice · Privacy policy: to be completed",
+  "sante": "L'abus d'alcool est dangereux pour la santé, à consommer avec modération.",
+  "santeTraduction": "Alcohol abuse is dangerous for your health; drink in moderation.",
+  "mineurs": "Sale of alcohol to minors under 18 is prohibited.",
+  "bio": "Certified organic (EU), listed by the Agence Bio",
+  "bioCourt": "Certified organic",
+  "instagram": "Instagram",
+  "adresse": "Address",
+  "contact": "Contact",
+  "visites": "Visits by appointment only",
+  "adresseTexte": "18 Rue de la Comme<br>71150 Sampigny-lès-Maranges<br>France"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Clarisse de Suremain: organic and biodynamic Burgundy, from Monthelie to the Maranges",
+   "description": "A 2.5-hectare family domaine at the southern tip of the Côte de Beaune. Six cuvées, visits by appointment, stockists in eight countries.",
+   "nav": "Home",
+   "partageAlt": "Clarisse de Suremain pouring red must into a vat",
+   "accroche": "Burgundy, from Monthelie to the Maranges"
+  },
+  "vins": {
+   "titre": "The wines: Clarisse de Suremain",
+   "description": "Three whites and three reds from the current vintages: Pernand-Vergelesses, Maranges, Arpète, Monthelie 1er Cru Les Clous, Monthelie Les Sous Cours, Les Noces.",
+   "nav": "Wines",
+   "partageAlt": "The six wines of Clarisse de Suremain",
+   "accroche": "Three whites, three reds"
+  },
+  "domaine": {
+   "titre": "The domaine: Clarisse de Suremain",
+   "description": "Two and a half hectares farmed organically and biodynamically since 2019, and the people who passed on the craft.",
+   "nav": "Domaine",
+   "partageAlt": "Vine rows in autumn light",
+   "accroche": "Two and a half hectares"
+  },
+  "ou-trouver": {
+   "titre": "Where to buy: Clarisse de Suremain",
+   "description": "Thirteen wine shops and importers in eight countries, from Denmark to Taiwan. Distributors welcome.",
+   "nav": "Where to buy",
+   "partageAlt": "Map of the eight countries where the wines are sold",
+   "accroche": "Thirteen addresses, eight countries"
+  },
+  "visites": {
+   "titre": "Visits and contact: Clarisse de Suremain",
+   "description": "Visits, tastings and collaboration talks by appointment only, at 18 Rue de la Comme, Sampigny-lès-Maranges.",
+   "nav": "Visits & contact",
+   "partageAlt": "The entrance of a stone wine cellar",
+   "accroche": "Visits by appointment"
+  },
+  "404": {
+   "titre": "Page not found: Clarisse de Suremain",
+   "description": "This page stayed in the cellar.",
+   "nav": "Page not found",
+   "partageAlt": "An empty place in a row of barrels",
+   "accroche": "Page not found"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "surtitre": "Domaine in Burgundy · Sampigny-lès-Maranges",
+   "titre": "Clarisse de Suremain",
+   "texte": "About two and a half hectares farmed organically and biodynamically, from Monthelie to the Maranges. Wines made with minimal intervention and no chemical additives.",
+   "action": "Taste the six wines",
+   "action2": "Find a stockist",
+   "info": "Visits by appointment only",
+   "info2": "Certified organic (EU)",
+   "alt": "Clarisse pouring red must into a stainless-steel vat"
+  },
+  "pipette": {
+   "surtitre": "The range · vintages 2023 to 2025",
+   "titre": "Six wines, drawn one by one",
+   "blancs": "Whites",
+   "rouges": "Reds",
+   "blanc": "White",
+   "rouge": "Red",
+   "cepage": "Grape",
+   "millesime": "Vintage",
+   "origine": "Origin",
+   "demander": "Ask for this wine",
+   "tous": "See the six wines",
+   "note": "The range changes with each vintage, and quantities vary. Prices on request.",
+   "decor": "Drawing of a cellar: a glass pipette draws each wine from a barrel and pours it into a tasting glass."
+  },
+  "clarisse": {
+   "surtitre": "Clarisse",
+   "titre": "From the piano to the vines",
+   "p1": "Clarisse grew up in Burgundy, in a family rooted in the vines of Monthelie and Rully. She first became a classical pianist, then took a master’s degree and worked in consulting.",
+   "p2": "A chance meeting with the winemaker Richard Leroy brought her back to wine. In 2019 she took on her first parcels in Pommard and Volnay, with aligoté and gamay that a previous owner had not valued.",
+   "p3": "Trained by her uncle Éric de Suremain and mentored by David Didon (Château de Puligny) and Thomas Pico (Chablis), she has built a domaine of around two and a half hectares.",
+   "action": "The domaine and its story",
+   "alt": "Clarisse punching down the cap of grapes, under the beams of the cellar",
+   "clavier": "Piano keys turning into rows of vines",
+   "annee": "2019",
+   "anneeTexte": "first parcels"
+  },
+  "maranges": {
+   "surtitre": "Terroir",
+   "titre": "The Maranges, at the southern tip",
+   "p1": "Where the Côte d’Or meets the Côte Chalonnaise, the climats of the Maranges lie south of Santenay, on south-facing slopes of brown limestone and limey marls.",
+   "p2": "A slightly cooler climate means slower ripening, and more freshness and acidity in the pinot noir. Long overlooked, the Maranges are now one of Burgundy’s best-value terroirs.",
+   "cote": "The Côte de Beaune, north to south",
+   "nord": "North",
+   "sud": "South",
+   "domaine": "The domaine",
+   "alt": "South-facing vineyard slopes in the evening"
+  },
+  "bio": {
+   "surtitre": "In the vines and in the cellar",
+   "titre": "Organic, biodynamic, and nothing added",
+   "bouteille": "In the bottle: grapes from two and a half hectares, and time.",
+   "rature": "Chemical additives.",
+   "l1t": "Organic and biodynamic",
+   "l1": "The vines are farmed under organic and biodynamic principles.",
+   "l2t": "Minimal intervention",
+   "l2": "In the cellar, the wines are made with as little intervention as possible.",
+   "l3t": "Certified",
+   "l3": "Certified organic under EU rules, listed in the Agence Bio directory.",
+   "lien": "See the certificate listing"
+  },
+  "pays": {
+   "surtitre": "Where to find the wines",
+   "titre": "Poured in eight countries",
+   "texte": "From Denmark to Taiwan, thirteen wine shops and importers carry the wines. More distributors are welcome.",
+   "action": "Find a stockist",
+   "action2": "Become a distributor",
+   "carte": "World map with the eight countries where the wines are sold"
+  },
+  "appel": {
+   "surtitre": "Sampigny-lès-Maranges",
+   "titre": "Visits by appointment",
+   "texte": "Visits, tastings and talks about working together are arranged in advance, by email.",
+   "action": "Request a visit",
+   "alt": "Clarisse at the wine press, in the cellar"
+  }
+ },
+ "vins": {
+  "tete": {
+   "surtitre": "The wines",
+   "titre": "Three whites, three reds",
+   "texte": "The range changes with each vintage: new appellations and parcels join it, and quantities vary from year to year.",
+   "action": "Ask for availability",
+   "info": "Prices on request",
+   "info2": "Vintages 2023 to 2025",
+   "etagere": "Six bottle outlines standing on a shelf"
+  },
+  "filtres": {
+   "legende": "Show",
+   "tous": "All six",
+   "blancs": "Whites",
+   "rouges": "Reds",
+   "compte": "{n} wines shown"
+  },
+  "fiche": {
+   "blanc": "White",
+   "rouge": "Red",
+   "cepage": "Grape",
+   "millesime": "Vintage",
+   "origine": "Origin",
+   "prix": "Price on request",
+   "demander": "Ask for this wine",
+   "trouver": "Find a stockist",
+   "photo": "Bottle photo to come",
+   "dessin": "Bottle drawing"
+  },
+  "pro": {
+   "surtitre": "Importers and distributors",
+   "titre": "Working with the domaine",
+   "texte": "Distributors and importers are welcome. Ask for the current list, the allocations and samples.",
+   "action": "Write about distribution"
+  }
+ },
+ "domaine": {
+  "tete": {
+   "surtitre": "The domaine",
+   "titre": "Two and a half hectares",
+   "chiffre": "2.5",
+   "unite": "ha",
+   "texte": "Vines in Pommard, Volnay, Monthelie and the Maranges, farmed organically and biodynamically since the first parcels in 2019.",
+   "action": "Ask to visit",
+   "info": "First parcels in 2019",
+   "alt": "Old vine rows in autumn, in low sunlight"
+  },
+  "histoire": {
+   "surtitre": "The story",
+   "titre": "A pianist, a meeting, a domaine",
+   "p1": "Clarisse grew up in Burgundy, in a family with roots in the vines of Monthelie and Rully. She trained as a classical pianist, then studied for a master’s degree and worked in consulting.",
+   "p2": "A chance meeting with Richard Leroy brought her back to the vines. In 2019 she received her first parcels, in Pommard and Volnay, together with aligoté and gamay that a previous owner had not valued.",
+   "p3": "Today the domaine covers around two and a half hectares. The wines are made with minimal intervention and no chemical additives.",
+   "alt": "Clarisse and a member of the team in the cellar, in front of the press"
+  },
+  "passeurs": {
+   "surtitre": "Those who passed it on",
+   "titre": "Four names behind the wines",
+   "n1": "Éric de Suremain",
+   "r1": "Her uncle, who trained her.",
+   "n2": "David Didon",
+   "r2": "Château de Puligny, mentor.",
+   "n3": "Thomas Pico",
+   "r3": "Chablis, mentor.",
+   "n4": "Richard Leroy",
+   "r4": "The winemaker whose meeting brought her back to wine."
+  },
+  "terroir": {
+   "surtitre": "The Maranges in the glass",
+   "titre": "Raspberry red, blackcurrant bud",
+   "texte": "The reds of the Maranges show a raspberry-red colour and a bouquet of blackcurrant bud and spiced or preserved red fruit. The soils are brown limestone and limey marls, on slopes facing south.",
+   "m1": "Raspberry-red colour",
+   "m2": "Blackcurrant bud",
+   "m3": "Spiced red fruit",
+   "alt": "Clay-limestone soil, pale stones and the foot of an old vine"
+  },
+  "bio": {
+   "surtitre": "Farming",
+   "titre": "Organic and biodynamic",
+   "texte": "The vines are farmed under organic and biodynamic principles, and certified organic under EU rules.",
+   "lien": "The listing in the Agence Bio directory",
+   "alt": "A sample of red wine drawn with a pipette",
+   "code": "Control body code: to be supplied by the domaine"
+  }
+ },
+ "ou": {
+  "tete": {
+   "surtitre": "Where to buy",
+   "titre": "Thirteen addresses in eight countries",
+   "texte": "Wine shops and importers carry the wines from Denmark to Taiwan. Choose your country to find them.",
+   "action": "Choose your country",
+   "info": "Five continents",
+   "carte": "World map: lines from Sampigny-lès-Maranges to the eight countries"
+  },
+  "liste": {
+   "titre": "Stockists and importers",
+   "tous": "All countries",
+   "lien": "Visit the website",
+   "sansLien": "No website listed: write to the domaine for details",
+   "ouvre": "opens in a new tab"
+  },
+  "distrib": {
+   "surtitre": "Distributors",
+   "titre": "Your country is not on the list?",
+   "texte": "The domaine is always looking for new distributors. Write with a few words about your company and your market.",
+   "tampon": "Distributors welcome",
+   "action": "Write about distribution"
+  }
+ },
+ "visites": {
+  "tete": {
+   "surtitre": "Visits & contact",
+   "titre": "By appointment only",
+   "texte": "Visits, tastings and collaboration talks are planned in advance. Write to the domaine to arrange a time.",
+   "action": "Write to the domaine",
+   "info": "No walk-in visits",
+   "alt": "The arched entrance of a stone cellar, door half open"
+  },
+  "form": {
+   "titre": "Your request",
+   "sujet": "Subject",
+   "sVisite": "A visit and tasting",
+   "sDispo": "Availability of a wine",
+   "sDistrib": "Distribution or import",
+   "sAutre": "Something else",
+   "vin": "Wine (optional)",
+   "vinAucun": "No particular wine",
+   "nom": "Your name",
+   "email": "Email",
+   "pays": "Country",
+   "societe": "Company (optional)",
+   "dates": "Preferred dates (optional)",
+   "message": "Message",
+   "envoyer": "Send the request",
+   "rgpd": "Your details are used only to answer this request.",
+   "confidentialite": "Privacy policy: to be completed",
+   "simule": "Simulated form: nothing is sent. On the final site, the request will go to the domaine."
+  },
+  "adresse": {
+   "titre": "The domaine",
+   "acces": "Sampigny-lès-Maranges is at the southern tip of the Côte de Beaune, south of Santenay.",
+   "carte": "Locator: Sampigny-lès-Maranges at the southern end of the Côte de Beaune",
+   "instagram": "Follow the domaine on Instagram"
+  }
+ },
+ "introuvable": {
+  "titre": "This page stayed in the cellar",
+  "texte": "The address may have changed. The wines, the domaine and the stockists are still here.",
+  "retour": "Back to the home page",
+  "alt": "An empty place in a row of barrels"
+ }
+}

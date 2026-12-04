@@ -1,0 +1,22 @@
+{
+  "nom": "Clarisse de Suremain",
+  "adresse": "https://clarisse-de-suremain-maquette.vercel.app",
+  "siteActuel": "www.clarissedesuremain.fr",
+  "version": 1,
+  "langues": ["en", "fr"],
+  "navigation": ["accueil", "vins", "domaine", "ou-trouver", "visites"],
+  "actionEntete": { "page": "visites", "ancre": "formulaire" },
+  "couleurs": { "fond": "#16110E", "texte": "#F3EDE4", "voile": "#16110E", "theme": "#16110E", "ouverture": "#16110E", "menu": "#16110E" },
+  "formeVoile": "vague",
+  "contact": {
+    "telephone": "",
+    "telephoneLien": "",
+    "email": "domaine@clarissedesuremain.fr",
+    "adresse": "18 Rue de la Comme<br>71150 Sampigny-lès-Maranges<br>France",
+    "instagram": "https://www.instagram.com/clarisse_de_suremain",
+    "bio": "https://annuaire.agencebio.org/operateur/19112/clarisse-de-suremain"
+  },
+  "polices": ["/assets/fonts/gloock-400.woff2", "/assets/fonts/schibsted-400.woff2"],
+  "imagePartage": "ouverture-cuve-1320.webp",
+  "curseur": false
+}

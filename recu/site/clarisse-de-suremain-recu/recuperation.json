@@ -1,0 +1,552 @@
+{
+  "site": "https://www.clarissedesuremain.fr/",
+  "date": "2026-12-03T18:39:34.050Z",
+  "pages": [
+    "https://www.clarissedesuremain.fr/",
+    "https://www.clarissedesuremain.fr/where-to-buy"
+  ],
+  "images": [
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "origine": "https://static.wixstatic.com/media/d27b10_7ea98baba32d4908b5794c06bd062382~mv2.jpg",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Domaine Clarisse de Suremain",
+        "legende": "",
+        "titre": "",
+        "section": "Domaine Clarisse de Suremain",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 708,
+      "hauteur": 928,
+      "poids": 229161,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "logo",
+      "marque": "sous-marque"
+    },
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "origine": "https://static.wixstatic.com/media/d27b10_c950083b656444369312e1e6539f219e~mv2.png",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "eu Organic",
+        "legende": "",
+        "titre": "",
+        "section": "Reds",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 538,
+      "hauteur": 359,
+      "poids": 151098,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "sous-marque"
+    },
+    {
+      "fichier": "about-clarisse.jpg",
+      "nom": "about-clarisse",
+      "origine": "https://static.wixstatic.com/media/nsplsh_325846450f8b47f1808803bd2507b8df~mv2.jpg",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "About Clarisse",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 6240,
+      "hauteur_origine": 4160,
+      "poids": 209461,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "about-clarisse-2.jpg",
+      "nom": "about-clarisse-2",
+      "origine": "https://static.wixstatic.com/media/d27b10_d8b633c47ac8459a9100c18348f0c569~mv2.jpg",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "About Clarisse",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1600,
+      "largeur_origine": 4000,
+      "hauteur_origine": 3200,
+      "poids": 552161,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain.jpg",
+      "nom": "domaine-clarisse-suremain",
+      "origine": "https://static.wixstatic.com/media/d27b10_cee2e261857a4bb3b31f000247529072~mv2.jpg",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Domaine Clarisse de Suremain",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 1334,
+      "hauteur": 2000,
+      "largeur_origine": 2667,
+      "hauteur_origine": 4000,
+      "poids": 492513,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "exceptionnal-burgundy-wines.jpg",
+      "nom": "exceptionnal-burgundy-wines",
+      "origine": "https://static.wixstatic.com/media/d27b10_e68fbcfd84b14f9899d4f4aa8b9814b1~mv2.jpg",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Exceptionnal Burgundy Wines",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1334,
+      "largeur_origine": 4000,
+      "hauteur_origine": 2667,
+      "poids": 390697,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "reds.jpg",
+      "nom": "reds",
+      "origine": "https://static.wixstatic.com/media/d27b10_16c71ddf744c4acbaadef89389b7a2f3~mv2.jpg",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Reds",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 1334,
+      "hauteur": 2000,
+      "largeur_origine": 2667,
+      "hauteur_origine": 4000,
+      "poids": 470101,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cote-beaune.jpg",
+      "nom": "cote-beaune",
+      "origine": "https://static.wixstatic.com/media/d27b10_f17fb552ea0845caa6a5ae934ffbc711~mv2.jpeg",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Cote de Beaune",
+        "legende": "",
+        "titre": "",
+        "section": "Les Maranges",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 1190,
+      "hauteur": 1683,
+      "poids": 265356,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "whites.png",
+      "nom": "whites",
+      "origine": "https://static.wixstatic.com/media/d27b10_09fe4549deca45dab51af6e91b6f8b95~mv2.png",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Whites",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 1226,
+      "hauteur": 1562,
+      "poids": 3489287,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "reds-2.jpg",
+      "nom": "reds-2",
+      "origine": "https://static.wixstatic.com/media/d27b10_705372aa825d42a09418ba32a218e5d9~mv2.jpg",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Reds",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 963,
+      "hauteur": 1446,
+      "poids": 958292,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "origine": "https://maps.gstatic.com/mapfiles/api-3/images/cb_scout5_hdpi.png",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": "cb_scout5_hdpi"
+      },
+      "largeur": 430,
+      "hauteur": 1670,
+      "poids": 104139,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-2.jpg",
+      "nom": "domaine-clarisse-suremain-2",
+      "origine": "https://static.wixstatic.com/media/d27b10_cd10beebdd8940468ec99a2e31a33210%7Emv2.jpg",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 2,
+      "emplacement": "og (meta)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 700,
+      "hauteur": 466,
+      "poids": 86278,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-3.webp",
+      "nom": "domaine-clarisse-suremain-3",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8402!3i5767!4i256!2m1!1e1!3m7!2sen!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=129848",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 82672,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-4.webp",
+      "nom": "domaine-clarisse-suremain-4",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8402!3i5768!4i256!2m1!1e1!3m7!2sen!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=77876",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 77444,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-5.webp",
+      "nom": "domaine-clarisse-suremain-5",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8403!3i5768!4i256!2m1!1e1!3m7!2sen!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=6232",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 94956,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-6.webp",
+      "nom": "domaine-clarisse-suremain-6",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8403!3i5767!4i256!2m1!1e1!3m7!2sen!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=58204",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 61590,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-7.webp",
+      "nom": "domaine-clarisse-suremain-7",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8402!3i5769!4i256!2m1!1e1!3m7!2sen!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=25904",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 66434,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-8.webp",
+      "nom": "domaine-clarisse-suremain-8",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8404!3i5767!4i256!2m1!1e1!3m7!2sen!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=117631",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 79324,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-9.webp",
+      "nom": "domaine-clarisse-suremain-9",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8404!3i5768!4i256!2m1!1e1!3m7!2sen!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=65659",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 80446,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-10.webp",
+      "nom": "domaine-clarisse-suremain-10",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8404!3i5769!4i256!2m1!1e1!3m7!2sen!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=13687",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 84882,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-11.webp",
+      "nom": "domaine-clarisse-suremain-11",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8403!3i5769!4i256!2m1!1e1!3m7!2sen!3sUS!5e18!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=85331",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 78088,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "staticmapservice.jpg",
+      "nom": "staticmapservice",
+      "origine": "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i2151093&2i1476591&2e2&3u14&4m2&1u490&2u490&5m6&1e2&5sen&6sus&10b1&12b1&14i47083502&8e1&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=73722",
+      "page": "https://www.clarissedesuremain.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": "StaticMapService"
+      },
+      "largeur": 490,
+      "hauteur": 490,
+      "poids": 53011,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "where-buy.jpg",
+      "nom": "where-buy",
+      "origine": "https://static.wixstatic.com/media/d27b10_5351fecf176a46e598dbe8e3a505267d~mv2.jpg",
+      "page": "https://www.clarissedesuremain.fr/where-to-buy",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Where to buy?",
+        "page": "Domaine Clarisse de Suremain",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1600,
+      "largeur_origine": 4000,
+      "hauteur_origine": 3200,
+      "poids": 549281,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://static.wixstatic.com/media/11062b_ca1d837ce7194421b781ee7384061a8e~mv2.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.parastorage.com/services/santa-resources/dist/editor/designPanel/panelTypes/google_maps_pin_icon.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://maps.gstatic.com/mapfiles/transparent.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://maps.gstatic.com/mapfiles/openhand_8_8.cur",
+      "raison": "echec : Input buffer contains unsupported image format"
+    },
+    {
+      "url": "https://maps.gstatic.com/mapfiles/api-3/images/drag-cross_hdpi.png",
+      "raison": "26 px de large"
+    }
+  ]
+}

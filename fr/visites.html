@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Visites et contact : Clarisse de Suremain</title>
+<meta name="description" content="Visites, dégustations et rencontres professionnelles sur rendez-vous uniquement, 18 rue de la Comme, Sampigny-lès-Maranges.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://clarisse-de-suremain-maquette.vercel.app/fr/visites">
+<link rel="alternate" hreflang="en" href="https://clarisse-de-suremain-maquette.vercel.app/visites">
+<link rel="alternate" hreflang="fr" href="https://clarisse-de-suremain-maquette.vercel.app/fr/visites">
+<link rel="alternate" hreflang="x-default" href="https://clarisse-de-suremain-maquette.vercel.app/visites">
+<style>:root{--fond:#16110E;--texte:#F3EDE4;--voile-fond:#16110E;--ouverture-fond:#16110E;--menu-fond:#16110E}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#16110E">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clarisse de Suremain">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Visites et contact : Clarisse de Suremain">
+<meta property="og:description" content="Visites, dégustations et rencontres professionnelles sur rendez-vous uniquement, 18 rue de la Comme, Sampigny-lès-Maranges.">
+<meta property="og:url" content="https://clarisse-de-suremain-maquette.vercel.app/fr/visites">
+<meta property="og:image" content="https://clarisse-de-suremain-maquette.vercel.app/assets/partage/visites-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L&#39;entrée d&#39;une cave en pierre">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Winery","name":"Domaine Clarisse de Suremain","url":"https://clarisse-de-suremain-maquette.vercel.app/","email":"domaine@clarissedesuremain.fr","address":{"@type":"PostalAddress","streetAddress":"18 Rue de la Comme","postalCode":"71150","addressLocality":"Sampigny-lès-Maranges","addressCountry":"FR"},"sameAs":["https://www.instagram.com/clarisse_de_suremain"],"founder":{"@type":"Person","name":"Clarisse de Suremain"},"description":"Domaine familial d'environ 2,5 hectares en Bourgogne, conduit en agriculture biologique et en biodynamie, de Monthelie aux Maranges. Visites sur rendez-vous uniquement."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/embleme-clair.webp" alt="" width="72" height="66"><span data-voile-libelle>Visites et contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-logo" data-ouverture-objet><img class="ouverture-embleme" src="/assets/images/embleme-clair.webp" alt="" width="617" height="569"></div>
+  <img class="ouverture-signature" src="/assets/images/signature-clair.svg" alt="" width="216" height="100">
+  <p class="ouverture-ligne">Domaine en Bourgogne</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/fr" aria-label="Clarisse de Suremain" data-libelle="Accueil">
+      <img src="/assets/images/signature-clair.svg" alt="" width="108" height="50">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/fr/vins" data-libelle="Les vins">Les vins</a></li><li><a href="/fr/domaine" data-libelle="Le domaine">Le domaine</a></li><li><a href="/fr/ou-trouver" data-libelle="Où trouver">Où trouver</a></li><li><a href="/fr/visites" data-libelle="Visites et contact" aria-current="page">Visites et contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/visites" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/fr/visites#formulaire" data-libelle="Visites et contact">Rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/fr" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/fr/vins" class="menu-lien" data-libelle="Les vins">Les vins</a></li><li style="--i:2"><a href="/fr/domaine" class="menu-lien" data-libelle="Le domaine">Le domaine</a></li><li style="--i:3"><a href="/fr/ou-trouver" class="menu-lien" data-libelle="Où trouver">Où trouver</a></li><li style="--i:4"><a href="/fr/visites" class="menu-lien" data-libelle="Visites et contact" aria-current="page">Visites et contact</a></li></ul>
+  <p><a class="bouton" href="mailto:domaine@clarissedesuremain.fr">Écrire au domaine</a></p>
+  <p class="menu-mention">Visites sur rendez-vous uniquement</p>
+  <p><a class="entete-langue" href="/visites" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="vi ecran" id="debut">
+  <div class="vi-texte">
+    <p class="surtitre" data-anime="gsap" data-tete>Visites et contact</p>
+    <h1 class="vi-titre" data-anime="gsap" data-tete>Sur rendez-vous uniquement</h1>
+    <p class="vi-intro masque-ecran-bas" data-anime="gsap" data-tete>Visites, dégustations et rencontres professionnelles se préparent à l&#39;avance. Écrivez au domaine pour convenir d&#39;un moment.</p>
+    <p class="vi-actions" data-anime="gsap" data-tete><a class="bouton" href="#formulaire" data-action-principale>Écrire au domaine</a></p>
+    <p class="vi-infos" data-anime="gsap" data-tete data-info-cle><a class="vi-mail" href="mailto:domaine@clarissedesuremain.fr">domaine@clarissedesuremain.fr</a><span>Pas de visite sans rendez-vous</span></p>
+  </div>
+  <div class="vi-visuel" data-iris-centre>
+    <figure class="media vi-media" data-grok data-fx="zoom" data-fx-force="8" style="--cadrage:50% 60%;--cadrage-mobile:50% 70%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cave-porte-mobile-640.webp 640w, /assets/images/grok/cave-porte-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
+    <img src="/assets/images/grok/cave-porte-1320.webp" srcset="/assets/images/grok/cave-porte-640.webp 640w, /assets/images/grok/cave-porte-960.webp 960w, /assets/images/grok/cave-porte-1320.webp 1320w" sizes="(max-width: 760px) 100vw, 46vw" alt="L&#39;entrée voûtée d&#39;une cave en pierre, porte entrouverte" width="1320" height="1650" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="contact clair" id="formulaire">
+  <div class="conteneur contact-grille">
+    <div class="formulaire-cadre" data-anime>
+      <h2>Votre demande</h2>
+      <form data-formulaire class="formulaire" action="#" method="post">
+        <div class="champ champ--large"><label for="f-sujet">Objet</label>
+          <select id="f-sujet" name="sujet" required>
+            <option value="visite">Une visite et une dégustation</option><option value="dispo">La disponibilité d&#39;un vin</option><option value="distribution">Distribution ou importation</option><option value="autre">Autre chose</option>
+          </select></div>
+        <div class="champ champ--large"><label for="f-vin">Vin (facultatif)</label>
+          <select id="f-vin" name="vin"><option value="">Pas de vin en particulier</option><option value="pernand-vergelesses-2024">Pernand-Vergelesses 2024</option><option value="maranges-blanc-2023">Maranges blanc 2023</option><option value="arpete-2025">Arpète 2025</option><option value="monthelie-1er-cru-les-clous-2024">Monthelie 1er Cru « Les Clous » 2024</option><option value="monthelie-les-sous-cours-2024">Monthelie « Les Sous Cours » 2024</option><option value="les-noces-2023">Les Noces 2023</option></select></div>
+        <div class="champ"><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+        <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="f-pays">Pays</label><input id="f-pays" name="pays" autocomplete="country-name"></div>
+        <div class="champ"><label for="f-societe">Société (facultatif)</label><input id="f-societe" name="societe" autocomplete="organization"></div>
+        <div class="champ champ--large"><label for="f-dates">Dates souhaitées (facultatif)</label><input id="f-dates" name="dates"></div>
+        <div class="champ champ--large"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
+        <p class="champ--large formulaire-rgpd">Vos coordonnées servent uniquement à répondre à cette demande. <span class="formulaire-confidentialite">Politique de confidentialité : à compléter</span></p>
+        <p class="champ--large formulaire-envoi"><button type="submit" class="bouton" data-effet="sceau">Envoyer la demande</button></p>
+        <p class="champ--large formulaire-message" data-message-envoi hidden tabindex="-1" data-texte="Formulaire simulé : rien n&#39;est envoyé. Sur le site final, la demande partira vers le domaine."></p>
+        <p class="champ--large formulaire-simule">Formulaire simulé : rien n&#39;est envoyé. Sur le site final, la demande partira vers le domaine.</p>
+      </form>
+    </div>
+    <aside class="adresse-carte">
+      <h2 class="adresse-titre">Le domaine</h2>
+      <p>18 rue de la Comme<br>71150 Sampigny-lès-Maranges<br>France</p>
+      <p><a href="mailto:domaine@clarissedesuremain.fr">domaine@clarissedesuremain.fr</a><br><a href="https://www.instagram.com/clarisse_de_suremain" target="_blank" rel="noopener">Suivre le domaine sur Instagram</a></p>
+      <p class="adresse-acces">Sampigny-lès-Maranges se trouve à la pointe sud de la Côte de Beaune, au sud de Santenay.</p>
+      <figure class="cote cote--petite">
+        <figcaption class="visuellement-cache">Repère : Sampigny-lès-Maranges, au sud de la Côte de Beaune</figcaption>
+        <div class="cote-corps">
+          <svg class="cote-trait" viewBox="0 0 60 400" preserveAspectRatio="none" aria-hidden="true" focusable="false" data-fx="trace" data-effet="point-sampigny" data-visuel>
+    <path data-fx-trait d="M30 4 C14 40 46 70 30 110 C16 150 44 180 30 220 C18 260 44 300 30 340 C22 362 34 380 30 396" /></svg>
+          <ol class="cote-villages"><li class="cote-vin" style="top:6%"><span class="cote-point"></span>Pernand-Vergelesses</li><li class="" style="top:22%"><span class="cote-point"></span>Beaune</li><li class="cote-vin" style="top:34%"><span class="cote-point"></span>Pommard</li><li class="cote-vin" style="top:44%"><span class="cote-point"></span>Volnay</li><li class="cote-vin" style="top:54%"><span class="cote-point"></span>Monthelie</li><li class="" style="top:80%"><span class="cote-point"></span>Santenay</li><li class="cote-vin cote-domaine" style="top:94%"><span class="cote-point"></span>Sampigny-lès-Maranges</li></ol>
+        </div>
+      </figure>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/embleme-clair.webp" alt="" width="120" height="111" loading="lazy">
+      <img src="/assets/images/signature-clair.svg" alt="Clarisse de Suremain" width="150" height="70" loading="lazy">
+    </div>
+    <div>
+      <p class="pied-titre">Adresse</p>
+      <p>18 rue de la Comme<br>71150 Sampigny-lès-Maranges<br>France</p>
+      <p class="pied-titre">Contact</p>
+      <p><a href="mailto:domaine@clarissedesuremain.fr">domaine@clarissedesuremain.fr</a><br><a href="https://www.instagram.com/clarisse_de_suremain" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+    <nav aria-label="Plan du site">
+      <p class="pied-titre">Plan du site</p>
+      <ul><li><a href="/fr" data-libelle="Accueil">Accueil</a></li><li><a href="/fr/vins" data-libelle="Les vins">Les vins</a></li><li><a href="/fr/domaine" data-libelle="Le domaine">Le domaine</a></li><li><a href="/fr/ou-trouver" data-libelle="Où trouver">Où trouver</a></li><li><a href="/fr/visites" data-libelle="Visites et contact" aria-current="page">Visites et contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Certifié bio</p>
+      <p><a class="pied-bio" href="https://annuaire.agencebio.org/operateur/19112/clarisse-de-suremain" target="_blank" rel="noopener"><img src="/assets/images/bio-ue-640.webp" alt="" width="84" height="56" loading="lazy"><span>Certifié bio (UE), référencé par l&#39;Agence Bio</span></a></p>
+      <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-sante">
+    <p lang="fr"><strong>L&#39;abus d&#39;alcool est dangereux pour la santé, à consommer avec modération.</strong></p>
+    <p>La vente d&#39;alcool aux mineurs de moins de 18 ans est interdite.</p>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette : les mentions légales et la politique de confidentialité seront fournies par le domaine.</p><p>© Clarisse de Suremain</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:domaine@clarissedesuremain.fr">Écrire</a>
+  <a class="bouton" href="/fr/visites#formulaire" data-libelle="Visites et contact">Rendez-vous</a>
+</div>
+</body>
+</html>

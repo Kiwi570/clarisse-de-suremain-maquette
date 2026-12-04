@@ -1,0 +1,391 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "en",
+      "fichier": "assets/partage/accueil-en.jpg",
+      "gabarit": "droite",
+      "image": "ouverture-cuve-1320.webp",
+      "poids": 70015,
+      "sujet": {
+        "x": 856,
+        "y": 20,
+        "l": 344,
+        "h": 368
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "ouverture-cuve-1320.webp",
+      "poids": 69956,
+      "sujet": {
+        "x": 856,
+        "y": 20,
+        "l": 344,
+        "h": 368
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "domaine",
+      "langue": "en",
+      "fichier": "assets/partage/domaine-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/rangs-automne-1280.webp",
+      "poids": 114513,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 560
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "domaine",
+      "langue": "fr",
+      "fichier": "assets/partage/domaine-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/rangs-automne-1280.webp",
+      "poids": 113732,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 560
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "ou-trouver",
+      "langue": "en",
+      "fichier": "assets/partage/ou-trouver-en.jpg",
+      "gabarit": "droite",
+      "image": "pressoir-1280.webp",
+      "poids": 60573,
+      "sujet": {
+        "x": 796,
+        "y": 265,
+        "l": 205,
+        "h": 271
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "ou-trouver",
+      "langue": "fr",
+      "fichier": "assets/partage/ou-trouver-fr.jpg",
+      "gabarit": "droite",
+      "image": "pressoir-1280.webp",
+      "poids": 56204,
+      "sujet": {
+        "x": 796,
+        "y": 265,
+        "l": 205,
+        "h": 271
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "vins",
+      "langue": "en",
+      "fichier": "assets/partage/vins-en.jpg",
+      "gabarit": "droite",
+      "image": "maranges-blanc-960.webp",
+      "poids": 83694,
+      "sujet": {
+        "x": 631,
+        "y": 241,
+        "l": 392,
+        "h": 389
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "vins",
+      "langue": "fr",
+      "fichier": "assets/partage/vins-fr.jpg",
+      "gabarit": "droite",
+      "image": "maranges-blanc-960.webp",
+      "poids": 84764,
+      "sujet": {
+        "x": 631,
+        "y": 241,
+        "l": 392,
+        "h": 389
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "visites",
+      "langue": "en",
+      "fichier": "assets/partage/visites-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/cave-porte-1320.webp",
+      "poids": 93829,
+      "sujet": {
+        "x": 709,
+        "y": 71,
+        "l": 273,
+        "h": 507
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "visites",
+      "langue": "fr",
+      "fichier": "assets/partage/visites-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/cave-porte-1320.webp",
+      "poids": 93746,
+      "sujet": {
+        "x": 709,
+        "y": 71,
+        "l": 273,
+        "h": 507
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

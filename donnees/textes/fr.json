@@ -1,0 +1,305 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "English version",
+  "actionEntete": "Rendez-vous",
+  "appeler": "Appeler",
+  "ecrire": "Écrire au domaine",
+  "ecrireCourt": "Écrire",
+  "sommaire": "Plan du site",
+  "confort": "Ailleurs",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette : les mentions légales et la politique de confidentialité seront fournies par le domaine.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Domaine en Bourgogne",
+  "legal": "Mentions légales · Politique de confidentialité : à compléter",
+  "sante": "L'abus d'alcool est dangereux pour la santé, à consommer avec modération.",
+  "santeTraduction": "L abus d alcool est dangereux pour la santé.",
+  "mineurs": "La vente d'alcool aux mineurs de moins de 18 ans est interdite.",
+  "bio": "Certifié bio (UE), référencé par l'Agence Bio",
+  "bioCourt": "Certifié bio",
+  "instagram": "Instagram",
+  "adresse": "Adresse",
+  "contact": "Contact",
+  "visites": "Visites sur rendez-vous uniquement",
+  "adresseTexte": "18 rue de la Comme<br>71150 Sampigny-lès-Maranges<br>France"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Clarisse de Suremain : la Bourgogne en bio et biodynamie, de Monthelie aux Maranges",
+   "description": "Un domaine familial de 2,5 hectares à la pointe sud de la Côte de Beaune. Six cuvées, visites sur rendez-vous, cavistes dans huit pays.",
+   "nav": "Accueil",
+   "partageAlt": "Clarisse verse le moût rouge dans la cuve",
+   "accroche": "La Bourgogne, de Monthelie aux Maranges"
+  },
+  "vins": {
+   "titre": "Les vins : Clarisse de Suremain",
+   "description": "Trois blancs et trois rouges des millésimes en cours : Pernand-Vergelesses, Maranges, Arpète, Monthelie 1er Cru Les Clous, Monthelie Les Sous Cours, Les Noces.",
+   "nav": "Les vins",
+   "partageAlt": "Les six vins de Clarisse de Suremain",
+   "accroche": "Trois blancs, trois rouges"
+  },
+  "domaine": {
+   "titre": "Le domaine : Clarisse de Suremain",
+   "description": "Deux hectares et demi en bio et biodynamie depuis 2019, et ceux qui lui ont transmis le métier.",
+   "nav": "Le domaine",
+   "partageAlt": "Rangs de vigne dans la lumière d'automne",
+   "accroche": "Deux hectares et demi"
+  },
+  "ou-trouver": {
+   "titre": "Où trouver les vins : Clarisse de Suremain",
+   "description": "Treize cavistes et importateurs dans huit pays, du Danemark à Taïwan. Distributeurs bienvenus.",
+   "nav": "Où trouver",
+   "partageAlt": "Carte des huit pays où les vins sont vendus",
+   "accroche": "Treize adresses, huit pays"
+  },
+  "visites": {
+   "titre": "Visites et contact : Clarisse de Suremain",
+   "description": "Visites, dégustations et rencontres professionnelles sur rendez-vous uniquement, 18 rue de la Comme, Sampigny-lès-Maranges.",
+   "nav": "Visites et contact",
+   "partageAlt": "L'entrée d'une cave en pierre",
+   "accroche": "Visites sur rendez-vous"
+  },
+  "404": {
+   "titre": "Page introuvable : Clarisse de Suremain",
+   "description": "Cette page est restée en cave.",
+   "nav": "Page introuvable",
+   "partageAlt": "Une place vide dans une rangée de fûts",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "surtitre": "Domaine en Bourgogne · Sampigny-lès-Maranges",
+   "titre": "Clarisse de Suremain",
+   "texte": "Environ deux hectares et demi conduits en bio et en biodynamie, de Monthelie aux Maranges. Des vins faits avec un minimum d'intervention, sans intrant chimique.",
+   "action": "Goûter les six vins",
+   "action2": "Trouver un caviste",
+   "info": "Visites sur rendez-vous uniquement",
+   "info2": "Certifié bio (UE)",
+   "alt": "Clarisse verse le moût rouge dans une cuve en inox"
+  },
+  "pipette": {
+   "surtitre": "La gamme · millésimes 2023 à 2025",
+   "titre": "Six vins, tirés un à un",
+   "blancs": "Blancs",
+   "rouges": "Rouges",
+   "blanc": "Blanc",
+   "rouge": "Rouge",
+   "cepage": "Cépage",
+   "millesime": "Millésime",
+   "origine": "Origine",
+   "demander": "Demander ce vin",
+   "tous": "Voir les six vins",
+   "note": "La gamme change à chaque millésime et les quantités varient. Prix sur demande.",
+   "decor": "Dessin d'une cave : une pipette en verre tire chaque vin d'un fût et le verse dans un verre de dégustation."
+  },
+  "clarisse": {
+   "surtitre": "Clarisse",
+   "titre": "Du piano à la vigne",
+   "p1": "Clarisse a grandi en Bourgogne, dans une famille enracinée dans les vignes de Monthelie et de Rully. Elle a d'abord été pianiste classique, puis a fait un master et travaillé dans le conseil.",
+   "p2": "Une rencontre avec le vigneron Richard Leroy l'a ramenée au vin. En 2019, elle reprend ses premières parcelles à Pommard et à Volnay, avec de l'aligoté et du gamay qu'un précédent propriétaire ne mettait pas en valeur.",
+   "p3": "Formée par son oncle Éric de Suremain, accompagnée par David Didon (Château de Puligny) et Thomas Pico (Chablis), elle a bâti un domaine d'environ deux hectares et demi.",
+   "action": "Le domaine et son histoire",
+   "alt": "Clarisse au pigeage, sous la charpente de la cuverie",
+   "clavier": "Des touches de piano qui deviennent des rangs de vigne",
+   "annee": "2019",
+   "anneeTexte": "premières parcelles"
+  },
+  "maranges": {
+   "surtitre": "Terroir",
+   "titre": "Les Maranges, à la pointe sud",
+   "p1": "Là où la Côte-d'Or rejoint la Côte chalonnaise, les climats des Maranges s'étendent au sud de Santenay, sur des coteaux exposés au sud, de calcaires bruns et de marnes calcaires.",
+   "p2": "Un climat un peu plus frais ralentit la maturité et donne plus de fraîcheur et d'acidité au pinot noir. Longtemps oubliées, les Maranges sont aujourd'hui l'un des meilleurs rapports qualité-prix de Bourgogne.",
+   "cote": "La Côte de Beaune, du nord au sud",
+   "nord": "Nord",
+   "sud": "Sud",
+   "domaine": "Le domaine",
+   "alt": "Coteaux de vigne exposés au sud, au soir"
+  },
+  "bio": {
+   "surtitre": "À la vigne et en cave",
+   "titre": "Bio, biodynamie, et rien d'ajouté",
+   "bouteille": "Dans la bouteille : le raisin de deux hectares et demi, et le temps.",
+   "rature": "Les intrants chimiques.",
+   "l1t": "Bio et biodynamie",
+   "l1": "Les vignes sont conduites selon les principes de l'agriculture biologique et de la biodynamie.",
+   "l2t": "Intervention minimale",
+   "l2": "En cave, les vins sont faits avec le moins d'intervention possible.",
+   "l3t": "Certifié",
+   "l3": "Certifié bio selon le règlement européen, référencé dans l'annuaire de l'Agence Bio.",
+   "lien": "Voir la fiche de certification"
+  },
+  "pays": {
+   "surtitre": "Où trouver les vins",
+   "titre": "Servis dans huit pays",
+   "texte": "Du Danemark à Taïwan, treize cavistes et importateurs proposent les vins. D'autres distributeurs sont les bienvenus.",
+   "action": "Trouver un caviste",
+   "action2": "Devenir distributeur",
+   "carte": "Carte du monde avec les huit pays où les vins sont vendus"
+  },
+  "appel": {
+   "surtitre": "Sampigny-lès-Maranges",
+   "titre": "Visites sur rendez-vous",
+   "texte": "Visites, dégustations et rencontres professionnelles se préparent à l'avance, par e-mail.",
+   "action": "Demander une visite",
+   "alt": "Clarisse au pressoir, dans la cave"
+  }
+ },
+ "vins": {
+  "tete": {
+   "surtitre": "Les vins",
+   "titre": "Trois blancs, trois rouges",
+   "texte": "La gamme change à chaque millésime : de nouvelles appellations et parcelles la rejoignent, et les quantités varient d'une année à l'autre.",
+   "action": "Demander les disponibilités",
+   "info": "Prix sur demande",
+   "info2": "Millésimes 2023 à 2025",
+   "etagere": "Six silhouettes de bouteilles posées sur une étagère"
+  },
+  "filtres": {
+   "legende": "Afficher",
+   "tous": "Les six",
+   "blancs": "Blancs",
+   "rouges": "Rouges",
+   "compte": "{n} vins affichés"
+  },
+  "fiche": {
+   "blanc": "Blanc",
+   "rouge": "Rouge",
+   "cepage": "Cépage",
+   "millesime": "Millésime",
+   "origine": "Origine",
+   "prix": "Prix sur demande",
+   "demander": "Demander ce vin",
+   "trouver": "Trouver un caviste",
+   "photo": "Photo de la bouteille à venir",
+   "dessin": "Dessin de bouteille"
+  },
+  "pro": {
+   "surtitre": "Importateurs et distributeurs",
+   "titre": "Travailler avec le domaine",
+   "texte": "Distributeurs et importateurs sont les bienvenus. Demandez la liste en cours, les allocations et des échantillons.",
+   "action": "Écrire pour distribuer"
+  }
+ },
+ "domaine": {
+  "tete": {
+   "surtitre": "Le domaine",
+   "titre": "Deux hectares et demi",
+   "chiffre": "2,5",
+   "unite": "ha",
+   "texte": "Des vignes à Pommard, Volnay, Monthelie et dans les Maranges, conduites en bio et en biodynamie depuis les premières parcelles, en 2019.",
+   "action": "Demander une visite",
+   "info": "Premières parcelles en 2019",
+   "alt": "Vieux rangs de vigne à l'automne, dans la lumière rasante"
+  },
+  "histoire": {
+   "surtitre": "L'histoire",
+   "titre": "Une pianiste, une rencontre, un domaine",
+   "p1": "Clarisse a grandi en Bourgogne, dans une famille dont les racines plongent dans les vignes de Monthelie et de Rully. Pianiste classique de formation, elle a ensuite suivi un master et travaillé dans le conseil.",
+   "p2": "Une rencontre avec Richard Leroy l'a ramenée vers la vigne. En 2019, elle reçoit ses premières parcelles, à Pommard et à Volnay, avec de l'aligoté et du gamay qu'un précédent propriétaire ne mettait pas en valeur.",
+   "p3": "Le domaine couvre aujourd'hui environ deux hectares et demi. Les vins sont faits avec un minimum d'intervention, sans intrant chimique.",
+   "alt": "Clarisse et un membre de l'équipe dans la cuverie, devant le pressoir"
+  },
+  "passeurs": {
+   "surtitre": "Ceux qui ont transmis",
+   "titre": "Quatre noms derrière les vins",
+   "n1": "Éric de Suremain",
+   "r1": "Son oncle, qui l'a formée.",
+   "n2": "David Didon",
+   "r2": "Château de Puligny, qui l'accompagne.",
+   "n3": "Thomas Pico",
+   "r3": "Chablis, qui l'accompagne.",
+   "n4": "Richard Leroy",
+   "r4": "Le vigneron dont la rencontre l'a ramenée au vin."
+  },
+  "terroir": {
+   "surtitre": "Les Maranges dans le verre",
+   "titre": "Rouge framboise, bourgeon de cassis",
+   "texte": "Les rouges des Maranges ont une robe rouge framboise et un nez de bourgeon de cassis et de fruits rouges épicés ou confits. Les sols sont faits de calcaires bruns et de marnes calcaires, sur des coteaux exposés au sud.",
+   "m1": "Robe rouge framboise",
+   "m2": "Bourgeon de cassis",
+   "m3": "Fruits rouges épicés",
+   "alt": "Sol argilo-calcaire, pierres claires et pied d'une vieille vigne"
+  },
+  "bio": {
+   "surtitre": "À la vigne",
+   "titre": "Bio et biodynamie",
+   "texte": "Les vignes sont conduites selon les principes de l'agriculture biologique et de la biodynamie, et certifiées bio selon le règlement européen.",
+   "lien": "La fiche dans l'annuaire de l'Agence Bio",
+   "alt": "Un échantillon de vin rouge tiré à la pipette",
+   "code": "Code de l'organisme certificateur : à fournir par le domaine"
+  }
+ },
+ "ou": {
+  "tete": {
+   "surtitre": "Où trouver",
+   "titre": "Treize adresses dans huit pays",
+   "texte": "Cavistes et importateurs proposent les vins du Danemark à Taïwan. Choisissez votre pays pour les trouver.",
+   "action": "Choisir son pays",
+   "info": "Cinq continents",
+   "carte": "Carte du monde : des traits partent de Sampigny-lès-Maranges vers les huit pays"
+  },
+  "liste": {
+   "titre": "Cavistes et importateurs",
+   "tous": "Tous les pays",
+   "lien": "Voir le site",
+   "sansLien": "Pas de site indiqué : écrivez au domaine pour les coordonnées",
+   "ouvre": "s'ouvre dans un nouvel onglet"
+  },
+  "distrib": {
+   "surtitre": "Distributeurs",
+   "titre": "Votre pays n'est pas dans la liste ?",
+   "texte": "Le domaine cherche toujours de nouveaux distributeurs. Écrivez en quelques mots qui vous êtes et quel est votre marché.",
+   "tampon": "Distributeurs bienvenus",
+   "action": "Écrire pour distribuer"
+  }
+ },
+ "visites": {
+  "tete": {
+   "surtitre": "Visites et contact",
+   "titre": "Sur rendez-vous uniquement",
+   "texte": "Visites, dégustations et rencontres professionnelles se préparent à l'avance. Écrivez au domaine pour convenir d'un moment.",
+   "action": "Écrire au domaine",
+   "info": "Pas de visite sans rendez-vous",
+   "alt": "L'entrée voûtée d'une cave en pierre, porte entrouverte"
+  },
+  "form": {
+   "titre": "Votre demande",
+   "sujet": "Objet",
+   "sVisite": "Une visite et une dégustation",
+   "sDispo": "La disponibilité d'un vin",
+   "sDistrib": "Distribution ou importation",
+   "sAutre": "Autre chose",
+   "vin": "Vin (facultatif)",
+   "vinAucun": "Pas de vin en particulier",
+   "nom": "Votre nom",
+   "email": "E-mail",
+   "pays": "Pays",
+   "societe": "Société (facultatif)",
+   "dates": "Dates souhaitées (facultatif)",
+   "message": "Message",
+   "envoyer": "Envoyer la demande",
+   "rgpd": "Vos coordonnées servent uniquement à répondre à cette demande.",
+   "confidentialite": "Politique de confidentialité : à compléter",
+   "simule": "Formulaire simulé : rien n'est envoyé. Sur le site final, la demande partira vers le domaine."
+  },
+  "adresse": {
+   "titre": "Le domaine",
+   "acces": "Sampigny-lès-Maranges se trouve à la pointe sud de la Côte de Beaune, au sud de Santenay.",
+   "carte": "Repère : Sampigny-lès-Maranges, au sud de la Côte de Beaune",
+   "instagram": "Suivre le domaine sur Instagram"
+  }
+ },
+ "introuvable": {
+  "titre": "Cette page est restée en cave",
+  "texte": "L'adresse a peut-être changé. Les vins, le domaine et les cavistes sont toujours là.",
+  "retour": "Retour à l'accueil",
+  "alt": "Une place vide dans une rangée de fûts"
+ }
+}

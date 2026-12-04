@@ -1,0 +1,120 @@
+{
+ "vins": [
+  {
+   "id": "pernand-vergelesses-2024",
+   "nom": "Pernand-Vergelesses",
+   "millesime": "2024",
+   "couleur": "blanc",
+   "teinte": "#E4C566",
+   "cepage": {
+    "en": "Chardonnay",
+    "fr": "Chardonnay"
+   },
+   "lieu": {
+    "en": "Côte de Beaune, north of Beaune",
+    "fr": "Côte de Beaune, au nord de Beaune"
+   },
+   "mot": {
+    "en": "The northernmost wine of the range.",
+    "fr": "Le vin le plus au nord de la gamme."
+   }
+  },
+  {
+   "id": "maranges-blanc-2023",
+   "nom": "Maranges blanc",
+   "millesime": "2023",
+   "couleur": "blanc",
+   "teinte": "#DDB653",
+   "photo": "maranges-blanc",
+   "cepage": {
+    "en": "Chardonnay",
+    "fr": "Chardonnay"
+   },
+   "lieu": {
+    "en": "Maranges, the southern tip of the Côte de Beaune",
+    "fr": "Maranges, à la pointe sud de la Côte de Beaune"
+   },
+   "mot": {
+    "en": "The appellation where the domaine is based.",
+    "fr": "L'appellation où le domaine est installé."
+   }
+  },
+  {
+   "id": "arpete-2025",
+   "nom": "Arpète",
+   "millesime": "2025",
+   "couleur": "blanc",
+   "teinte": "#EADB98",
+   "cepage": {
+    "en": "Aligoté",
+    "fr": "Aligoté"
+   },
+   "lieu": {
+    "en": "Burgundy",
+    "fr": "Bourgogne"
+   },
+   "mot": {
+    "en": "The youngest vintage on the list.",
+    "fr": "Le plus jeune millésime de la liste."
+   }
+  },
+  {
+   "id": "monthelie-1er-cru-les-clous-2024",
+   "nom": "Monthelie 1er Cru « Les Clous »",
+   "millesime": "2024",
+   "couleur": "rouge",
+   "teinte": "#7E1A2A",
+   "cepage": {
+    "en": "Pinot noir",
+    "fr": "Pinot noir"
+   },
+   "lieu": {
+    "en": "Monthelie, the village of the family vines",
+    "fr": "Monthelie, le village des vignes de la famille"
+   },
+   "mot": {
+    "en": "The premier cru of the range.",
+    "fr": "Le premier cru de la gamme."
+   }
+  },
+  {
+   "id": "monthelie-les-sous-cours-2024",
+   "nom": "Monthelie « Les Sous Cours »",
+   "millesime": "2024",
+   "couleur": "rouge",
+   "teinte": "#962438",
+   "photo": "monthelie-sous-cours",
+   "cepage": {
+    "en": "Pinot noir",
+    "fr": "Pinot noir"
+   },
+   "lieu": {
+    "en": "Monthelie, Côte de Beaune",
+    "fr": "Monthelie, Côte de Beaune"
+   },
+   "mot": {
+    "en": "A named climat of Monthelie.",
+    "fr": "Un climat nommé de Monthelie."
+   }
+  },
+  {
+   "id": "les-noces-2023",
+   "nom": "Les Noces",
+   "millesime": "2023",
+   "couleur": "rouge",
+   "teinte": "#A8344A",
+   "cepage": {
+    "en": "Gamay and pinot noir",
+    "fr": "Gamay et pinot noir"
+   },
+   "lieu": {
+    "en": "Burgundy",
+    "fr": "Bourgogne"
+   },
+   "mot": {
+    "en": "Two grapes in one cuvée.",
+    "fr": "Deux cépages dans une même cuvée."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1680 @@
+{
+  "dossier": "/Users/paul/Downloads/clarisse-de-suremain-recu",
+  "date": "2026-12-03T18:39:38.575Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 708,
+      "hauteur": 928,
+      "ratio": "3:4",
+      "ratio_valeur": 0.763,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 229161,
+      "transparence": false,
+      "sujet": {
+        "x": 20.2,
+        "y": 24.7,
+        "l": 42.9,
+        "h": 70.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        60
+      ],
+      "cadrage_css": "44% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        }
+      ],
+      "qualite": {
+        "nettete": 87.2,
+        "bruit": 0.34,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Clausse · DE SUREMAIN",
+        "blocs": 2,
+        "surface": 10.5,
+        "details": [
+          {
+            "texte": "Clausse",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE SUREMAIN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "06554d690f1e172b",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 538,
+      "hauteur": 359,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 151098,
+      "transparence": true,
+      "sujet": {
+        "x": 33.8,
+        "y": 27.9,
+        "l": 29.4,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        45
+      ],
+      "cadrage_css": "48% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 12.8,
+        "bruit": 0.47,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "09326c4449c09408",
+      "drapeaux": [
+        "logo",
+        "calme droite/bas/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "about-clarisse.jpg",
+      "nom": "about-clarisse",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 209461,
+      "transparence": false,
+      "sujet": {
+        "x": 51.5,
+        "y": 41.2,
+        "l": 16.2,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        53
+      ],
+      "cadrage_css": "60% 53%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.69,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 19.5,
+        "bruit": 0.3,
+        "compression": 1.32,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "86ad6362a50192b3",
+      "drapeaux": [
+        "portrait",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "about-clarisse-2.jpg",
+      "nom": "about-clarisse-2",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1600,
+      "ratio": "5:4",
+      "ratio_valeur": 1.25,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 552161,
+      "transparence": false,
+      "sujet": {
+        "x": 56.3,
+        "y": 7.8,
+        "l": 36.7,
+        "h": 49.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        75,
+        34
+      ],
+      "cadrage_css": "75% 34%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 14,
+        "bruit": 1.16,
+        "compression": 1.39,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "002446b6e3c99892",
+      "drapeaux": [
+        "portrait",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain.jpg",
+      "nom": "domaine-clarisse-suremain",
+      "drapeau": "autre",
+      "largeur": 1334,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 492513,
+      "transparence": false,
+      "sujet": {
+        "x": 47.3,
+        "y": 16.7,
+        "l": 40.3,
+        "h": 35.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        67,
+        32
+      ],
+      "cadrage_css": "67% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 23.2,
+        "bruit": 1.44,
+        "compression": 0.93,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "99d4a4e7d5434391",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "exceptionnal-burgundy-wines.jpg",
+      "nom": "exceptionnal-burgundy-wines",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 390697,
+      "transparence": false,
+      "sujet": {
+        "x": 25.8,
+        "y": 34.8,
+        "l": 69.2,
+        "h": 64.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        69,
+        62
+      ],
+      "cadrage_css": "69% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 13.5,
+        "bruit": 0.96,
+        "compression": 1.49,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "ca889e0c5a3de266",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "reds.jpg",
+      "nom": "reds",
+      "drapeau": "autre",
+      "largeur": 1334,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 470101,
+      "transparence": false,
+      "sujet": {
+        "x": 12.4,
+        "y": 15.4,
+        "l": 80,
+        "h": 77.5,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        52,
+        35
+      ],
+      "cadrage_css": "52% 35%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 23.4,
+        "bruit": 1.06,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "DIEMME · ENOLOGIA 1923",
+        "blocs": 2,
+        "surface": 0.8,
+        "details": [
+          {
+            "texte": "DIEMME",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ENOLOGIA 1923",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "049c193133b2b3b1",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cote-beaune.jpg",
+      "nom": "cote-beaune",
+      "drapeau": "autre",
+      "largeur": 1190,
+      "hauteur": 1683,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 265356,
+      "transparence": false,
+      "sujet": {
+        "x": 18.7,
+        "y": 23.5,
+        "l": 63.3,
+        "h": 54.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        40
+      ],
+      "cadrage_css": "50% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 74.1,
+        "bruit": 0.6,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "1190 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Côte de Beaune · & Hautes Côtes de Beaune · Paris · Hameau de · Mandelot · Mavilly-O · Mandelot · Meloisey O · CÔTE DE NUITS · ET HAUTES CÔTES DE NUITS · Fussey",
+        "blocs": 73,
+        "surface": 15.4,
+        "details": [
+          {
+            "texte": "Côte de Beaune",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "& Hautes Côtes de Beaune",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Paris",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Hameau de",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Mandelot",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Mavilly-O",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Mandelot",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Meloisey O",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CÔTE DE NUITS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ET HAUTES CÔTES DE NUITS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fussey O",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Échevronne O",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1e07030e0e1e1b0d",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "whites.png",
+      "nom": "whites",
+      "drapeau": "autre",
+      "largeur": 1226,
+      "hauteur": 1562,
+      "ratio": "4:5",
+      "ratio_valeur": 0.785,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 3489287,
+      "transparence": true,
+      "sujet": {
+        "x": 5.2,
+        "y": 44.6,
+        "l": 65.3,
+        "h": 55.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        73
+      ],
+      "cadrage_css": "43% 73%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 18.9,
+        "bruit": 0.62,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1226 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "2023 · MARANGES · DE SUREMAIN",
+        "blocs": 3,
+        "surface": 0.4,
+        "details": [
+          {
+            "texte": "2023",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MARANGES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE SUREMAIN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "bc8c8dcd8c90f144",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "reds-2.jpg",
+      "nom": "reds-2",
+      "drapeau": "autre",
+      "largeur": 963,
+      "hauteur": 1446,
+      "ratio": "2:3",
+      "ratio_valeur": 0.666,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 958292,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 4.8,
+        "l": 60.3,
+        "h": 95.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        34,
+        63
+      ],
+      "cadrage_css": "34% 63%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 11.6,
+        "bruit": 0.68,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "963 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "2023 · MONTHELIE · LES SOUS COURS · DE SUREMAIN",
+        "blocs": 4,
+        "surface": 1.2,
+        "details": [
+          {
+            "texte": "2023",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MONTHELIE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LES SOUS COURS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE SUREMAIN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "6171f1191af1d243",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "autre",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 4.4,
+        "l": 69.1,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "430 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-2.jpg",
+      "nom": "domaine-clarisse-suremain-2",
+      "drapeau": "autre",
+      "largeur": 700,
+      "hauteur": 466,
+      "ratio": "3:2",
+      "ratio_valeur": 1.502,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 86278,
+      "transparence": false,
+      "sujet": {
+        "x": 40.4,
+        "y": 0,
+        "l": 33.9,
+        "h": 54.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        57,
+        28
+      ],
+      "cadrage_css": "57% 28%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 36.5,
+        "bruit": 0.85,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "700 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "26a766f22323030b",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-3.webp",
+      "nom": "domaine-clarisse-suremain-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 82672,
+      "transparence": false,
+      "sujet": {
+        "x": 29.4,
+        "y": 19.1,
+        "l": 47.1,
+        "h": 42.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        40
+      ],
+      "cadrage_css": "48% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 45.4,
+        "bruit": 2.28,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f7f7d6c6e5416521",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-4.webp",
+      "nom": "domaine-clarisse-suremain-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 77444,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 16.2,
+        "l": 55.9,
+        "h": 54.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        42
+      ],
+      "cadrage_css": "60% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 40.3,
+        "bruit": 2.09,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "391d1a9a9a1be7b1",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-5.webp",
+      "nom": "domaine-clarisse-suremain-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 94956,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 25,
+        "l": 50,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        47
+      ],
+      "cadrage_css": "49% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 55.4,
+        "bruit": 2.58,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "8c1d5e4c293d1f8f",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-6.webp",
+      "nom": "domaine-clarisse-suremain-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 61590,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 38.2,
+        "l": 36.8,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        53
+      ],
+      "cadrage_css": "49% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 34.6,
+        "bruit": 1.64,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2626b4b4747ad227",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-7.webp",
+      "nom": "domaine-clarisse-suremain-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 66434,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 25,
+        "l": 29.4,
+        "h": 39.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        44
+      ],
+      "cadrage_css": "53% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 49.1,
+        "bruit": 1.74,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "70d0d81838f6556e",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-8.webp",
+      "nom": "domaine-clarisse-suremain-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 79324,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 22.1,
+        "l": 30.9,
+        "h": 33.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        39
+      ],
+      "cadrage_css": "42% 39%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 42,
+        "bruit": 2.28,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c9c38281850b1b4b",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-9.webp",
+      "nom": "domaine-clarisse-suremain-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 80446,
+      "transparence": false,
+      "sujet": {
+        "x": 44.1,
+        "y": 27.9,
+        "l": 26.5,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        43
+      ],
+      "cadrage_css": "57% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 48.1,
+        "bruit": 2.23,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "92a2e26962e0a9e1",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-10.webp",
+      "nom": "domaine-clarisse-suremain-10",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 84882,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 26.5,
+        "l": 26.5,
+        "h": 42.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 54.6,
+        "bruit": 2.3,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e4767b1226064a52",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "domaine-clarisse-suremain-11.webp",
+      "nom": "domaine-clarisse-suremain-11",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 78088,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 26.5,
+        "l": 23.5,
+        "h": 39.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        46
+      ],
+      "cadrage_css": "48% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 37.9,
+        "bruit": 2.27,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2c3d747c216767d7",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "staticmapservice.jpg",
+      "nom": "staticmapservice",
+      "drapeau": "autre",
+      "largeur": 490,
+      "hauteur": 490,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 53011,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 22.1,
+        "l": 26.5,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        40
+      ],
+      "cadrage_css": "52% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 51,
+        "bruit": 2.11,
+        "compression": 1.13,
+        "faible": true,
+        "raisons": [
+          "490 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9c13b39e9b33252e",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "where-buy.jpg",
+      "nom": "where-buy",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1600,
+      "ratio": "5:4",
+      "ratio_valeur": 1.25,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 549281,
+      "transparence": false,
+      "sujet": {
+        "x": 50.9,
+        "y": 39.4,
+        "l": 18.3,
+        "h": 30.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        52
+      ],
+      "cadrage_css": "60% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 14.8,
+        "bruit": 1.16,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4830928492929191",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme droite"
+      ]
+    }
+  ]
+}

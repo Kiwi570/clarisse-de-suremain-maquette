@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-03T19:02:12.549Z",
+  "plan": "/home/claude/clarisse-de-suremain-maquette/plan-images.json",
+  "attendus": 9,
+  "recus": 9,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "maranges-coteaux.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Gentle south-facing vineyard slopes at the far southern end of a long wine hillside in eastern France, neat green-gold vine rows running down the slope, a few low limestone walls and small dark woods on the hilltop, a tiny stone village with brown tile roofs far away in the valley, a modest rural landscape, not grand, nobody, no buildings in the foreground, the left half of the frame calm and darker for a headline. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. A small wine village of eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "maranges-coteaux-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Gentle south-facing vineyard slopes at the far southern end of a long wine hillside in eastern France, neat green-gold vine rows running down the slope, a few low limestone walls and small dark woods on the hilltop, a tiny stone village with brown tile roofs far away in the valley, a modest rural landscape, not grand, nobody, no buildings in the foreground, the left half of the frame calm and darker for a headline. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. A small wine village of eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "rangs-automne.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Low view along old Burgundy-style vine rows in autumn, gnarled trunks and wooden stakes, leaves turning gold and rust, stony clay-limestone soil between the rows, low warm sun from the right, deep soft shadows, the left side of the frame calm for a headline, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "rangs-automne-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Low view along old Burgundy-style vine rows in autumn, gnarled trunks and wooden stakes, leaves turning gold and rust, stony clay-limestone soil between the rows, low warm sun from the right, deep soft shadows, the left side of the frame calm for a headline, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "cave-porte-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "The arched stone entrance of a small family wine cellar under a village house, an old wooden door half open, warm light glowing from inside onto worn limestone steps going down, evening, ivy at the edge, modest and real, nobody, no sign, no lettering. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "fut-vide.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A dark vaulted stone cellar with a single row of old oak barrels on a wooden rack, one place in the row clearly empty, a single warm light, a gentle touch of humour, nothing else, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "cave-fond.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Very dark vaulted stone cellar seen straight on, rows of old oak barrels fading into the shadows on both sides, one faint warm light in the far back, the whole centre of the frame almost black and empty, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/maranges-coteaux",
+      "attendu": "maranges-coteaux.jpg",
+      "fichier": "maranges-coteaux.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Gentle south-facing vineyard slopes at the far southern end of a long wine hillside in eastern France, neat green-gold vine rows running down the slope, a few low limestone walls and small dark woods on the hilltop, a tiny stone village with brown tile roofs far away in the valley, a modest rural landscape, not grand, nobody, no buildings in the foreground, the left half of the frame calm and darker for a headline. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. A small wine village of eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/maranges-coteaux",
+      "mobile": true,
+      "attendu": "maranges-coteaux-mobile.jpg",
+      "fichier": "maranges-coteaux-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Gentle south-facing vineyard slopes at the far southern end of a long wine hillside in eastern France, neat green-gold vine rows running down the slope, a few low limestone walls and small dark woods on the hilltop, a tiny stone village with brown tile roofs far away in the valley, a modest rural landscape, not grand, nobody, no buildings in the foreground, the left half of the frame calm and darker for a headline. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. A small wine village of eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/rangs-automne",
+      "attendu": "rangs-automne.jpg",
+      "fichier": "rangs-automne.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Low view along old Burgundy-style vine rows in autumn, gnarled trunks and wooden stakes, leaves turning gold and rust, stony clay-limestone soil between the rows, low warm sun from the right, deep soft shadows, the left side of the frame calm for a headline, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/rangs-automne",
+      "mobile": true,
+      "attendu": "rangs-automne-mobile.jpg",
+      "fichier": "rangs-automne-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Low view along old Burgundy-style vine rows in autumn, gnarled trunks and wooden stakes, leaves turning gold and rust, stony clay-limestone soil between the rows, low warm sun from the right, deep soft shadows, the left side of the frame calm for a headline, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/cave-porte",
+      "attendu": "cave-porte.jpg",
+      "fichier": "cave-porte.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/cave-porte",
+      "mobile": true,
+      "attendu": "cave-porte-mobile.jpg",
+      "fichier": "cave-porte-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The arched stone entrance of a small family wine cellar under a village house, an old wooden door half open, warm light glowing from inside onto worn limestone steps going down, evening, ivy at the edge, modest and real, nobody, no sign, no lettering. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/sol-calcaire",
+      "attendu": "sol-calcaire.jpg",
+      "fichier": "sol-calcaire.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/fut-vide",
+      "attendu": "fut-vide.jpg",
+      "fichier": "fut-vide.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A dark vaulted stone cellar with a single row of old oak barrels on a wooden rack, one place in the row clearly empty, a single warm light, a gentle touch of humour, nothing else, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/cave-fond",
+      "attendu": "cave-fond.jpg",
+      "fichier": "cave-fond.jpg",
+      "priorite": "Facultative",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Very dark vaulted stone cellar seen straight on, rows of old oak barrels fading into the shadows on both sides, one faint warm light in the far back, the whole centre of the frame almost black and empty, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. High-end editorial still-life photography, quiet, warm and intimate mood, palette of deep cellar brown, aged oak, muted gold and a touch of dark garnet, a single low warm light from the side, deep soft shadows, tactile old oak, damp limestone and worn stone, set in a small wine village of eastern France on a calm late-September evening, soft raking side light, gentle shadows, shallow depth of field, crisp texture, calm and premium, natural colours, photorealistic. No finished product, no packaging, no label, no price tag, no shopping bag, no product that looks like the client's or a real brand, no mannequin, no shop window with lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

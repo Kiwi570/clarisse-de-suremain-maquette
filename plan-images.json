@@ -1,0 +1,252 @@
+[
+ {
+  "source": "recu/site/clarisse-de-suremain-recu/logo.jpg",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Clarisse de Suremain"
+ },
+ {
+  "source": "recu/site/clarisse-de-suremain-recu/logo-clair.png",
+  "nom": "bio-ue",
+  "role": "logo-client",
+  "alt": "Logo biologique de l'Union européenne",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/clarisse-de-suremain-recu/about-clarisse-2.jpg",
+  "nom": "ouverture-cuve",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1320
+  ],
+  "mobile": "9:16",
+  "cadrage": [
+   56,
+   42
+  ],
+  "alt": "Clarisse verse le moût rouge dans la cuve",
+  "beaute": 5,
+  "page": "accueil"
+ },
+ {
+  "source": "recu/site/clarisse-de-suremain-recu/domaine-clarisse-suremain.jpg",
+  "nom": "pigeage",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   640,
+   960,
+   1320
+  ],
+  "cadrage": [
+   52,
+   40
+  ],
+  "alt": "Clarisse au pigeage, sous la charpente de la cuverie",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/clarisse-de-suremain-recu/exceptionnal-burgundy-wines.jpg",
+  "nom": "pipette",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1320
+  ],
+  "cadrage": [
+   60,
+   60
+  ],
+  "alt": "Un échantillon de vin rouge tiré à la pipette",
+  "beaute": 4,
+  "page": "domaine"
+ },
+ {
+  "source": "recu/site/clarisse-de-suremain-recu/where-buy.jpg",
+  "nom": "pressoir",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "cadrage": [
+   60,
+   45
+  ],
+  "zone_texte": "gauche",
+  "alt": "Clarisse au pressoir, dans la cave",
+  "beaute": 4,
+  "page": "visites"
+ },
+ {
+  "source": "recu/site/clarisse-de-suremain-recu/whites.png",
+  "nom": "maranges-blanc",
+  "role": "produit",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960
+  ],
+  "cadrage": [
+   43,
+   65
+  ],
+  "alt": "Une bouteille de Maranges blanc 2023 tenue dans les hortensias",
+  "beaute": 4,
+  "page": "vins"
+ },
+ {
+  "source": "recu/site/clarisse-de-suremain-recu/reds-2.jpg",
+  "nom": "monthelie-sous-cours",
+  "role": "produit",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960
+  ],
+  "cadrage": [
+   35,
+   60
+  ],
+  "alt": "Une bouteille de Monthelie Les Sous Cours tenue à la main",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/clarisse-de-suremain-recu/reds.jpg",
+  "nom": "cuverie",
+  "role": "portrait",
+  "ratio": "3:4",
+  "largeurs": [
+   640,
+   960
+  ],
+  "cadrage": [
+   52,
+   45
+  ],
+  "alt": "Clarisse dans la cuverie, devant le pressoir",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/maranges-coteaux.jpg",
+  "source_mobile": "recu/grok/maranges-coteaux-mobile.jpg",
+  "nom": "grok/maranges-coteaux",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "alt": "Coteaux de vigne exposés au sud, au soir",
+  "beaute": 5,
+  "page": "accueil",
+  "emplacement": "Accueil, section Les Maranges (plein cadre, texte à gauche)",
+  "priorite": "Indispensable",
+  "gabarit": "lieu",
+  "consigne_scene": "Gentle south-facing vineyard slopes at the far southern end of a long wine hillside in eastern France, neat green-gold vine rows running down the slope, a few low limestone walls and small dark woods on the hilltop, a tiny stone village with brown tile roofs far away in the valley, a modest rural landscape, not grand, nobody, no buildings in the foreground, the left half of the frame calm and darker for a headline."
+ },
+ {
+  "source": "recu/grok/rangs-automne.jpg",
+  "source_mobile": "recu/grok/rangs-automne-mobile.jpg",
+  "nom": "grok/rangs-automne",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "alt": "Rangs de vigne à l'automne, dans la lumière rasante",
+  "beaute": 5,
+  "page": "domaine",
+  "emplacement": "Le domaine, ouverture plein cadre",
+  "priorite": "Indispensable",
+  "gabarit": "ouverture",
+  "consigne_scene": "Low view along old Burgundy-style vine rows in autumn, gnarled trunks and wooden stakes, leaves turning gold and rust, stony clay-limestone soil between the rows, low warm sun from the right, deep soft shadows, the left side of the frame calm for a headline, nobody."
+ },
+ {
+  "source": "recu/grok/cave-porte.jpg",
+  "source_mobile": "recu/grok/cave-porte-mobile.jpg",
+  "nom": "grok/cave-porte",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1320
+  ],
+  "mobile": "9:16",
+  "alt": "Entrée de cave voûtée en pierre, porte entrouverte",
+  "beaute": 5,
+  "page": "visites",
+  "emplacement": "Visites et contact, ouverture (image à droite du titre)",
+  "priorite": "Indispensable",
+  "gabarit": "lieu",
+  "consigne_scene": "The arched stone entrance of a small family wine cellar under a village house, an old wooden door half open, warm light glowing from inside onto worn limestone steps going down, evening, ivy at the edge, modest and real, nobody, no sign, no lettering."
+ },
+ {
+  "source": "recu/grok/sol-calcaire.jpg",
+  "nom": "grok/sol-calcaire",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1320
+  ],
+  "alt": "Sol argilo-calcaire, pierres et racines de vigne",
+  "beaute": 4,
+  "page": "domaine",
+  "emplacement": "Le domaine, section Les Maranges (image moyenne)",
+  "priorite": "Conseillée",
+  "gabarit": "texture",
+  "consigne_scene": "Ground-level close view of brown clay-limestone soil in a vineyard, flat pale limestone stones and pebbles, the base of an old gnarled vine trunk at one side, soft morning light, shallow depth of field, nothing else."
+ },
+ {
+  "source": "recu/grok/fut-vide.jpg",
+  "nom": "grok/fut-vide",
+  "role": "404",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "alt": "Un emplacement vide dans le chai à barriques",
+  "beaute": 4,
+  "page": "404",
+  "emplacement": "Page 404, image d'ouverture",
+  "priorite": "Conseillée",
+  "gabarit": "404",
+  "consigne_scene": "A dark vaulted stone cellar with a single row of old oak barrels on a wooden rack, one place in the row clearly empty, a single warm light, a gentle touch of humour, nothing else, nobody."
+ },
+ {
+  "source": "recu/grok/cave-fond.jpg",
+  "nom": "grok/cave-fond",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   1280,
+   1920
+  ],
+  "alt": "",
+  "beaute": 4,
+  "page": "accueil",
+  "emplacement": "Accueil, fond très sombre derrière la scène de la pipette",
+  "priorite": "Facultative",
+  "gabarit": "section-fond",
+  "consigne_scene": "Very dark vaulted stone cellar seen straight on, rows of old oak barrels fading into the shadows on both sides, one faint warm light in the far back, the whole centre of the frame almost black and empty, nobody."
+ }
+]

@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Winery",
+  "name": "Domaine Clarisse de Suremain",
+  "url": "https://clarisse-de-suremain-maquette.vercel.app/",
+  "email": "domaine@clarissedesuremain.fr",
+  "address": { "@type": "PostalAddress", "streetAddress": "18 Rue de la Comme", "postalCode": "71150", "addressLocality": "Sampigny-lès-Maranges", "addressCountry": "FR" },
+  "sameAs": ["https://www.instagram.com/clarisse_de_suremain"],
+  "founder": { "@type": "Person", "name": "Clarisse de Suremain" },
+  "description": { "en": "Family wine estate of about 2.5 hectares in Burgundy, farmed organically and biodynamically, from Monthelie to the Maranges. Visits by appointment only.", "fr": "Domaine familial d'environ 2,5 hectares en Bourgogne, conduit en agriculture biologique et en biodynamie, de Monthelie aux Maranges. Visites sur rendez-vous uniquement." }
+}

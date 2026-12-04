@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clarisse de Suremain: organic and biodynamic Burgundy, from Monthelie to the Maranges</title>
+<meta name="description" content="A 2.5-hectare family domaine at the southern tip of the Côte de Beaune. Six cuvées, visits by appointment, stockists in eight countries.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://clarisse-de-suremain-maquette.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://clarisse-de-suremain-maquette.vercel.app/">
+<link rel="alternate" hreflang="fr" href="https://clarisse-de-suremain-maquette.vercel.app/fr">
+<link rel="alternate" hreflang="x-default" href="https://clarisse-de-suremain-maquette.vercel.app/">
+<style>:root{--fond:#16110E;--texte:#F3EDE4;--voile-fond:#16110E;--ouverture-fond:#16110E;--menu-fond:#16110E}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#16110E">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clarisse de Suremain">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Clarisse de Suremain: organic and biodynamic Burgundy, from Monthelie to the Maranges">
+<meta property="og:description" content="A 2.5-hectare family domaine at the southern tip of the Côte de Beaune. Six cuvées, visits by appointment, stockists in eight countries.">
+<meta property="og:url" content="https://clarisse-de-suremain-maquette.vercel.app/">
+<meta property="og:image" content="https://clarisse-de-suremain-maquette.vercel.app/assets/partage/accueil-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Clarisse de Suremain pouring red must into a vat">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Winery","name":"Domaine Clarisse de Suremain","url":"https://clarisse-de-suremain-maquette.vercel.app/","email":"domaine@clarissedesuremain.fr","address":{"@type":"PostalAddress","streetAddress":"18 Rue de la Comme","postalCode":"71150","addressLocality":"Sampigny-lès-Maranges","addressCountry":"FR"},"sameAs":["https://www.instagram.com/clarisse_de_suremain"],"founder":{"@type":"Person","name":"Clarisse de Suremain"},"description":"Family wine estate of about 2.5 hectares in Burgundy, farmed organically and biodynamically, from Monthelie to the Maranges. Visits by appointment only."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/embleme-clair.webp" alt="" width="72" height="66"><span data-voile-libelle>Home</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-logo" data-ouverture-objet><img class="ouverture-embleme" src="/assets/images/embleme-clair.webp" alt="" width="617" height="569"></div>
+  <img class="ouverture-signature" src="/assets/images/signature-clair.svg" alt="" width="216" height="100">
+  <p class="ouverture-ligne">Domaine in Burgundy</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Clarisse de Suremain" data-libelle="Home" aria-current="page">
+      <img src="/assets/images/signature-clair.svg" alt="" width="108" height="50">
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul><li><a href="/vins" data-libelle="Wines">Wines</a></li><li><a href="/domaine" data-libelle="Domaine">Domaine</a></li><li><a href="/ou-trouver" data-libelle="Where to buy">Where to buy</a></li><li><a href="/visites" data-libelle="Visits &amp; contact">Visits &amp; contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/fr" hreflang="fr" lang="fr" data-langue="fr" aria-label="Version française">fr</a>
+      <a class="bouton" href="/visites#formulaire" data-libelle="Visits &amp; contact">Book a visit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Home" aria-current="page">Home</a></li><li style="--i:1"><a href="/vins" class="menu-lien" data-libelle="Wines">Wines</a></li><li style="--i:2"><a href="/domaine" class="menu-lien" data-libelle="Domaine">Domaine</a></li><li style="--i:3"><a href="/ou-trouver" class="menu-lien" data-libelle="Where to buy">Where to buy</a></li><li style="--i:4"><a href="/visites" class="menu-lien" data-libelle="Visits &amp; contact">Visits &amp; contact</a></li></ul>
+  <p><a class="bouton" href="mailto:domaine@clarissedesuremain.fr">Write to the domaine</a></p>
+  <p class="menu-mention">Visits by appointment only</p>
+  <p><a class="entete-langue" href="/fr" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <div class="hero-texte">
+    <p class="surtitre hero-sur" data-anime="gsap">Domaine in Burgundy · Sampigny-lès-Maranges</p>
+    <h1 class="hero-titre" data-anime="gsap"><span class="hero-masque"><span class="hero-ligne">Clarisse</span></span><span class="hero-masque"><span class="hero-ligne hero-ligne--2">de Suremain</span></span></h1>
+    <p class="hero-intro" data-anime="gsap">About two and a half hectares farmed organically and biodynamically, from Monthelie to the Maranges. Wines made with minimal intervention and no chemical additives.</p>
+    <p class="hero-actions" data-anime="gsap">
+      <a class="bouton" href="#pipette" data-action-principale data-survol="magnetique">Taste the six wines</a>
+      <a href="/ou-trouver" class="lien-fleche" data-libelle="Where to buy">Find a stockist</a>
+    </p>
+    <ul class="hero-infos" data-anime="gsap" data-info-cle><li>Visits by appointment only</li><li>Certified organic (EU)</li></ul>
+  </div>
+  <div class="hero-visuel" data-iris-centre>
+    <figure class="media hero-media" style="--cadrage:46% 40%;--cadrage-mobile:30% 40%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-cuve-mobile-640.webp 640w, /assets/images/ouverture-cuve-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 52vw">
+    <img src="/assets/images/ouverture-cuve-1320.webp" srcset="/assets/images/ouverture-cuve-640.webp 640w, /assets/images/ouverture-cuve-960.webp 960w, /assets/images/ouverture-cuve-1320.webp 1320w" sizes="(max-width: 760px) 100vw, 52vw" alt="Clarisse pouring red must into a stainless-steel vat" width="1320" height="1650" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    <canvas class="poussiere" data-effet="poussiere-doree" aria-hidden="true" data-audit-ignorer></canvas>
+  </div>
+</section>
+<section class="pipette" id="pipette" data-moment data-scene data-entete-cache aria-labelledby="pipette-titre" style="--etapes:6">
+  <div class="pipette-collant" data-collant>
+    <div class="pipette-tete">
+      <p class="surtitre">The range · vintages 2023 to 2025</p>
+      <h2 id="pipette-titre" class="pipette-titre">Six wines, drawn one by one</h2>
+      <ol class="pipette-index"><li style="--teinte:#E4C566" data-i="0" class="est-courant"><span class="pi-num">01</span><span class="pi-nom">Pernand-Vergelesses</span><span class="pi-an">2024</span></li><li style="--teinte:#DDB653" data-i="1" class=""><span class="pi-num">02</span><span class="pi-nom">Maranges blanc</span><span class="pi-an">2023</span></li><li style="--teinte:#EADB98" data-i="2" class=""><span class="pi-num">03</span><span class="pi-nom">Arpète</span><span class="pi-an">2025</span></li><li style="--teinte:#7E1A2A" data-i="3" class=""><span class="pi-num">04</span><span class="pi-nom">Monthelie 1er Cru « Les Clous »</span><span class="pi-an">2024</span></li><li style="--teinte:#962438" data-i="4" class=""><span class="pi-num">05</span><span class="pi-nom">Monthelie « Les Sous Cours »</span><span class="pi-an">2024</span></li><li style="--teinte:#A8344A" data-i="5" class=""><span class="pi-num">06</span><span class="pi-nom">Les Noces</span><span class="pi-an">2023</span></li></ol>
+    </div>
+    <div class="pipette-scene" data-effet="pipette">
+      <svg class="ps" viewBox="40 20 560 700" preserveAspectRatio="xMidYMid meet" focusable="false">
+  <defs>
+    <clipPath id="ps-interieur"><path d="M-3.5 -4 L-3.5 -118 C-3.5 -126 -19 -138 -19 -170 L-19 -290 C-19 -316 -6 -326 -5 -336 L-5 -424 L5 -424 L5 -336 C6 -326 19 -316 19 -290 L19 -170 C19 -138 3.5 -126 3.5 -118 L3.5 -4 Z"/></clipPath>
+    <clipPath id="ps-coupe"><path d="M-33 0 C-35 22 -30 52 -6 64 L6 64 C30 52 35 22 33 0 Z"/></clipPath>
+    <linearGradient id="ps-fondu" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="ps-masque" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="720"><rect x="0" y="0" width="600" height="720" fill="url(#ps-fondu)"/></mask>
+    <radialGradient id="ps-lueur" cx="50%" cy="55%" r="50%"><stop offset="0" stop-color="#C9A55C" stop-opacity=".16"/><stop offset="1" stop-color="#C9A55C" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="300" cy="470" rx="300" ry="250" fill="url(#ps-lueur)"/>
+  <g mask="url(#ps-masque)"><g class="ps-rangee"><g class="ps-fut" transform="translate(300 0)" data-i="0">
+  <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
+  <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
+  <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
+  <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
+</g><g class="ps-fut" transform="translate(570 0)" data-i="1">
+  <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
+  <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
+  <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
+  <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
+</g><g class="ps-fut" transform="translate(840 0)" data-i="2">
+  <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
+  <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
+  <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
+  <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
+</g><g class="ps-fut" transform="translate(1110 0)" data-i="3">
+  <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
+  <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
+  <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
+  <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
+</g><g class="ps-fut" transform="translate(1380 0)" data-i="4">
+  <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
+  <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
+  <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
+  <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
+</g><g class="ps-fut" transform="translate(1650 0)" data-i="5">
+  <path class="ps-fut-corps" d="M-125 462 Q0 438 125 462 Q133 545 125 628 Q0 652 -125 628 Q-133 545 -125 462 Z"/>
+  <path class="ps-fut-douelle" d="M-128 492 Q0 472 128 492 M-130 522 Q0 506 130 522 M-130 568 Q0 584 130 568 M-128 600 Q0 620 128 600"/>
+  <path class="ps-fut-cercle" d="M-96 455 Q-103 545 -96 636 M-80 452 Q-86 545 -80 639 M96 455 Q103 545 96 636 M80 452 Q86 545 80 639"/>
+  <rect class="ps-fut-bonde" x="-13" y="440" width="26" height="9" rx="3"/>
+</g></g>
+  <path class="ps-chantier" d="M0 641 H600 M0 656 H600"/></g>
+  <g class="ps-pipette" transform="translate(300 400) scale(.86)">
+    <g clip-path="url(#ps-interieur)"><rect class="ps-vin" x="-30" y="0" width="60" height="0"/></g>
+    <path class="ps-verre-tube" d="M-5 -2 L-5 -118 C-5 -127 -21 -138 -21 -170 L-21 -290 C-21 -318 -8 -328 -7 -337 L-7 -426 C-7 -431 -11 -432 -11 -436 L11 -436 C11 -432 7 -431 7 -426 L7 -337 C8 -328 21 -318 21 -290 L21 -170 C21 -138 5 -127 5 -118 L5 -2 C5 1 -5 1 -5 -2 Z"/>
+    <path class="ps-reflet" d="M-13 -175 L-13 -282"/>
+  </g>
+  <line class="ps-filet" x1="505" y1="502" x2="505" y2="502"/>
+  <g class="ps-verre" transform="translate(505 520) scale(1.25)">
+    <g clip-path="url(#ps-coupe)"><rect class="ps-verre-vin" x="-40" y="64" width="80" height="0"/></g>
+    <path class="ps-verre-trait" d="M-33 0 C-35 22 -30 52 -6 64 L-2.5 66 L-2.5 132 C-2.5 138 -26 139 -27 144 L27 144 C26 139 2.5 138 2.5 132 L2.5 66 L6 64 C30 52 35 22 33 0"/>
+  </g></svg>
+      <p class="visuellement-cache">Drawing of a cellar: a glass pipette draws each wine from a barrel and pours it into a tasting glass.</p>
+    </div>
+    <div class="pipette-fiches">
+      <article class="pf est-courant" data-i="0" style="--teinte:#E4C566">
+        <p class="pf-haut"><span class="pf-num">01 / 06</span><span class="pf-couleur"><span class="pastille"></span>White</span></p>
+        <h3 class="pf-nom">Pernand-Vergelesses <span class="pf-an">2024</span></h3>
+        <dl class="pf-infos">
+          <div><dt>Grape</dt><dd>Chardonnay</dd></div>
+          <div><dt>Origin</dt><dd>Côte de Beaune, north of Beaune</dd></div>
+        </dl>
+        <p class="pf-mot">The northernmost wine of the range.</p>
+        <p class="pf-actions"><a href="/visites?sujet=dispo&amp;vin=pernand-vergelesses-2024#formulaire" class="bouton bouton--petit" data-libelle="Visits &amp; contact">Ask for this wine</a></p>
+      </article><article class="pf" data-i="1" style="--teinte:#DDB653">
+        <p class="pf-haut"><span class="pf-num">02 / 06</span><span class="pf-couleur"><span class="pastille"></span>White</span></p>
+        <h3 class="pf-nom">Maranges blanc <span class="pf-an">2023</span></h3>
+        <dl class="pf-infos">
+          <div><dt>Grape</dt><dd>Chardonnay</dd></div>
+          <div><dt>Origin</dt><dd>Maranges, the southern tip of the Côte de Beaune</dd></div>
+        </dl>
+        <p class="pf-mot">The appellation where the domaine is based.</p>
+        <p class="pf-actions"><a href="/visites?sujet=dispo&amp;vin=maranges-blanc-2023#formulaire" class="bouton bouton--petit" data-libelle="Visits &amp; contact">Ask for this wine</a></p>
+      </article><article class="pf" data-i="2" style="--teinte:#EADB98">
+        <p class="pf-haut"><span class="pf-num">03 / 06</span><span class="pf-couleur"><span class="pastille"></span>White</span></p>
+        <h3 class="pf-nom">Arpète <span class="pf-an">2025</span></h3>
+        <dl class="pf-infos">
+          <div><dt>Grape</dt><dd>Aligoté</dd></div>
+          <div><dt>Origin</dt><dd>Burgundy</dd></div>
+        </dl>
+        <p class="pf-mot">The youngest vintage on the list.</p>
+        <p class="pf-actions"><a href="/visites?sujet=dispo&amp;vin=arpete-2025#formulaire" class="bouton bouton--petit" data-libelle="Visits &amp; contact">Ask for this wine</a></p>
+      </article><article class="pf" data-i="3" style="--teinte:#7E1A2A">
+        <p class="pf-haut"><span class="pf-num">04 / 06</span><span class="pf-couleur"><span class="pastille"></span>Red</span></p>
+        <h3 class="pf-nom">Monthelie 1er Cru « Les Clous » <span class="pf-an">2024</span></h3>
+        <dl class="pf-infos">
+          <div><dt>Grape</dt><dd>Pinot noir</dd></div>
+          <div><dt>Origin</dt><dd>Monthelie, the village of the family vines</dd></div>
+        </dl>
+        <p class="pf-mot">The premier cru of the range.</p>
+        <p class="pf-actions"><a href="/visites?sujet=dispo&amp;vin=monthelie-1er-cru-les-clous-2024#formulaire" class="bouton bouton--petit" data-libelle="Visits &amp; contact">Ask for this wine</a></p>
+      </article><article class="pf" data-i="4" style="--teinte:#962438">
+        <p class="pf-haut"><span class="pf-num">05 / 06</span><span class="pf-couleur"><span class="pastille"></span>Red</span></p>
+        <h3 class="pf-nom">Monthelie « Les Sous Cours » <span class="pf-an">2024</span></h3>
+        <dl class="pf-infos">
+          <div><dt>Grape</dt><dd>Pinot noir</dd></div>
+          <div><dt>Origin</dt><dd>Monthelie, Côte de Beaune</dd></div>
+        </dl>
+        <p class="pf-mot">A named climat of Monthelie.</p>
+        <p class="pf-actions"><a href="/visites?sujet=dispo&amp;vin=monthelie-les-sous-cours-2024#formulaire" class="bouton bouton--petit" data-libelle="Visits &amp; contact">Ask for this wine</a></p>
+      </article><article class="pf" data-i="5" style="--teinte:#A8344A">
+        <p class="pf-haut"><span class="pf-num">06 / 06</span><span class="pf-couleur"><span class="pastille"></span>Red</span></p>
+        <h3 class="pf-nom">Les Noces <span class="pf-an">2023</span></h3>
+        <dl class="pf-infos">
+          <div><dt>Grape</dt><dd>Gamay and pinot noir</dd></div>
+          <div><dt>Origin</dt><dd>Burgundy</dd></div>
+        </dl>
+        <p class="pf-mot">Two grapes in one cuvée.</p>
+        <p class="pf-actions"><a href="/visites?sujet=dispo&amp;vin=les-noces-2023#formulaire" class="bouton bouton--petit" data-libelle="Visits &amp; contact">Ask for this wine</a></p>
+      </article>
+      <p class="pipette-note">The range changes with each vintage, and quantities vary. Prices on request. <a href="/vins" class="lien-fleche" data-libelle="Wines">See the six wines</a></p>
+    </div>
+  </div>
+</section>
+<section class="clarisse" id="clarisse">
+  <div class="conteneur clarisse-grille">
+    <figure class="media clarisse-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:52% 40%">
+  <picture>
+    <img src="/assets/images/pigeage-1320.webp" srcset="/assets/images/pigeage-640.webp 640w, /assets/images/pigeage-960.webp 960w, /assets/images/pigeage-1320.webp 1320w" sizes="(max-width: 760px) 100vw, 40vw" alt="Clarisse punching down the cap of grapes, under the beams of the cellar" width="1320" height="1760" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="clarisse-texte">
+      <p class="surtitre">Clarisse</p>
+      <h2 data-anime="lignes">From the piano to the vines</h2>
+      <p data-anime>Clarisse grew up in Burgundy, in a family rooted in the vines of Monthelie and Rully. She first became a classical pianist, then took a master’s degree and worked in consulting.</p>
+      <p data-anime>A chance meeting with the winemaker Richard Leroy brought her back to wine. In 2019 she took on her first parcels in Pommard and Volnay, with aligoté and gamay that a previous owner had not valued.</p>
+      <p data-anime>Trained by her uncle Éric de Suremain and mentored by David Didon (Château de Puligny) and Thomas Pico (Chablis), she has built a domaine of around two and a half hectares.</p>
+      <figure class="clavier-cadre" data-effet="clavier-vigne">
+        <svg class="clavier" viewBox="0 0 604 152" aria-hidden="true" focusable="false"><rect class="cl-blanche" x="1" y="0" width="41" height="150" rx="3" style="--i:0"/><rect class="cl-blanche" x="44" y="0" width="41" height="150" rx="3" style="--i:1"/><rect class="cl-blanche" x="87" y="0" width="41" height="150" rx="3" style="--i:2"/><rect class="cl-blanche" x="130" y="0" width="41" height="150" rx="3" style="--i:3"/><rect class="cl-blanche" x="173" y="0" width="41" height="150" rx="3" style="--i:4"/><rect class="cl-blanche" x="216" y="0" width="41" height="150" rx="3" style="--i:5"/><rect class="cl-blanche" x="259" y="0" width="41" height="150" rx="3" style="--i:6"/><rect class="cl-blanche" x="302" y="0" width="41" height="150" rx="3" style="--i:7"/><rect class="cl-blanche" x="345" y="0" width="41" height="150" rx="3" style="--i:8"/><rect class="cl-blanche" x="388" y="0" width="41" height="150" rx="3" style="--i:9"/><rect class="cl-blanche" x="431" y="0" width="41" height="150" rx="3" style="--i:10"/><rect class="cl-blanche" x="474" y="0" width="41" height="150" rx="3" style="--i:11"/><rect class="cl-blanche" x="517" y="0" width="41" height="150" rx="3" style="--i:12"/><rect class="cl-blanche" x="560" y="0" width="41" height="150" rx="3" style="--i:13"/><rect class="cl-noire" x="30" y="0" width="26" height="92" rx="2" style="--i:0"/><rect class="cl-noire" x="73" y="0" width="26" height="92" rx="2" style="--i:1"/><rect class="cl-noire" x="159" y="0" width="26" height="92" rx="2" style="--i:2"/><rect class="cl-noire" x="202" y="0" width="26" height="92" rx="2" style="--i:3"/><rect class="cl-noire" x="245" y="0" width="26" height="92" rx="2" style="--i:4"/><rect class="cl-noire" x="331" y="0" width="26" height="92" rx="2" style="--i:5"/><rect class="cl-noire" x="374" y="0" width="26" height="92" rx="2" style="--i:6"/><rect class="cl-noire" x="460" y="0" width="26" height="92" rx="2" style="--i:7"/><rect class="cl-noire" x="503" y="0" width="26" height="92" rx="2" style="--i:8"/><rect class="cl-noire" x="546" y="0" width="26" height="92" rx="2" style="--i:9"/><circle class="cl-feuille" cx="22" cy="28" r="5" style="--i:0"/><circle class="cl-feuille" cx="22" cy="64" r="5" style="--i:0"/><circle class="cl-feuille" cx="22" cy="100" r="5" style="--i:0"/><circle class="cl-feuille" cx="22" cy="132" r="5" style="--i:0"/><circle class="cl-feuille" cx="65" cy="28" r="5" style="--i:1"/><circle class="cl-feuille" cx="65" cy="64" r="5" style="--i:1"/><circle class="cl-feuille" cx="65" cy="100" r="5" style="--i:1"/><circle class="cl-feuille" cx="65" cy="132" r="5" style="--i:1"/><circle class="cl-feuille" cx="108" cy="28" r="5" style="--i:2"/><circle class="cl-feuille" cx="108" cy="64" r="5" style="--i:2"/><circle class="cl-feuille" cx="108" cy="100" r="5" style="--i:2"/><circle class="cl-feuille" cx="108" cy="132" r="5" style="--i:2"/><circle class="cl-feuille" cx="151" cy="28" r="5" style="--i:3"/><circle class="cl-feuille" cx="151" cy="64" r="5" style="--i:3"/><circle class="cl-feuille" cx="151" cy="100" r="5" style="--i:3"/><circle class="cl-feuille" cx="151" cy="132" r="5" style="--i:3"/><circle class="cl-feuille" cx="194" cy="28" r="5" style="--i:4"/><circle class="cl-feuille" cx="194" cy="64" r="5" style="--i:4"/><circle class="cl-feuille" cx="194" cy="100" r="5" style="--i:4"/><circle class="cl-feuille" cx="194" cy="132" r="5" style="--i:4"/><circle class="cl-feuille" cx="237" cy="28" r="5" style="--i:5"/><circle class="cl-feuille" cx="237" cy="64" r="5" style="--i:5"/><circle class="cl-feuille" cx="237" cy="100" r="5" style="--i:5"/><circle class="cl-feuille" cx="237" cy="132" r="5" style="--i:5"/><circle class="cl-feuille" cx="280" cy="28" r="5" style="--i:6"/><circle class="cl-feuille" cx="280" cy="64" r="5" style="--i:6"/><circle class="cl-feuille" cx="280" cy="100" r="5" style="--i:6"/><circle class="cl-feuille" cx="280" cy="132" r="5" style="--i:6"/><circle class="cl-feuille" cx="323" cy="28" r="5" style="--i:7"/><circle class="cl-feuille" cx="323" cy="64" r="5" style="--i:7"/><circle class="cl-feuille" cx="323" cy="100" r="5" style="--i:7"/><circle class="cl-feuille" cx="323" cy="132" r="5" style="--i:7"/><circle class="cl-feuille" cx="366" cy="28" r="5" style="--i:8"/><circle class="cl-feuille" cx="366" cy="64" r="5" style="--i:8"/><circle class="cl-feuille" cx="366" cy="100" r="5" style="--i:8"/><circle class="cl-feuille" cx="366" cy="132" r="5" style="--i:8"/><circle class="cl-feuille" cx="409" cy="28" r="5" style="--i:9"/><circle class="cl-feuille" cx="409" cy="64" r="5" style="--i:9"/><circle class="cl-feuille" cx="409" cy="100" r="5" style="--i:9"/><circle class="cl-feuille" cx="409" cy="132" r="5" style="--i:9"/><circle class="cl-feuille" cx="452" cy="28" r="5" style="--i:10"/><circle class="cl-feuille" cx="452" cy="64" r="5" style="--i:10"/><circle class="cl-feuille" cx="452" cy="100" r="5" style="--i:10"/><circle class="cl-feuille" cx="452" cy="132" r="5" style="--i:10"/><circle class="cl-feuille" cx="495" cy="28" r="5" style="--i:11"/><circle class="cl-feuille" cx="495" cy="64" r="5" style="--i:11"/><circle class="cl-feuille" cx="495" cy="100" r="5" style="--i:11"/><circle class="cl-feuille" cx="495" cy="132" r="5" style="--i:11"/><circle class="cl-feuille" cx="538" cy="28" r="5" style="--i:12"/><circle class="cl-feuille" cx="538" cy="64" r="5" style="--i:12"/><circle class="cl-feuille" cx="538" cy="100" r="5" style="--i:12"/><circle class="cl-feuille" cx="538" cy="132" r="5" style="--i:12"/><circle class="cl-feuille" cx="581" cy="28" r="5" style="--i:13"/><circle class="cl-feuille" cx="581" cy="64" r="5" style="--i:13"/><circle class="cl-feuille" cx="581" cy="100" r="5" style="--i:13"/><circle class="cl-feuille" cx="581" cy="132" r="5" style="--i:13"/></svg>
+        <figcaption class="clavier-legende"><span class="clavier-annee">2019</span> first parcels<span class="visuellement-cache"> · Piano keys turning into rows of vines</span></figcaption>
+      </figure>
+      <p><a href="/domaine" class="lien-fleche" data-libelle="Domaine">The domaine and its story</a></p>
+    </div>
+  </div>
+</section>
+<section class="maranges" id="maranges">
+  <figure class="media maranges-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:60% 55%;--cadrage-mobile:55% 70%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/maranges-coteaux-mobile-640.webp 640w, /assets/images/grok/maranges-coteaux-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/maranges-coteaux-1280.webp" srcset="/assets/images/grok/maranges-coteaux-640.webp 640w, /assets/images/grok/maranges-coteaux-1280.webp 1280w, /assets/images/grok/maranges-coteaux-1920.webp 1920w" sizes="100vw" alt="South-facing vineyard slopes in the evening" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+  <div class="conteneur maranges-grille">
+    <div class="maranges-texte">
+      <p class="surtitre">Terroir</p>
+      <h2 data-anime="lignes">The Maranges, at the southern tip</h2>
+      <p data-anime>Where the Côte d’Or meets the Côte Chalonnaise, the climats of the Maranges lie south of Santenay, on south-facing slopes of brown limestone and limey marls.</p>
+      <p data-anime>A slightly cooler climate means slower ripening, and more freshness and acidity in the pinot noir. Long overlooked, the Maranges are now one of Burgundy’s best-value terroirs.</p>
+    </div>
+    <figure class="cote">
+      <figcaption class="cote-titre">The Côte de Beaune, north to south</figcaption>
+      <div class="cote-corps">
+        <svg class="cote-trait" viewBox="0 0 60 400" preserveAspectRatio="none" aria-hidden="true" focusable="false" data-fx="trace" data-effet="la-cote">
+    <path data-fx-trait d="M30 4 C14 40 46 70 30 110 C16 150 44 180 30 220 C18 260 44 300 30 340 C22 362 34 380 30 396" /></svg>
+        <ol class="cote-villages" data-anime="cascade"><li class="cote-vin" style="top:6%" data-repere><span class="cote-point"></span>Pernand-Vergelesses</li><li class="" style="top:22%"><span class="cote-point"></span>Beaune</li><li class="cote-vin" style="top:34%" data-repere><span class="cote-point"></span>Pommard</li><li class="cote-vin" style="top:44%" data-repere><span class="cote-point"></span>Volnay</li><li class="cote-vin" style="top:54%" data-repere><span class="cote-point"></span>Monthelie</li><li class="" style="top:80%"><span class="cote-point"></span>Santenay</li><li class="cote-vin cote-domaine" style="top:94%" data-repere><span class="cote-point"></span>Maranges<span class="cote-ici">The domaine</span></li></ol>
+      </div>
+    </figure>
+  </div>
+</section>
+<section class="bio clair" id="bio">
+  <div class="conteneur bio-grille">
+    <div class="bio-texte">
+      <p class="surtitre">In the vines and in the cellar</p>
+      <h2 data-anime="lignes">Organic, biodynamic, and nothing added</h2>
+      <p class="bio-bouteille" data-anime>In the bottle: grapes from two and a half hectares, and time.</p>
+      <p class="bio-rature" data-effet="rature" data-visuel><span class="rature-mot">Chemical additives.</span><svg class="rature-trait" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M4 26 C60 14 110 30 160 18 S250 12 296 22 M10 30 C80 22 170 28 290 14"/></svg></p>
+    </div>
+    <ul class="bio-points" data-anime="cascade">
+      <li><h3>Organic and biodynamic</h3><p>The vines are farmed under organic and biodynamic principles.</p></li>
+      <li><h3>Minimal intervention</h3><p>In the cellar, the wines are made with as little intervention as possible.</p></li>
+      <li class="bio-certif"><img src="/assets/images/bio-ue-640.webp" alt="Certified organic (EU), listed by the Agence Bio" width="96" height="64" loading="lazy"><div><h3>Certified</h3><p>Certified organic under EU rules, listed in the Agence Bio directory. <a href="https://annuaire.agencebio.org/operateur/19112/clarisse-de-suremain" target="_blank" rel="noopener">See the certificate listing</a></p></div></li>
+    </ul>
+  </div>
+</section>
+<section class="pays" id="pays">
+  <div class="conteneur pays-grille">
+    <div class="pays-texte">
+      <p class="surtitre">Where to find the wines</p>
+      <h2 data-anime="lignes">Poured in eight countries</h2>
+      <p data-anime>From Denmark to Taiwan, thirteen wine shops and importers carry the wines. More distributors are welcome.</p>
+      <ul class="pays-liste" data-anime="cascade"><li>Denmark</li><li>France</li><li>Australia</li><li>United States</li><li>Brazil</li><li>China</li><li>Japan</li><li>Taiwan</li></ul>
+      <p class="pays-actions" data-anime><a href="/ou-trouver" class="bouton" data-libelle="Where to buy">Find a stockist</a> <a href="/ou-trouver#distributeurs" class="lien-fleche" data-libelle="Where to buy">Become a distributor</a></p>
+    </div>
+    <figure class="pays-carte" data-effet="epingles" data-visuel>
+      <div class="carte carte--sombre">
+  <img class="carte-fond" src="/assets/images/monde-sombre.svg" alt="" width="1000" height="520" loading="lazy">
+  <svg class="carte-dessus" viewBox="0 0 1000 520" aria-hidden="true" focusable="false"><g class="carte-epingle" style="--i:0" transform="translate(522.5 87.8)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:1" transform="translate(503.9 108)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:2" transform="translate(846.9 339)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:3" transform="translate(258 137.5)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:4" transform="translate(364.5 292.5)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:5" transform="translate(761.5 151.4)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:6" transform="translate(846.2 146.8)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-epingle" style="--i:7" transform="translate(814.7 186.6)"><circle class="carte-halo" r="14"/><circle class="carte-point" r="5.5"/></g><g class="carte-domaine" transform="translate(511.1 114.8)"><circle class="carte-onde" r="10"/><circle r="4" class="carte-centre"/></g></svg>
+  <ul class="carte-noms"><li style="left:52.25%;top:16.88%;--i:0" class="carte-nom carte-nom--danemark">Denmark</li><li style="left:50.39%;top:20.77%;--i:1" class="carte-nom carte-nom--france">France</li><li style="left:84.69%;top:65.19%;--i:2" class="carte-nom carte-nom--australie">Australia</li><li style="left:25.80%;top:26.44%;--i:3" class="carte-nom carte-nom--etats-unis">United States</li><li style="left:36.45%;top:56.25%;--i:4" class="carte-nom carte-nom--bresil">Brazil</li><li style="left:76.15%;top:29.12%;--i:5" class="carte-nom carte-nom--chine">China</li><li style="left:84.62%;top:28.23%;--i:6" class="carte-nom carte-nom--japon">Japan</li><li style="left:81.47%;top:35.88%;--i:7" class="carte-nom carte-nom--taiwan">Taiwan</li></ul>
+</div>
+      <figcaption class="visuellement-cache">World map with the eight countries where the wines are sold</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="appel" id="visite">
+  <figure class="media appel-media" data-fx="parallaxe" data-fx-force="10" style="--cadrage:62% 45%;--cadrage-mobile:58% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/pressoir-mobile-640.webp 640w, /assets/images/pressoir-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/pressoir-1280.webp" srcset="/assets/images/pressoir-640.webp 640w, /assets/images/pressoir-1280.webp 1280w, /assets/images/pressoir-1920.webp 1920w" sizes="100vw" alt="Clarisse at the wine press, in the cellar" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur appel-grille">
+    <div class="appel-carte">
+      <p class="surtitre">Sampigny-lès-Maranges</p>
+      <h2 class="appel-titre" data-anime="lignes">Visits by appointment</h2>
+      <svg class="corde" viewBox="0 0 320 24" preserveAspectRatio="none" aria-hidden="true" focusable="false" data-fx="trace" data-effet="souligne-corde"><path d="M2 14 C40 4 70 22 110 12 S190 4 230 14 S290 20 318 10"/><path class="corde-2" d="M2 10 C40 20 70 4 110 14 S190 22 230 10 S290 6 318 14"/></svg>
+      <p data-anime>Visits, tastings and talks about working together are arranged in advance, by email.</p>
+      <p class="appel-actions" data-anime><a href="/visites?sujet=visite#formulaire" class="bouton" data-libelle="Visits &amp; contact">Request a visit</a><a class="appel-mail" href="mailto:domaine@clarissedesuremain.fr">domaine@clarissedesuremain.fr</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/embleme-clair.webp" alt="" width="120" height="111" loading="lazy">
+      <img src="/assets/images/signature-clair.svg" alt="Clarisse de Suremain" width="150" height="70" loading="lazy">
+    </div>
+    <div>
+      <p class="pied-titre">Address</p>
+      <p>18 Rue de la Comme<br>71150 Sampigny-lès-Maranges<br>France</p>
+      <p class="pied-titre">Contact</p>
+      <p><a href="mailto:domaine@clarissedesuremain.fr">domaine@clarissedesuremain.fr</a><br><a href="https://www.instagram.com/clarisse_de_suremain" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+    <nav aria-label="Site map">
+      <p class="pied-titre">Site map</p>
+      <ul><li><a href="/" data-libelle="Home" aria-current="page">Home</a></li><li><a href="/vins" data-libelle="Wines">Wines</a></li><li><a href="/domaine" data-libelle="Domaine">Domaine</a></li><li><a href="/ou-trouver" data-libelle="Where to buy">Where to buy</a></li><li><a href="/visites" data-libelle="Visits &amp; contact">Visits &amp; contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Certified organic</p>
+      <p><a class="pied-bio" href="https://annuaire.agencebio.org/operateur/19112/clarisse-de-suremain" target="_blank" rel="noopener"><img src="/assets/images/bio-ue-640.webp" alt="" width="84" height="56" loading="lazy"><span>Certified organic (EU), listed by the Agence Bio</span></a></p>
+      <p><a href="#haut" data-sans-transition>Back to top</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-sante">
+    <p lang="fr"><strong>L&#39;abus d&#39;alcool est dangereux pour la santé, à consommer avec modération.</strong><br><span lang="en">Alcohol abuse is dangerous for your health; drink in moderation.</span></p>
+    <p>Sale of alcohol to minors under 18 is prohibited.</p>
+  </div>
+  <div class="conteneur pied-bas"><p>Legal notice · Privacy policy: to be completed</p><p>Mock-up: the legal notice and privacy policy will be supplied by the domaine.</p><p>© Clarisse de Suremain</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:domaine@clarissedesuremain.fr">Write</a>
+  <a class="bouton" href="/visites#formulaire" data-libelle="Visits &amp; contact">Book a visit</a>
+</div>
+</body>
+</html>

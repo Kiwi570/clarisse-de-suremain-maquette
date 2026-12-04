@@ -1,0 +1,204 @@
+{
+ "continents": [
+  {
+   "id": "europe",
+   "nom": {
+    "en": "Europe",
+    "fr": "Europe"
+   },
+   "pays": [
+    {
+     "id": "danemark",
+     "nom": {
+      "en": "Denmark",
+      "fr": "Danemark"
+     },
+     "lon": 10.0,
+     "lat": 56.0,
+     "adresses": [
+      {
+       "nom": "Lieu dit",
+       "url": "https://lieu-dit.dk/"
+      }
+     ],
+     "x": 522.5,
+     "y": 87.8
+    },
+    {
+     "id": "france",
+     "nom": {
+      "en": "France",
+      "fr": "France"
+     },
+     "lon": 2.4,
+     "lat": 46.6,
+     "adresses": [
+      {
+       "nom": "iDealwine",
+       "url": "https://www.idealwine.com/fr/acheter-du-vin/recherche-clarisse"
+      },
+      {
+       "nom": "Avintures",
+       "url": "https://www.avintures.fr/domaines/169-clarisse-de-suremain"
+      },
+      {
+       "nom": "Le Garde-Vins",
+       "url": "https://www.legardevins.com/nos-vins/?orderby=stock&product_region=bourgogne&product_domaine=clarisse-de-suremain"
+      },
+      {
+       "nom": "Vinister",
+       "url": "https://www.vinister.com/la-boutique-c102x3612966"
+      },
+      {
+       "nom": "Salmanazar",
+       "url": "https://www.salmanazar.fr/clarisse-de-suremain/"
+      }
+     ],
+     "x": 503.9,
+     "y": 108.0
+    }
+   ]
+  },
+  {
+   "id": "oceanie",
+   "nom": {
+    "en": "Oceania",
+    "fr": "Océanie"
+   },
+   "pays": [
+    {
+     "id": "australie",
+     "nom": {
+      "en": "Australia",
+      "fr": "Australie"
+     },
+     "lon": 134.0,
+     "lat": -25.5,
+     "adresses": [
+      {
+       "nom": "Grafted Wines",
+       "url": "https://www.graftedwines.com.au/"
+      }
+     ],
+     "x": 846.9,
+     "y": 339
+    }
+   ]
+  },
+  {
+   "id": "amerique-nord",
+   "nom": {
+    "en": "North America",
+    "fr": "Amérique du Nord"
+   },
+   "pays": [
+    {
+     "id": "etats-unis",
+     "nom": {
+      "en": "United States",
+      "fr": "États-Unis"
+     },
+     "lon": -98.0,
+     "lat": 39.5,
+     "adresses": [
+      {
+       "nom": "Faubourg Wines"
+      }
+     ],
+     "x": 258,
+     "y": 137.5
+    }
+   ]
+  },
+  {
+   "id": "amerique-sud",
+   "nom": {
+    "en": "South America",
+    "fr": "Amérique du Sud"
+   },
+   "pays": [
+    {
+     "id": "bresil",
+     "nom": {
+      "en": "Brazil",
+      "fr": "Brésil"
+     },
+     "lon": -51.0,
+     "lat": -10.5,
+     "adresses": [
+      {
+       "nom": "Fine Foods Trader Brasil",
+       "url": "https://finefoodsbr.com.br/"
+      }
+     ],
+     "x": 364.5,
+     "y": 292.5
+    }
+   ]
+  },
+  {
+   "id": "asie",
+   "nom": {
+    "en": "Asia",
+    "fr": "Asie"
+   },
+   "pays": [
+    {
+     "id": "chine",
+     "nom": {
+      "en": "China",
+      "fr": "Chine"
+     },
+     "lon": 104.0,
+     "lat": 35.0,
+     "adresses": [
+      {
+       "nom": "GVB Wines",
+       "url": "https://gvbwine.com/"
+      }
+     ],
+     "x": 761.5,
+     "y": 151.4
+    },
+    {
+     "id": "japon",
+     "nom": {
+      "en": "Japan",
+      "fr": "Japon"
+     },
+     "lon": 138.5,
+     "lat": 36.5,
+     "adresses": [
+      {
+       "nom": "DIVA"
+      }
+     ],
+     "x": 846.2,
+     "y": 146.8
+    },
+    {
+     "id": "taiwan",
+     "nom": {
+      "en": "Taiwan",
+      "fr": "Taïwan"
+     },
+     "lon": 121.0,
+     "lat": 23.7,
+     "adresses": [
+      {
+       "nom": "Just Wine and Food"
+      }
+     ],
+     "x": 814.7,
+     "y": 186.6
+    }
+   ]
+  }
+ ],
+ "domaine": {
+  "lon": 4.65,
+  "lat": 46.9,
+  "x": 511.1,
+  "y": 114.8
+ }
+}
